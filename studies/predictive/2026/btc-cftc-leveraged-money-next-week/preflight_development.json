@@ -1,0 +1,44 @@
+{
+  "checkpoint_content_digest": "ecd91340a8ee4f245093c7562b0dceceaca7b3fc7ecd9f74090d4c7700fcbcbd",
+  "checkpoint_sha256": "534cf8259946fbd0a02c5cdcd98a09573ef31a7e2121662130ee7dd17fd0fd19",
+  "contains_target_return_summary": false,
+  "content_digest": "259af116ddfd46c785ed48c921e4532430e49eb98477763c8a7790bdac1b1ccb",
+  "generated_at_utc": "2026-07-23T00:59:32Z",
+  "manifest_content_digest": "38bbe46a23f9d772f4018722bce8da815641599829165a5c0a9a6b58fd99e97f",
+  "manifest_sha256": "bf90d6b0cfc22b98581ab9eb416a0c836cb2c84bfe00270057a74d9891e502eb",
+  "phase": "development",
+  "quality": {
+    "binance": {
+      "archives": 21,
+      "conflicting_duplicates": 0,
+      "first_loaded_open": "2019-09-17",
+      "first_missing_required_open": null,
+      "last_loaded_open": "2021-08-01",
+      "malformed_rows": 0,
+      "missing_required_daily_opens": 0,
+      "required_daily_opens": 685,
+      "unique_daily_opens": 685
+    },
+    "cftc": {
+      "all_pages_parsed": true,
+      "api_page_value_mismatches": 0,
+      "api_rows": 104,
+      "duplicate_report_dates": 0,
+      "first_report_date": "2019-08-06",
+      "invalid_numeric_rows": 0,
+      "invalid_or_missing_pages": 0,
+      "irregular_report_gaps": [],
+      "last_report_date": "2021-07-27",
+      "maximum_report_gap_days": 8,
+      "parsed_rows": 104,
+      "query_boundaries_covered": true,
+      "updated_before_report_rows": 0,
+      "weekly_page_entries": 104
+    },
+    "official_availability_page_coverage": 1.0,
+    "phase": "development",
+    "status": "PASS"
+  },
+  "schema_version": 1,
+  "study_sha256": "8506e62b1d4a92247b0af276236b31c514b301f42ec83c1a3ad3b62f71c26cd6"
+}

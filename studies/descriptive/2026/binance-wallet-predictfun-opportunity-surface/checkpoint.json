@@ -1,0 +1,41 @@
+{
+  "opened_at": "2026-07-27",
+  "research_kind": "DESCRIPTIVE",
+  "intended_claim_strength": "exploration",
+  "evaluated_object": "Binance Wallet Prediction Markets powered by Predict.fun",
+  "decision_use": "decide which event domains merit a later predictive or strategy-candidate study",
+  "question": "In the current visible Predict.fun market surface accessed through Binance Wallet, which contract, data, timing, fee, liquidity-proxy, and resolution characteristics make each event domain more or less suitable for falsifiable personal research?",
+  "falsifier": "The public catalog and official rules do not expose enough stable fields to distinguish researchability across domains, or every visible domain lacks a repeatable outcome/data path suitable for a bounded follow-up study.",
+  "baseline": "Treating any event where deeper reading creates conviction as an opportunity, without an executable-price, fee, resolution, or repeated-calibration test.",
+  "product_baseline_commit": "40742582694f37cbfe6c0a11b8fa4e0183cf4eb3",
+  "current_product_strategy": "ONE_SHOT_DONCHIAN_ATR_BREAKOUT 1.0.1",
+  "data_boundary": {
+    "venue_surface": "Public Predict.fun category pages corresponding to the third-party protocol integrated by Binance Wallet",
+    "categories": [
+      "sports",
+      "politics",
+      "crypto",
+      "esports",
+      "finance",
+      "economy",
+      "culture"
+    ],
+    "timezone": "Source timestamps in UTC; report date interpreted as 2026-07-27 Asia/Shanghai",
+    "cutoff": "One acquisition run on 2026-07-27"
+  },
+  "exposure": {
+    "status": "EXPOSED_DESCRIPTIVE_PREFLIGHT",
+    "reason": "The category pages and representative market rules were inspected before this formal checkpoint while identifying the actual Binance product. No untouched evaluation set is claimed or required for the bounded descriptive result.",
+    "previously_viewed": [
+      "Current category page cards and volumes",
+      "Representative rules for Fed decisions, US Senate control, Anthropic valuation, Shanghai temperature, MLB, esports, crypto up/down, memecoin FDV, aliens, and China box office"
+    ]
+  },
+  "search_scope": {
+    "domain_rankings": 7,
+    "strategy_parameters": 0,
+    "predictive_models": 0,
+    "historical_outcome_tests": 0
+  },
+  "product_effects": "NONE"
+}

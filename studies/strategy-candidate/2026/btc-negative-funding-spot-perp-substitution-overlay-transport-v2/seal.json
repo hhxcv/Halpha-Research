@@ -1,0 +1,26 @@
+{
+  "artifact": "semantic_seal",
+  "canonical_digest": "92965f6df925834f17ad0738a93aa60fb09cc1a841aa14870a9abb380066a2c2",
+  "checkpoint_canonical_digest": "0f75ee47bd8eb76d2b3e06be60004955de9c1930840f6e9c95b2d44c095ec82e",
+  "checkpoint_semantic_digest": "2c981adb54fd4ce60d8fdec89ed1ad37284d2bced4ac7cf6c81116efe0db4b4a",
+  "checkpoint_sha256": "6df32b0cc80d72ebd7beaba933adc00cb71097cda7b0e8e0afe58f8367d055ce",
+  "environment": {
+    "decimal_precision": "80",
+    "decimal_rounding": "ROUND_HALF_EVEN",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "python_version": "3.13.14"
+  },
+  "expected_price_binding_digest": "e7b4e74e8fd41c44ef86f94811f696decfcc08468354aa503b9ed83d6a7187a1",
+  "sealed_at_utc": "2026-07-23T19:52:47Z",
+  "semantic_digest": "fb3bf52e1969aab0853c0e9d50733c86b9795f41fb68533f132396c944847dd2",
+  "semantic_file_sha256": {
+    "README.md": "363453ff86acc9bf946e479c1f4dcfd3a88e44171ac4dc9404381161df1ae50b",
+    "preregistration.md": "21cf5690306ac666f9c0df8a4d02bdf04cb85b1a2e8dcca0a1dae2b015604faf",
+    "sources.md": "4d3d5a4bded9cf8659ea14b4b5ef6158af237a8339aa8db05448b758d3846c87",
+    "study.py": "5fe4a040219ce80d5599510d4db3cf80696aab26c711e5c3238f2444fb1d483b"
+  },
+  "source_contract_digest": "74257d7b5ad20753674938256befe7f805b3ec78347851668e16996ced042949",
+  "source_preflight_or_outcome_read_before_seal": false
+}

@@ -1,0 +1,489 @@
+{
+  "fetch_manifest_sha256": "d171896519f545bbad3aa98caad6570abf4927f26239797edd95dacb3c263b4e",
+  "objects": [
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-04.zip",
+      "sha256": "1787dc83836deafaa77d4276cbe3b3ca1fe0083b3017079e3560605ff4f7a4ba",
+      "size": 41904,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-04.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-04.zip.CHECKSUM",
+      "sha256": "37ae88200c83f4764bee0f3019b9dedee691a3fb3c2cce93d4667197a0ee3814",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-04.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-05.zip",
+      "sha256": "16b33557a4a4040fc56c711f4b1a750ebafb5a7f8dd46c060d9fc8c66cdc1982",
+      "size": 43095,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-05.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-05.zip.CHECKSUM",
+      "sha256": "d617401ef04d25a6b4aa03d2a7f5e0a69aa534f7abe991416d6a74748ee1752d",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-05.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-06.zip",
+      "sha256": "05f87fb5f004ee0aff019adb7015afab8df0baaaf2b77154d75ae53e18d59b11",
+      "size": 41669,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-06.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-06.zip.CHECKSUM",
+      "sha256": "b570a9b7671751331764eaf4aeef5c02a7e9e8d1e95bea63ca5d3caab4498330",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-06.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-07.zip",
+      "sha256": "f49a738a793055a583784e78a54840a43861fd110118cbe1add14ef1afb63032",
+      "size": 42245,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-07.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-07.zip.CHECKSUM",
+      "sha256": "ff616ae667726cb5813a319cf113e24a3bb2ded64458881b8cdec1326327ad24",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-07.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-08.zip",
+      "sha256": "e983243d44536a06ff4707cf35df29f636fe788e6fb69c3b3feed2ef43d343d4",
+      "size": 42213,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-08.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-08.zip.CHECKSUM",
+      "sha256": "b6e03ef1b1e7219dbbe8f327735a8a0ccb71621f09014aab8c7c7802fabd1002",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-08.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-09.zip",
+      "sha256": "28e12ccaf15745bfe11f570b9079793750047fde3d340fe0231858b26bc0f9d9",
+      "size": 40962,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-09.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-09.zip.CHECKSUM",
+      "sha256": "0321fb2033b1cac2da479e8fd82a1c10904785c06da6b4b2c512a39dc5cb9718",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-09.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-10.zip",
+      "sha256": "165ec50601f914d6c41b776414096bc73974bf45fcd41aaddfedd1cf66cb6c6e",
+      "size": 42928,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-10.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-10.zip.CHECKSUM",
+      "sha256": "e41af45262b53f853e8351fa147cbba1a0022e56426adf1e07a77139fd66f5ad",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-10.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-11.zip",
+      "sha256": "4f550d182d529839dd9cfc28ef0ecca8cd8003e991067e92a2af5b9e92762f49",
+      "size": 41648,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-11.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-11.zip.CHECKSUM",
+      "sha256": "ec0c2570dc1aebf4cefa44516c1eb48d008ee526699e88ebe12447420bab05ec",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-11.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-12.zip",
+      "sha256": "6117d93e3eb6574df6b0087a45cf12e171afe91789b523b0bfcce00d8f1b6e37",
+      "size": 43309,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-12.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2023-12.zip.CHECKSUM",
+      "sha256": "4696ac76a5c633474c9ade84ed7278ff9350356839b785bec6cfd17fadd6020e",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2023-12.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-01.zip",
+      "sha256": "cf873a185bd5b24b8e00034e49583fcb49928e0c3a45c6fc27a632a683655417",
+      "size": 43482,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-01.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-01.zip.CHECKSUM",
+      "sha256": "2a3a18a6694096a33a7ebf3342e10b1b0a13adbae2e6f63f2fc5de01f3766988",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-01.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-02.zip",
+      "sha256": "b83aa7319ef1d4baa7b923c0fe802b88dfaf241c7456af295f1f656a24379b33",
+      "size": 40711,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-02.zip.CHECKSUM",
+      "sha256": "8ab74a1cb6a22ec4d0a518794240506cc669eb9d48172d2b28dfcbd466090ab0",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-02.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-03.zip",
+      "sha256": "b0851daf609d6ab82fdf8f1d1c4fbd974bc1b4e6530a832067516ac1c2be63a6",
+      "size": 44044,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-03.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-03.zip.CHECKSUM",
+      "sha256": "c6787e3607bd438aa1eec4a31a5b80fc70c83acb39513446f10ccea756cd6de8",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-03.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-04.zip",
+      "sha256": "e266707ad2ea3cd4680bf1ac5025f0c1bfeb38e703374a91f8dc193d1ec8d48f",
+      "size": 42474,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-04.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-04.zip.CHECKSUM",
+      "sha256": "1dc85d5c39b410d7c9c460f97ccbfb43a95dced22931b96e78d8f2957ec3a724",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-04.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-05.zip",
+      "sha256": "077c71eec71a8ecf2edb6e3a3927b600b8f358fd37066ce120c19fb5302a9ab8",
+      "size": 43425,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-05.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-05.zip.CHECKSUM",
+      "sha256": "1a0549018eedb8fefa3d53acd66a9c62427467453d23575d828e42808e35dcde",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-05.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-06.zip",
+      "sha256": "2e1f968fa34b9feabfb19cc6eec47a146e20d64a706f4b17d0babf4d2f475c39",
+      "size": 41535,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-06.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-06.zip.CHECKSUM",
+      "sha256": "1194faad01b23f7873b79cbdabebb6131653c61ebe5e7491aa5c525740396c00",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-06.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-07.zip",
+      "sha256": "41fd58a70ae40bebb74682555cc5054709f8dde0f5c8193ae2103dac95274e5f",
+      "size": 43162,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-07.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-07.zip.CHECKSUM",
+      "sha256": "737ae2ccb2e0550c624480c68d99ee75cdd8372e4ce47fd45e5b9cb48e55178b",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-07.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-08.zip",
+      "sha256": "88521a975ee7bfdd21f891d81f4243a01b90b977cf525d11747e27c66e3bad60",
+      "size": 43406,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-08.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-08.zip.CHECKSUM",
+      "sha256": "36eb2120ec821f4a47a48703cc58120ff4583ec8b7e32cee399deb3c94113a15",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-08.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-09.zip",
+      "sha256": "123f402c6dbf19b9b72b4af7ad4d5325c73ba4833148cc398b803d7a34ac5c5f",
+      "size": 41468,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-09.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-09.zip.CHECKSUM",
+      "sha256": "e839bd692a8777d211dc0ea0cad03e7a69e50d167d6b052cb6b12c33d0412de2",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-09.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-10.zip",
+      "sha256": "393b18ad2634f0cd3b2fd54321c8286ea143419cf3129b4cc44e089681912b03",
+      "size": 42989,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-10.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-10.zip.CHECKSUM",
+      "sha256": "ecd7116252901caee8893a4a1f2c0644a0a8ad97f0ca9177be1df4928f4278e4",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-10.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-11.zip",
+      "sha256": "7a51fe8811c754ff43a2be0ba10e53a6d4218521e27ac765fbc9a1ca0fc15bac",
+      "size": 42752,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-11.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-11.zip.CHECKSUM",
+      "sha256": "7f82d1d069f2c23b7d548be4816a31813de95c8a102d4565ef6d5f5b185db7b9",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-11.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-12.zip",
+      "sha256": "dfec812f73a84257b195cbdaed34d020fa77e845625c061c13bd6a60e7ef9372",
+      "size": 44271,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2024-12.zip.CHECKSUM",
+      "sha256": "b8ed8ba0d52a240ed5bd2ffe49f1d7671b8a59210096b4b1c9c74ddeabe29417",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2024-12.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-01.zip",
+      "sha256": "e7f2aaa5396a8062a57ab29ce9fab2d76b2c84ec58815d4ab7b3fe16f78c7118",
+      "size": 44655,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-01.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-01.zip.CHECKSUM",
+      "sha256": "271a45ec61a89a526c1ddf6f9f90e4fd61a974a24bf3faea1354ffb061dc3702",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-01.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-02.zip",
+      "sha256": "7420f55c93f61d7e734fc9d2507c7f2fcb5eaf48112277cecd241d4e1dbf3bd5",
+      "size": 40203,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-02.zip.CHECKSUM",
+      "sha256": "39aad157be4a3418c1ad7c9b5c088822a4d05d0a4a17a5dde6814565ecceb6a6",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-03.zip",
+      "sha256": "b5ae8bb57e5e526c2050c9f8229b723871a5af47d80c53453abf61847a5f3aa6",
+      "size": 44468,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-03.zip.CHECKSUM",
+      "sha256": "d6c8fff7d5ea4765feb729d0113cfd5824627c2a75673f9df0117265211270b2",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-04.zip",
+      "sha256": "bbec48ed5f7b603bbceff943ad0dccd3c29cae6d14161bcd2eabc9f762ff0a35",
+      "size": 42741,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-04.zip.CHECKSUM",
+      "sha256": "449ce4ac55a096f73b8e86f6d78d7f528b14cc99ac492e48d07eed883dfa26c8",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-05.zip",
+      "sha256": "da6213bf4c57ea60faed3ef1f6a0ecb87f22ca7a3a67614604cf44d2d6b265fe",
+      "size": 44381,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-05.zip.CHECKSUM",
+      "sha256": "e4c568e6fd8c87c044dec0525cf7fc2c8a8b7ddcf757de430befe451ebb6aab7",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-06.zip",
+      "sha256": "d0760943538f48032dd066401e53f46bbf4868e6545929678e23bcdee032a5e8",
+      "size": 42662,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-06.zip.CHECKSUM",
+      "sha256": "73be3e3c02ba65b02589ce34b3c1943d6bc6cf0a8fdfa7fc346ece58123fc8cd",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-07.zip",
+      "sha256": "487738ee596380eaad32a2a93c75d17e1ebdd165a9b544c0e44be36079f5c02e",
+      "size": 43886,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-07.zip.CHECKSUM",
+      "sha256": "b60ef25c982a2f2d1e2c011b0b47c5525b9476e812a34985ebf9d5c3c91bf641",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-08.zip",
+      "sha256": "a99ec5bac64333fb521b2ab1bac5e8387eede6413cc7841656a02be95613c64f",
+      "size": 44104,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-08.zip.CHECKSUM",
+      "sha256": "963fc8c1e0033d9dbc9cbdc20c1b12dc947717c678c01731770b931ae8ab6d9a",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-09.zip",
+      "sha256": "b0ad5b54097f6adb440d07204fd215dae9b224fb73569fd4309a55c9234d46b3",
+      "size": 42491,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-09.zip.CHECKSUM",
+      "sha256": "3ee2646a774511c2192567f0496dc1847f78217b17179cee81ae21bcd14b3c41",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-10.zip",
+      "sha256": "5426b1b48905963d50e11d1243910b5fa05a89c9a2003bcd5082561d352a2123",
+      "size": 44751,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-10.zip.CHECKSUM",
+      "sha256": "93370144894549ce1079b2f18c714661a26490e5eb3f570424cc6a21ee286bfb",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-11.zip",
+      "sha256": "1f28f02e33e1f19e5163cd45b67c07b3b75870e78dbbf9f861d1348ca372d942",
+      "size": 43273,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-11.zip.CHECKSUM",
+      "sha256": "be820b467aacdf04d50445fd5992cd2b7b63cee1a4f7e331ed2295eac2772951",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-12.zip",
+      "sha256": "d546c6e44b443e34cef5122043c5cdd3b9c76980e23cc408dafd9f6f76d65c05",
+      "size": 43894,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2025-12.zip.CHECKSUM",
+      "sha256": "971da81f7a1fc28c8db7b9818589108f206d4e04dc928451a62516b14c2652cd",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-01.zip",
+      "sha256": "a40e86beb4f1e6d4b19ca022c87b8b2f0e4e40874d349a5a75b27baa9634c858",
+      "size": 43807,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-01.zip.CHECKSUM",
+      "sha256": "4133e8751248f43816625addd0a8aed63f6c90e108d2e975b18800f908fdf7eb",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-02.zip",
+      "sha256": "0be4e5c92892495c5da5b371fe8755f2d508b28a58414b4171284480806ed6c4",
+      "size": 40150,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-02.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-02.zip.CHECKSUM",
+      "sha256": "6658a2078003dea7a0a972098ce01d534a97c005e33e1936d84b2a73d7776ad1",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-02.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-03.zip",
+      "sha256": "44f383f9423f96cdc29e03b4ba8062296763dd740ab1d93f04b62c88bac30aa6",
+      "size": 44392,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-03.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-03.zip.CHECKSUM",
+      "sha256": "ccaba3dd0a83dc0555069f107a51099b60f9f282252085c21eba6e81405c7209",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-03.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-04.zip",
+      "sha256": "9f8e49b70978177414a005a6e84b1cf891f97b0196526cbd579535449c14b6f6",
+      "size": 42394,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-04.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-04.zip.CHECKSUM",
+      "sha256": "db8d8f5683cf7d8bbc8c4b62be67706045325ff14835c5d3e209dc7aae1c14bf",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-04.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-05.zip",
+      "sha256": "11b8537dc1769a7de9d6cb2e0354dd4a376018986a826c67d1078e25fbf8fb80",
+      "size": 43547,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-05.zip.CHECKSUM",
+      "sha256": "2a49e21f2710fbe9338aee22e9052472f9d7487c8d2eb30f1afc1fbc6ab9b3f7",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-06.zip",
+      "sha256": "7c446aee297f382ee92b8d9b3300a1d7c21bed8166118f3bb261275bed5e308e",
+      "size": 42265,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-06.zip"
+    },
+    {
+      "path": "raw/binance/BTCUSDT-1h-2026-06.zip.CHECKSUM",
+      "sha256": "5df37a0877ad1eafa29738188d1f35e55a0403305f984a7e771e4f3395f03037",
+      "size": 88,
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-06.zip.CHECKSUM"
+    },
+    {
+      "path": "raw/binance/daily/BTCUSDT-1h-2026-07-01.zip",
+      "sha256": "4ac6eb54aad1cff747faed4cb2d9807dd49f932a4d4bfd1db03adddb48f69d09",
+      "size": 1599,
+      "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07-01.zip"
+    },
+    {
+      "path": "raw/binance/daily/BTCUSDT-1h-2026-07-01.zip.CHECKSUM",
+      "sha256": "d2766902afd94376c509675b2dcb5ed5b32e4d0b5b67de694f198adc92a02913",
+      "size": 91,
+      "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07-01.zip.CHECKSUM"
+    }
+  ],
+  "raw_values_committed": false,
+  "required_terminal_daily_archive": "raw/binance/daily/BTCUSDT-1h-2026-07-01.zip",
+  "schema_version": 1,
+  "source_identity_digest": "cd47e4c2f09357989c22e98d61256cc2b2931d4f12f9b31182c7c7a4b2f31e1d"
+}

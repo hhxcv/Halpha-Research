@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "review_time_utc": "2026-07-23T18:25:48.2975584Z",
+  "reviewer_task": "local-review-task/btis1_v2_preresult_review",
+  "verdict": "PASS_AFTER_MINIMAL_FIX",
+  "seal_semantic_digest": "b03fc4fa17e3d48b0ba1f1c684ed937ecea10ef6b59a060fe0c10b21eee2e3ef",
+  "outcome_access": false,
+  "market_data_access": false,
+  "commands_run": [
+    {
+      "command": "compile(study.py source, study.py, exec)",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS"
+    },
+    {
+      "command": "python study.py self-check",
+      "environment": "Python 3.13.14 with tzdata 2026.3 from the existing research lock",
+      "result": "PASS",
+      "evidence": {
+        "market_data_used": false,
+        "market_outcomes_computed": false,
+        "expected_unique_consumed_keys": 3145,
+        "reference_role_count": 1167,
+        "base_mark_role_count": 989,
+        "stress_mark_role_count": 989,
+        "base_action_role_count": 677,
+        "stress_action_role_count": 677,
+        "economic_gate_count": 8
+      }
+    },
+    {
+      "command": "independently recompute semantic file SHA-256 values and canonical seal digest",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "b03fc4fa17e3d48b0ba1f1c684ed937ecea10ef6b59a060fe0c10b21eee2e3ef"
+    },
+    {
+      "command": "execute study.py verify_seal() without invoking its command dispatcher",
+      "environment": "Python 3.13.14 with tzdata 2026.3 from the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "b03fc4fa17e3d48b0ba1f1c684ed937ecea10ef6b59a060fe0c10b21eee2e3ef",
+      "pre_result_review_outside_semantic_digest": true
+    }
+  ],
+  "commands_not_run": [
+    "fetch",
+    "preflight",
+    "analyze",
+    "replay",
+    "qualify"
+  ],
+  "blocking_fix_summary": [
+    "Bound every consumed UTC key to its frozen source-object identity and made a source-object mismatch a strict source-contract failure.",
+    "Bound the 2026-06-30 21:00 and 22:00 America/New_York terminal marks specifically to raw/binance/daily/BTCUSDT-1h-2026-07-01.zip and added an outcome-free synthetic assertion.",
+    "Clarified that the standard-library zoneinfo API uses tzdata 2026.3 already present in the frozen research environment on Windows."
+  ],
+  "files_modified_by_review": [
+    "study.py",
+    "sources.md",
+    "checkpoint.json",
+    "seal.json"
+  ],
+  "review_artifact_in_semantic_digest": false
+}

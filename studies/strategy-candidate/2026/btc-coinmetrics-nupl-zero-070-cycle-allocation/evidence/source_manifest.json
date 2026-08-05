@@ -1,0 +1,100 @@
+{
+  "artifact": "source_manifest",
+  "canonical_digest": "77a39f7a44bb1e7a0e79ecfa28c63581f4aca83a155ead49792c33a36a59e246",
+  "checkpoint_digest": "444b319d3397729f74cca45ca9ba5886f2b076a7a377dc8c556aa84671663eba",
+  "first_request_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur%2CPriceUSD&frequency=1d&start_time=2010-07-18&end_time=2026-06-30&start_inclusive=true&end_inclusive=true&timezone=UTC&status=all&paging_from=start&page_size=10000",
+  "page_count": 1,
+  "pages": [
+    {
+      "acquired_at_utc": "2026-07-23T13:54:28Z",
+      "byte_count": 661188,
+      "filename": "page-0000.json",
+      "final_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur%2CPriceUSD&frequency=1d&start_time=2010-07-18&end_time=2026-06-30&start_inclusive=true&end_inclusive=true&timezone=UTC&status=all&paging_from=start&page_size=10000",
+      "http_status": 200,
+      "index": 0,
+      "request_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur%2CPriceUSD&frequency=1d&start_time=2010-07-18&end_time=2026-06-30&start_inclusive=true&end_inclusive=true&timezone=UTC&status=all&paging_from=start&page_size=10000",
+      "response_headers": [
+        [
+          "date",
+          "Thu, 23 Jul 2026 13:54:28 GMT"
+        ],
+        [
+          "content-type",
+          "application/json"
+        ],
+        [
+          "transfer-encoding",
+          "chunked"
+        ],
+        [
+          "connection",
+          "close"
+        ],
+        [
+          "x-content-type-options",
+          "nosniff"
+        ],
+        [
+          "access-control-allow-origin",
+          "*"
+        ],
+        [
+          "cache-control",
+          "no-cache"
+        ],
+        [
+          "expires",
+          "Thu, 01 Jan 1970 00:00:00 GMT"
+        ],
+        [
+          "access-control-expose-headers",
+          "x-ratelimit-limit, x-ratelimit-remaining, x-ratelimit-reset, x-ratelimit-plan"
+        ],
+        [
+          "x-ratelimit-plan",
+          "download"
+        ],
+        [
+          "x-ratelimit-limit",
+          "6000, 6000;w=20;comment=\"sliding window\""
+        ],
+        [
+          "x-ratelimit-remaining",
+          "5999"
+        ],
+        [
+          "x-ratelimit-reset",
+          "20"
+        ],
+        [
+          "server",
+          "cloudflare"
+        ],
+        [
+          "strict-transport-security",
+          "max-age=31536000; includeSubDomains"
+        ],
+        [
+          "vary",
+          "Accept-Encoding"
+        ],
+        [
+          "cf-cache-status",
+          "DYNAMIC"
+        ],
+        [
+          "cf-ray",
+          "a1fb2d5d1a0221a5-NRT"
+        ],
+        [
+          "alt-svc",
+          "h3=\":443\"; ma=86400"
+        ]
+      ],
+      "returned_next_page_url": null,
+      "row_count": 5827,
+      "sha256": "2c7d329b78e7f5b61567b52c58aa657112fc35f46cd81f56ab6a067d2a0ed052"
+    }
+  ],
+  "seal_digest": "ef0c4da3e8fb6eeae3f57cefcb73ea4c2b4945eafda545ae3ce84510bf0fe9e5"
+}

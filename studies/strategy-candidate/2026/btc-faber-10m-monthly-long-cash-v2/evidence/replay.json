@@ -1,0 +1,2207 @@
+{
+  "analysis_core_digest": "43d3a9c186d8f28b88605ea29cdace01a068a13b2399c8bd465f95c387e930c4",
+  "analysis_digest": "5d83ae56a6dcbded3eec0245d1146cb75a97700e29bceab3886d14f232e83895",
+  "artifact": "replay",
+  "calculation_path": "independent_raw_parser_signal_ledger_and_wealth_ratio",
+  "canonical_digest": "7faa27daf7f7b06c2e1e4fcae5a1e8feccd73a6d2fb450108594a8563943201c",
+  "created_at_utc": "2026-07-24T04:02:32.213316Z",
+  "exact_match": true,
+  "market_data_used": true,
+  "outcomes_revealed": true,
+  "pre_result_lock_digest": "71b6b2e375f2c795e4536849ff84256412eb08b3a0d10f8dd3f5a949405fedf1",
+  "pre_result_review_digest": "3a57877689eba5f3b6f87d0ae7711d423b32688fdb3ea4e3c38a6eaae90a83e3",
+  "recomputed_core": {
+    "candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2",
+    "claim_limit": "exposed-history support for separately authorized Demo or paper forward validation consideration only",
+    "conclusion": "SUPPORTS_WITHIN_SCOPE",
+    "economic_gates": {
+      "all_pass": true,
+      "checks": {
+        "at_least_two_context_stress_relatives_strictly_positive": true,
+        "base_stress_action_times_identical_all_periods": true,
+        "full_base_mdd_not_worse_than_bh": true,
+        "full_base_terminal_strictly_above_bh": true,
+        "full_stress_mdd_not_worse_than_bh": true,
+        "full_stress_relative_at_least_10pct": true,
+        "full_stress_terminal_strictly_above_bh": true,
+        "worst_context_stress_relative_at_least_minus_10pct": true
+      }
+    },
+    "economic_metrics_computed": true,
+    "economic_results": {
+      "context_1": {
+        "base": {
+          "benchmark_charged_action_times": [
+            "2018-07-01T00:01:00Z",
+            "2021-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "79761ef47661326d4e199a23889223d783a545bb418fbf22443a32c02a335802",
+          "benchmark_equity_path_point_count": 2197,
+          "benchmark_maximum_drawdown": "-0.711151079136690647",
+          "benchmark_terminal_wealth": "5.452787664184384964",
+          "relative_to_benchmark": "-0.047491455984279249",
+          "strategy_charged_action_times": [
+            "2019-05-01T00:01:00Z",
+            "2019-12-01T00:01:00Z",
+            "2020-02-01T00:01:00Z",
+            "2020-03-01T00:01:00Z",
+            "2020-05-01T00:01:00Z",
+            "2021-07-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "028828b7bd0b9537789b0e47b0734f16cfc2e693ec7497c6f31dfd427c31e00c",
+          "strategy_equity_path_digest": "3f4013d2ef01b7064c0669c3850e7963c2920d19ab53a9a9e7e9f7036190bb2b",
+          "strategy_equity_path_point_count": 2258,
+          "strategy_maximum_drawdown": "-0.546913094769956744",
+          "strategy_terminal_wealth": "5.193826838839151388"
+        },
+        "stress": {
+          "benchmark_charged_action_times": [
+            "2018-07-01T00:01:00Z",
+            "2021-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "736edf1303cf7ac086f123b70303a485c41e00d004838788c341c6f78d3068dd",
+          "benchmark_equity_path_point_count": 2197,
+          "benchmark_maximum_drawdown": "-0.711151079136690647",
+          "benchmark_terminal_wealth": "5.436417032447275133",
+          "relative_to_benchmark": "-0.053202208086593978",
+          "strategy_charged_action_times": [
+            "2019-05-01T00:01:00Z",
+            "2019-12-01T00:01:00Z",
+            "2020-02-01T00:01:00Z",
+            "2020-03-01T00:01:00Z",
+            "2020-05-01T00:01:00Z",
+            "2021-07-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "028828b7bd0b9537789b0e47b0734f16cfc2e693ec7497c6f31dfd427c31e00c",
+          "strategy_equity_path_digest": "93332ba05b37c5ea08e28aa466f9c6b408e44832cdcf79a1c6cea69ed7f27bee",
+          "strategy_equity_path_point_count": 2258,
+          "strategy_maximum_drawdown": "-0.546913094769956744",
+          "strategy_terminal_wealth": "5.147187642241511474"
+        }
+      },
+      "context_2": {
+        "base": {
+          "benchmark_charged_action_times": [
+            "2021-07-01T00:01:00Z",
+            "2024-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "301161a68692c0573619ca6e16b55680f5f7d6fe6538753edcd41dc760c78a5b",
+          "benchmark_equity_path_point_count": 2197,
+          "benchmark_maximum_drawdown": "-0.770813627910978658",
+          "benchmark_terminal_wealth": "1.789482520013369408",
+          "relative_to_benchmark": "0.993251158805277487",
+          "strategy_charged_action_times": [
+            "2021-07-01T00:01:00Z",
+            "2022-01-01T00:01:00Z",
+            "2023-02-01T00:01:00Z",
+            "2024-07-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "f9a0d62e8ed059279b3a64047380df8b7949e1030045a28059587dc1d970ed3a",
+          "strategy_equity_path_digest": "bcd12dee6520aecf6a5bf7287b82d4b5c5df5d1b5f0e052fa829aec2a366d141",
+          "strategy_equity_path_point_count": 2257,
+          "strategy_maximum_drawdown": "-0.422943097536325550",
+          "strategy_terminal_wealth": "3.566888106678436734"
+        },
+        "stress": {
+          "benchmark_charged_action_times": [
+            "2021-07-01T00:01:00Z",
+            "2024-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "472505308e53dced4ce0354aaedb59eb4ba53a91e6fb9170548af000b1e700a3",
+          "benchmark_equity_path_point_count": 2197,
+          "benchmark_maximum_drawdown": "-0.770813627910978658",
+          "benchmark_terminal_wealth": "1.784110046126745764",
+          "relative_to_benchmark": "0.987266920523875517",
+          "strategy_charged_action_times": [
+            "2021-07-01T00:01:00Z",
+            "2022-01-01T00:01:00Z",
+            "2023-02-01T00:01:00Z",
+            "2024-07-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "f9a0d62e8ed059279b3a64047380df8b7949e1030045a28059587dc1d970ed3a",
+          "strategy_equity_path_digest": "b7ddbf605b3d4ac544801bf818f440cf87cef054ad3ec5bcb282e179fdff6c40",
+          "strategy_equity_path_point_count": 2257,
+          "strategy_maximum_drawdown": "-0.424675566618816983",
+          "strategy_terminal_wealth": "3.545502877242007557"
+        }
+      },
+      "context_3": {
+        "base": {
+          "benchmark_charged_action_times": [
+            "2024-07-01T00:01:00Z",
+            "2026-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "3d8d92f181346f0584883f805db200d4acdd12a2f442cd03bc578945ca094dd0",
+          "benchmark_equity_path_point_count": 1465,
+          "benchmark_maximum_drawdown": "-0.533806428344179228",
+          "benchmark_terminal_wealth": "0.932362910801898815",
+          "relative_to_benchmark": "0.540018737437399924",
+          "strategy_charged_action_times": [
+            "2024-07-01T00:01:00Z",
+            "2025-12-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "d1300004f866d26a90a1a7f6ddc258a3689168599ebdd5562338afbce9b6969c",
+          "strategy_equity_path_digest": "e73b7d73baea187edb45bdda7fecd650034885f1060ab2efa452873f92cee0eb",
+          "strategy_equity_path_point_count": 1505,
+          "strategy_maximum_drawdown": "-0.353433788010031242",
+          "strategy_terminal_wealth": "1.435856352726599337"
+        },
+        "stress": {
+          "benchmark_charged_action_times": [
+            "2024-07-01T00:01:00Z",
+            "2026-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "00a25df1aa6d2977bbc8f1fa2a205747883fe3e72248284daf2fd9b27ede82d6",
+          "benchmark_equity_path_point_count": 1465,
+          "benchmark_maximum_drawdown": "-0.533806428344179228",
+          "benchmark_terminal_wealth": "0.929563724257678094",
+          "relative_to_benchmark": "0.540018737437399924",
+          "strategy_charged_action_times": [
+            "2024-07-01T00:01:00Z",
+            "2025-12-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "d1300004f866d26a90a1a7f6ddc258a3689168599ebdd5562338afbce9b6969c",
+          "strategy_equity_path_digest": "ea0185ec1fe5dde340b9985aa61674046ccbb7de2ca8612e5622a65481277690",
+          "strategy_equity_path_point_count": 1505,
+          "strategy_maximum_drawdown": "-0.353433788010031242",
+          "strategy_terminal_wealth": "1.431545552998916783"
+        }
+      },
+      "full": {
+        "base": {
+          "benchmark_charged_action_times": [
+            "2018-07-01T00:01:00Z",
+            "2026-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "57f646fc512e5c4e6af19df1e1abbd6df3261881400c6ce732f359ef542c0e4f",
+          "benchmark_equity_path_point_count": 5849,
+          "benchmark_maximum_drawdown": "-0.770813627910978658",
+          "benchmark_terminal_wealth": "9.152479376590111947",
+          "relative_to_benchmark": "1.923862263750167511",
+          "strategy_charged_action_times": [
+            "2019-05-01T00:01:00Z",
+            "2019-12-01T00:01:00Z",
+            "2020-02-01T00:01:00Z",
+            "2020-03-01T00:01:00Z",
+            "2020-05-01T00:01:00Z",
+            "2022-01-01T00:01:00Z",
+            "2023-02-01T00:01:00Z",
+            "2025-12-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "3ddfd55b84256229800965768752dcc41ed7a55c355dfd06f9f6a1a3b3b64abc",
+          "strategy_equity_path_digest": "f6a27bbaed7e673d3e965e63995db8ab11999886e7497db9d4278bfd54468748",
+          "strategy_equity_path_point_count": 6012,
+          "strategy_maximum_drawdown": "-0.546913094769956744",
+          "strategy_terminal_wealth": "26.760589068963486614"
+        },
+        "stress": {
+          "benchmark_charged_action_times": [
+            "2018-07-01T00:01:00Z",
+            "2026-07-01T00:01:00Z"
+          ],
+          "benchmark_equity_path_digest": "07af6e6e7b128d63a2a60cfe5ffd8e77004a8bdae5e1c8e6e89fcde8dfe5026d",
+          "benchmark_equity_path_point_count": 5849,
+          "benchmark_maximum_drawdown": "-0.770813627910978658",
+          "benchmark_terminal_wealth": "9.125001345428218027",
+          "relative_to_benchmark": "1.897606750970318419",
+          "strategy_charged_action_times": [
+            "2019-05-01T00:01:00Z",
+            "2019-12-01T00:01:00Z",
+            "2020-02-01T00:01:00Z",
+            "2020-03-01T00:01:00Z",
+            "2020-05-01T00:01:00Z",
+            "2022-01-01T00:01:00Z",
+            "2023-02-01T00:01:00Z",
+            "2025-12-01T00:01:00Z"
+          ],
+          "strategy_charged_action_times_digest": "3ddfd55b84256229800965768752dcc41ed7a55c355dfd06f9f6a1a3b3b64abc",
+          "strategy_equity_path_digest": "4f8efc4f6b6473f2b0e1c6036e9a11a53c91944335d1987c37f3d7e2fae2ee22",
+          "strategy_equity_path_point_count": 6012,
+          "strategy_maximum_drawdown": "-0.546913094769956744",
+          "strategy_terminal_wealth": "26.440665501126043071"
+        }
+      }
+    },
+    "market_data_used": true,
+    "outcomes_revealed": true,
+    "sample_sufficiency": {
+      "all_pass": true,
+      "checks": {
+        "context_1": true,
+        "context_2": true,
+        "context_3": true,
+        "full": true
+      },
+      "observed_target_switches": {
+        "context_1": 5,
+        "context_2": 3,
+        "context_3": 2,
+        "full": 8
+      },
+      "thresholds": {
+        "context_1": 1,
+        "context_2": 1,
+        "context_3": 1,
+        "full": 4
+      }
+    },
+    "schedule": {
+      "context_1": {
+        "ledger": [
+          {
+            "comparison": "LE",
+            "instant": "2018-07-01T00:01:00Z",
+            "monthly_close": "6390.070000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-06",
+            "sma10": "8505.369000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-08-01T00:01:00Z",
+            "monthly_close": "7730.930000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-07",
+            "sma10": "8840.611000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-09-01T00:01:00Z",
+            "monthly_close": "7011.210000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-08",
+            "sma10": "8895.432000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-10-01T00:01:00Z",
+            "monthly_close": "6626.570000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-09",
+            "sma10": "8574.193000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-11-01T00:01:00Z",
+            "monthly_close": "6371.930000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-10",
+            "sma10": "7839.750000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-12-01T00:01:00Z",
+            "monthly_close": "4041.320000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-11",
+            "sma10": "7215.372000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-01-01T00:01:00Z",
+            "monthly_close": "3702.900000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-12",
+            "sma10": "6552.986000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-02-01T00:01:00Z",
+            "monthly_close": "3434.100000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-01",
+            "sma10": "6204.005000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-03-01T00:01:00Z",
+            "monthly_close": "3813.690000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-02",
+            "sma10": "5660.773000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-04-01T00:01:00Z",
+            "monthly_close": "4103.950000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-03",
+            "sma10": "5322.667000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-05-01T00:01:00Z",
+            "monthly_close": "5320.810000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-04",
+            "sma10": "5215.741000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-06-01T00:01:00Z",
+            "monthly_close": "8555.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-05",
+            "sma10": "5298.148000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-07-01T00:01:00Z",
+            "monthly_close": "10854.100000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-06",
+            "sma10": "5682.437000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-08-01T00:01:00Z",
+            "monthly_close": "10080.530000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-07",
+            "sma10": "6027.833000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-09-01T00:01:00Z",
+            "monthly_close": "9587.470000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-08",
+            "sma10": "6349.387000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-10-01T00:01:00Z",
+            "monthly_close": "8289.340000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-09",
+            "sma10": "6774.189000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-11-01T00:01:00Z",
+            "monthly_close": "9140.850000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-10",
+            "sma10": "7317.984000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-12-01T00:01:00Z",
+            "monthly_close": "7541.890000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-11",
+            "sma10": "7728.763000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-01-01T00:01:00Z",
+            "monthly_close": "7195.230000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-12",
+            "sma10": "8066.917000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-02-01T00:01:00Z",
+            "monthly_close": "9352.890000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-01",
+            "sma10": "8591.811000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-03-01T00:01:00Z",
+            "monthly_close": "8523.610000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-02",
+            "sma10": "8912.091000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-04-01T00:01:00Z",
+            "monthly_close": "6410.440000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-03",
+            "sma10": "8697.635000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-05-01T00:01:00Z",
+            "monthly_close": "8620.000000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-04",
+            "sma10": "8474.225000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-06-01T00:01:00Z",
+            "monthly_close": "9448.270000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-05",
+            "sma10": "8410.999000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-07-01T00:01:00Z",
+            "monthly_close": "9138.550000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-06",
+            "sma10": "8366.107000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-08-01T00:01:00Z",
+            "monthly_close": "11335.460000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-07",
+            "sma10": "8670.719000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-09-01T00:01:00Z",
+            "monthly_close": "11649.510000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-08",
+            "sma10": "8921.585000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-10-01T00:01:00Z",
+            "monthly_close": "10776.590000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-09",
+            "sma10": "9245.055000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-11-01T00:01:00Z",
+            "monthly_close": "13791.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-10",
+            "sma10": "9904.632000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-12-01T00:01:00Z",
+            "monthly_close": "19695.870000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-11",
+            "sma10": "10938.930000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-01-01T00:01:00Z",
+            "monthly_close": "28923.630000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-12",
+            "sma10": "12978.932000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-02-01T00:01:00Z",
+            "monthly_close": "33092.980000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-01",
+            "sma10": "15647.186000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-03-01T00:01:00Z",
+            "monthly_close": "45135.660000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-02",
+            "sma10": "19298.752000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-04-01T00:01:00Z",
+            "monthly_close": "58740.550000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-03",
+            "sma10": "24227.980000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-05-01T00:01:00Z",
+            "monthly_close": "57694.270000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-04",
+            "sma10": "29083.552000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-06-01T00:01:00Z",
+            "monthly_close": "37253.810000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-05",
+            "sma10": "31675.387000000000000000",
+            "target": 1,
+            "target_changed": false
+          }
+        ],
+        "ledger_digest": "603821c2cb768da79eae83f02f501f5ddb818e0a9d15661ed9f047da5606272f",
+        "monthly_action_count": 36,
+        "target_switch_count": 5
+      },
+      "context_2": {
+        "ledger": [
+          {
+            "comparison": "GT",
+            "instant": "2021-07-01T00:01:00Z",
+            "monthly_close": "35045.000000000000000000",
+            "previous_target": 0,
+            "signal_month": "2021-06",
+            "sma10": "34014.936000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-08-01T00:01:00Z",
+            "monthly_close": "41461.830000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-07",
+            "sma10": "37083.460000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-09-01T00:01:00Z",
+            "monthly_close": "47100.890000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-08",
+            "sma10": "40414.449000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-10-01T00:01:00Z",
+            "monthly_close": "43824.100000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-09",
+            "sma10": "42827.272000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-11-01T00:01:00Z",
+            "monthly_close": "61299.800000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-10",
+            "sma10": "46064.889000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-12-01T00:01:00Z",
+            "monthly_close": "56950.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-11",
+            "sma10": "48450.647000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-01-01T00:01:00Z",
+            "monthly_close": "46216.930000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-12",
+            "sma10": "48558.774000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-02-01T00:01:00Z",
+            "monthly_close": "38466.900000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-01",
+            "sma10": "46531.409000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-03-01T00:01:00Z",
+            "monthly_close": "43160.000000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-02",
+            "sma10": "45077.982000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-04-01T00:01:00Z",
+            "monthly_close": "45510.340000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-03",
+            "sma10": "45903.635000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-05-01T00:01:00Z",
+            "monthly_close": "37630.800000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-04",
+            "sma10": "46162.215000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-06-01T00:01:00Z",
+            "monthly_close": "31801.040000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-05",
+            "sma10": "45196.136000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-07-01T00:01:00Z",
+            "monthly_close": "19942.210000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-06",
+            "sma10": "42480.268000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-08-01T00:01:00Z",
+            "monthly_close": "23293.320000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-07",
+            "sma10": "40427.190000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-09-01T00:01:00Z",
+            "monthly_close": "20050.020000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-08",
+            "sma10": "36302.212000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-10-01T00:01:00Z",
+            "monthly_close": "19422.610000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-09",
+            "sma10": "32549.417000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-11-01T00:01:00Z",
+            "monthly_close": "20490.740000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-10",
+            "sma10": "29976.798000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-12-01T00:01:00Z",
+            "monthly_close": "17163.640000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-11",
+            "sma10": "27846.472000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2023-01-01T00:01:00Z",
+            "monthly_close": "16542.400000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-12",
+            "sma10": "25184.712000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-02-01T00:01:00Z",
+            "monthly_close": "23125.130000000000000000",
+            "previous_target": 0,
+            "signal_month": "2023-01",
+            "sma10": "22946.191000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-03-01T00:01:00Z",
+            "monthly_close": "23141.570000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-02",
+            "sma10": "21497.268000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-04-01T00:01:00Z",
+            "monthly_close": "28465.360000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-03",
+            "sma10": "21163.700000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-05-01T00:01:00Z",
+            "monthly_close": "29233.210000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-04",
+            "sma10": "22092.800000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-06-01T00:01:00Z",
+            "monthly_close": "27210.350000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-05",
+            "sma10": "22484.503000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-07-01T00:01:00Z",
+            "monthly_close": "30472.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-06",
+            "sma10": "23526.701000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-08-01T00:01:00Z",
+            "monthly_close": "29232.250000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-07",
+            "sma10": "24507.665000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-09-01T00:01:00Z",
+            "monthly_close": "25940.780000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-08",
+            "sma10": "25052.669000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-10-01T00:01:00Z",
+            "monthly_close": "26962.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-09",
+            "sma10": "26032.561000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-11-01T00:01:00Z",
+            "monthly_close": "34639.770000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-10",
+            "sma10": "27842.298000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-12-01T00:01:00Z",
+            "monthly_close": "37723.960000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-11",
+            "sma10": "29302.181000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-01-01T00:01:00Z",
+            "monthly_close": "42283.580000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-12",
+            "sma10": "31216.382000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-02-01T00:01:00Z",
+            "monthly_close": "42580.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-01",
+            "sma10": "32627.846000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-03-01T00:01:00Z",
+            "monthly_close": "61130.980000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-02",
+            "sma10": "35817.623000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-04-01T00:01:00Z",
+            "monthly_close": "71280.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-03",
+            "sma10": "40224.589000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-05-01T00:01:00Z",
+            "monthly_close": "60672.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-04",
+            "sma10": "43244.589000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-06-01T00:01:00Z",
+            "monthly_close": "67540.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-05",
+            "sma10": "47075.365000000000000000",
+            "target": 1,
+            "target_changed": false
+          }
+        ],
+        "ledger_digest": "06d33b0ba455d5dd81a570f6e5a7b8b85fd9137154b65b2dbbc8456a25c86922",
+        "monthly_action_count": 36,
+        "target_switch_count": 3
+      },
+      "context_3": {
+        "ledger": [
+          {
+            "comparison": "GT",
+            "instant": "2024-07-01T00:01:00Z",
+            "monthly_close": "62772.010000000000000000",
+            "previous_target": 0,
+            "signal_month": "2024-06",
+            "sma10": "50758.488000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-08-01T00:01:00Z",
+            "monthly_close": "64628.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-07",
+            "sma10": "54525.032000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-09-01T00:01:00Z",
+            "monthly_close": "58973.990000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-08",
+            "sma10": "56958.454000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-10-01T00:01:00Z",
+            "monthly_close": "63327.590000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-09",
+            "sma10": "59518.817000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-11-01T00:01:00Z",
+            "monthly_close": "70292.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-10",
+            "sma10": "62319.660000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-12-01T00:01:00Z",
+            "monthly_close": "96407.990000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-11",
+            "sma10": "67702.459000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-01-01T00:01:00Z",
+            "monthly_close": "93576.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-12",
+            "sma10": "70946.961000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-02-01T00:01:00Z",
+            "monthly_close": "102429.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-01",
+            "sma10": "74061.916000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-03-01T00:01:00Z",
+            "monthly_close": "84349.940000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-02",
+            "sma10": "76429.710000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-04-01T00:01:00Z",
+            "monthly_close": "82550.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-03",
+            "sma10": "77930.710000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-05-01T00:01:00Z",
+            "monthly_close": "94172.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-04",
+            "sma10": "81070.709000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-06-01T00:01:00Z",
+            "monthly_close": "104591.880000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-05",
+            "sma10": "85067.097000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-07-01T00:01:00Z",
+            "monthly_close": "107146.500000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-06",
+            "sma10": "89884.348000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-08-01T00:01:00Z",
+            "monthly_close": "115764.080000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-07",
+            "sma10": "95127.997000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-09-01T00:01:00Z",
+            "monthly_close": "108246.350000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-08",
+            "sma10": "98923.431000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-10-01T00:01:00Z",
+            "monthly_close": "114048.930000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-09",
+            "sma10": "100687.525000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-11-01T00:01:00Z",
+            "monthly_close": "109608.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-10",
+            "sma10": "102290.726000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2025-12-01T00:01:00Z",
+            "monthly_close": "90360.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-11",
+            "sma10": "101083.770000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-01-01T00:01:00Z",
+            "monthly_close": "87648.220000000000000000",
+            "previous_target": 0,
+            "signal_month": "2025-12",
+            "sma10": "101413.598000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-02-01T00:01:00Z",
+            "monthly_close": "78741.090000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-01",
+            "sma10": "101032.706000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-03-01T00:01:00Z",
+            "monthly_close": "66973.260000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-02",
+            "sma10": "98312.832000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-04-01T00:01:00Z",
+            "monthly_close": "68284.480000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-03",
+            "sma10": "94682.092000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-05-01T00:01:00Z",
+            "monthly_close": "76346.570000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-04",
+            "sma10": "91602.099000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-06-01T00:01:00Z",
+            "monthly_close": "73674.390000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-05",
+            "sma10": "87393.130000000000000000",
+            "target": 0,
+            "target_changed": false
+          }
+        ],
+        "ledger_digest": "26d0a61c3b89ca4b85e2564345864026c9ed9696d15e4f3314250bfc2fef1fac",
+        "monthly_action_count": 24,
+        "target_switch_count": 2
+      },
+      "full": {
+        "ledger": [
+          {
+            "comparison": "LE",
+            "instant": "2018-07-01T00:01:00Z",
+            "monthly_close": "6390.070000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-06",
+            "sma10": "8505.369000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-08-01T00:01:00Z",
+            "monthly_close": "7730.930000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-07",
+            "sma10": "8840.611000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-09-01T00:01:00Z",
+            "monthly_close": "7011.210000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-08",
+            "sma10": "8895.432000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-10-01T00:01:00Z",
+            "monthly_close": "6626.570000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-09",
+            "sma10": "8574.193000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-11-01T00:01:00Z",
+            "monthly_close": "6371.930000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-10",
+            "sma10": "7839.750000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2018-12-01T00:01:00Z",
+            "monthly_close": "4041.320000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-11",
+            "sma10": "7215.372000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-01-01T00:01:00Z",
+            "monthly_close": "3702.900000000000000000",
+            "previous_target": 0,
+            "signal_month": "2018-12",
+            "sma10": "6552.986000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-02-01T00:01:00Z",
+            "monthly_close": "3434.100000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-01",
+            "sma10": "6204.005000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-03-01T00:01:00Z",
+            "monthly_close": "3813.690000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-02",
+            "sma10": "5660.773000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-04-01T00:01:00Z",
+            "monthly_close": "4103.950000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-03",
+            "sma10": "5322.667000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-05-01T00:01:00Z",
+            "monthly_close": "5320.810000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-04",
+            "sma10": "5215.741000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-06-01T00:01:00Z",
+            "monthly_close": "8555.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-05",
+            "sma10": "5298.148000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-07-01T00:01:00Z",
+            "monthly_close": "10854.100000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-06",
+            "sma10": "5682.437000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-08-01T00:01:00Z",
+            "monthly_close": "10080.530000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-07",
+            "sma10": "6027.833000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-09-01T00:01:00Z",
+            "monthly_close": "9587.470000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-08",
+            "sma10": "6349.387000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-10-01T00:01:00Z",
+            "monthly_close": "8289.340000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-09",
+            "sma10": "6774.189000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2019-11-01T00:01:00Z",
+            "monthly_close": "9140.850000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-10",
+            "sma10": "7317.984000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2019-12-01T00:01:00Z",
+            "monthly_close": "7541.890000000000000000",
+            "previous_target": 1,
+            "signal_month": "2019-11",
+            "sma10": "7728.763000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-01-01T00:01:00Z",
+            "monthly_close": "7195.230000000000000000",
+            "previous_target": 0,
+            "signal_month": "2019-12",
+            "sma10": "8066.917000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-02-01T00:01:00Z",
+            "monthly_close": "9352.890000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-01",
+            "sma10": "8591.811000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-03-01T00:01:00Z",
+            "monthly_close": "8523.610000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-02",
+            "sma10": "8912.091000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2020-04-01T00:01:00Z",
+            "monthly_close": "6410.440000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-03",
+            "sma10": "8697.635000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-05-01T00:01:00Z",
+            "monthly_close": "8620.000000000000000000",
+            "previous_target": 0,
+            "signal_month": "2020-04",
+            "sma10": "8474.225000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-06-01T00:01:00Z",
+            "monthly_close": "9448.270000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-05",
+            "sma10": "8410.999000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-07-01T00:01:00Z",
+            "monthly_close": "9138.550000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-06",
+            "sma10": "8366.107000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-08-01T00:01:00Z",
+            "monthly_close": "11335.460000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-07",
+            "sma10": "8670.719000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-09-01T00:01:00Z",
+            "monthly_close": "11649.510000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-08",
+            "sma10": "8921.585000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-10-01T00:01:00Z",
+            "monthly_close": "10776.590000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-09",
+            "sma10": "9245.055000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-11-01T00:01:00Z",
+            "monthly_close": "13791.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-10",
+            "sma10": "9904.632000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2020-12-01T00:01:00Z",
+            "monthly_close": "19695.870000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-11",
+            "sma10": "10938.930000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-01-01T00:01:00Z",
+            "monthly_close": "28923.630000000000000000",
+            "previous_target": 1,
+            "signal_month": "2020-12",
+            "sma10": "12978.932000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-02-01T00:01:00Z",
+            "monthly_close": "33092.980000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-01",
+            "sma10": "15647.186000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-03-01T00:01:00Z",
+            "monthly_close": "45135.660000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-02",
+            "sma10": "19298.752000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-04-01T00:01:00Z",
+            "monthly_close": "58740.550000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-03",
+            "sma10": "24227.980000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-05-01T00:01:00Z",
+            "monthly_close": "57694.270000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-04",
+            "sma10": "29083.552000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-06-01T00:01:00Z",
+            "monthly_close": "37253.810000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-05",
+            "sma10": "31675.387000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-07-01T00:01:00Z",
+            "monthly_close": "35045.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-06",
+            "sma10": "34014.936000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-08-01T00:01:00Z",
+            "monthly_close": "41461.830000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-07",
+            "sma10": "37083.460000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-09-01T00:01:00Z",
+            "monthly_close": "47100.890000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-08",
+            "sma10": "40414.449000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-10-01T00:01:00Z",
+            "monthly_close": "43824.100000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-09",
+            "sma10": "42827.272000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-11-01T00:01:00Z",
+            "monthly_close": "61299.800000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-10",
+            "sma10": "46064.889000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2021-12-01T00:01:00Z",
+            "monthly_close": "56950.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-11",
+            "sma10": "48450.647000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-01-01T00:01:00Z",
+            "monthly_close": "46216.930000000000000000",
+            "previous_target": 1,
+            "signal_month": "2021-12",
+            "sma10": "48558.774000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-02-01T00:01:00Z",
+            "monthly_close": "38466.900000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-01",
+            "sma10": "46531.409000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-03-01T00:01:00Z",
+            "monthly_close": "43160.000000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-02",
+            "sma10": "45077.982000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-04-01T00:01:00Z",
+            "monthly_close": "45510.340000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-03",
+            "sma10": "45903.635000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-05-01T00:01:00Z",
+            "monthly_close": "37630.800000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-04",
+            "sma10": "46162.215000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-06-01T00:01:00Z",
+            "monthly_close": "31801.040000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-05",
+            "sma10": "45196.136000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-07-01T00:01:00Z",
+            "monthly_close": "19942.210000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-06",
+            "sma10": "42480.268000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-08-01T00:01:00Z",
+            "monthly_close": "23293.320000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-07",
+            "sma10": "40427.190000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-09-01T00:01:00Z",
+            "monthly_close": "20050.020000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-08",
+            "sma10": "36302.212000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-10-01T00:01:00Z",
+            "monthly_close": "19422.610000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-09",
+            "sma10": "32549.417000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-11-01T00:01:00Z",
+            "monthly_close": "20490.740000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-10",
+            "sma10": "29976.798000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2022-12-01T00:01:00Z",
+            "monthly_close": "17163.640000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-11",
+            "sma10": "27846.472000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2023-01-01T00:01:00Z",
+            "monthly_close": "16542.400000000000000000",
+            "previous_target": 0,
+            "signal_month": "2022-12",
+            "sma10": "25184.712000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-02-01T00:01:00Z",
+            "monthly_close": "23125.130000000000000000",
+            "previous_target": 0,
+            "signal_month": "2023-01",
+            "sma10": "22946.191000000000000000",
+            "target": 1,
+            "target_changed": true
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-03-01T00:01:00Z",
+            "monthly_close": "23141.570000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-02",
+            "sma10": "21497.268000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-04-01T00:01:00Z",
+            "monthly_close": "28465.360000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-03",
+            "sma10": "21163.700000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-05-01T00:01:00Z",
+            "monthly_close": "29233.210000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-04",
+            "sma10": "22092.800000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-06-01T00:01:00Z",
+            "monthly_close": "27210.350000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-05",
+            "sma10": "22484.503000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-07-01T00:01:00Z",
+            "monthly_close": "30472.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-06",
+            "sma10": "23526.701000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-08-01T00:01:00Z",
+            "monthly_close": "29232.250000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-07",
+            "sma10": "24507.665000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-09-01T00:01:00Z",
+            "monthly_close": "25940.780000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-08",
+            "sma10": "25052.669000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-10-01T00:01:00Z",
+            "monthly_close": "26962.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-09",
+            "sma10": "26032.561000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-11-01T00:01:00Z",
+            "monthly_close": "34639.770000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-10",
+            "sma10": "27842.298000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2023-12-01T00:01:00Z",
+            "monthly_close": "37723.960000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-11",
+            "sma10": "29302.181000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-01-01T00:01:00Z",
+            "monthly_close": "42283.580000000000000000",
+            "previous_target": 1,
+            "signal_month": "2023-12",
+            "sma10": "31216.382000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-02-01T00:01:00Z",
+            "monthly_close": "42580.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-01",
+            "sma10": "32627.846000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-03-01T00:01:00Z",
+            "monthly_close": "61130.980000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-02",
+            "sma10": "35817.623000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-04-01T00:01:00Z",
+            "monthly_close": "71280.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-03",
+            "sma10": "40224.589000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-05-01T00:01:00Z",
+            "monthly_close": "60672.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-04",
+            "sma10": "43244.589000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-06-01T00:01:00Z",
+            "monthly_close": "67540.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-05",
+            "sma10": "47075.365000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-07-01T00:01:00Z",
+            "monthly_close": "62772.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-06",
+            "sma10": "50758.488000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-08-01T00:01:00Z",
+            "monthly_close": "64628.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-07",
+            "sma10": "54525.032000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-09-01T00:01:00Z",
+            "monthly_close": "58973.990000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-08",
+            "sma10": "56958.454000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-10-01T00:01:00Z",
+            "monthly_close": "63327.590000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-09",
+            "sma10": "59518.817000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-11-01T00:01:00Z",
+            "monthly_close": "70292.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-10",
+            "sma10": "62319.660000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2024-12-01T00:01:00Z",
+            "monthly_close": "96407.990000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-11",
+            "sma10": "67702.459000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-01-01T00:01:00Z",
+            "monthly_close": "93576.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2024-12",
+            "sma10": "70946.961000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-02-01T00:01:00Z",
+            "monthly_close": "102429.560000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-01",
+            "sma10": "74061.916000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-03-01T00:01:00Z",
+            "monthly_close": "84349.940000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-02",
+            "sma10": "76429.710000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-04-01T00:01:00Z",
+            "monthly_close": "82550.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-03",
+            "sma10": "77930.710000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-05-01T00:01:00Z",
+            "monthly_close": "94172.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-04",
+            "sma10": "81070.709000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-06-01T00:01:00Z",
+            "monthly_close": "104591.880000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-05",
+            "sma10": "85067.097000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-07-01T00:01:00Z",
+            "monthly_close": "107146.500000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-06",
+            "sma10": "89884.348000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-08-01T00:01:00Z",
+            "monthly_close": "115764.080000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-07",
+            "sma10": "95127.997000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-09-01T00:01:00Z",
+            "monthly_close": "108246.350000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-08",
+            "sma10": "98923.431000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-10-01T00:01:00Z",
+            "monthly_close": "114048.930000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-09",
+            "sma10": "100687.525000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "GT",
+            "instant": "2025-11-01T00:01:00Z",
+            "monthly_close": "109608.010000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-10",
+            "sma10": "102290.726000000000000000",
+            "target": 1,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2025-12-01T00:01:00Z",
+            "monthly_close": "90360.000000000000000000",
+            "previous_target": 1,
+            "signal_month": "2025-11",
+            "sma10": "101083.770000000000000000",
+            "target": 0,
+            "target_changed": true
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-01-01T00:01:00Z",
+            "monthly_close": "87648.220000000000000000",
+            "previous_target": 0,
+            "signal_month": "2025-12",
+            "sma10": "101413.598000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-02-01T00:01:00Z",
+            "monthly_close": "78741.090000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-01",
+            "sma10": "101032.706000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-03-01T00:01:00Z",
+            "monthly_close": "66973.260000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-02",
+            "sma10": "98312.832000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-04-01T00:01:00Z",
+            "monthly_close": "68284.480000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-03",
+            "sma10": "94682.092000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-05-01T00:01:00Z",
+            "monthly_close": "76346.570000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-04",
+            "sma10": "91602.099000000000000000",
+            "target": 0,
+            "target_changed": false
+          },
+          {
+            "comparison": "LE",
+            "instant": "2026-06-01T00:01:00Z",
+            "monthly_close": "73674.390000000000000000",
+            "previous_target": 0,
+            "signal_month": "2026-05",
+            "sma10": "87393.130000000000000000",
+            "target": 0,
+            "target_changed": false
+          }
+        ],
+        "ledger_digest": "d48b9a2826f0be146689ed4ba99e4c6d61882b93092011102cde280046aea1df",
+        "monthly_action_count": 96,
+        "target_switch_count": 8
+      }
+    },
+    "signals_and_target_ledger_computed": true,
+    "source_binding_digest": "c5684b484a8815b77c696428d860c040450a78894e47f43c3f0b91fa74693863",
+    "source_identity": "41fa0e2f390f90ad32058258ec9f51f2c691a4c424756b7517361742ddcaff58"
+  },
+  "recomputed_core_digest": "43d3a9c186d8f28b88605ea29cdace01a068a13b2399c8bd465f95c387e930c4",
+  "seal_canonical_digest": "545ecc3ed202e57fa05ce00eba2fead007342ccc4921bafa02fe51a7f9451d41",
+  "semantic_digest": "6122a5cac93570b08303b9225bf3b1344727b1285c5f637356f1dffcc22c6107",
+  "source_binding_digest": "c5684b484a8815b77c696428d860c040450a78894e47f43c3f0b91fa74693863",
+  "source_manifest_digest": "ce52b8d7b77f2e6f40d59d128117d0085cf95a4d0f67e465992ed1320a5fce36"
+}

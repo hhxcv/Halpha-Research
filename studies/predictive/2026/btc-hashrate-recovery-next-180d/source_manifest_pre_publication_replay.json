@@ -1,0 +1,27 @@
+{
+  "checkpoint_content_digest": "e6f2946f64f83df0dd755c318a58a2e43075f5079b2333faa1974518e8ab4894",
+  "checkpoint_sha256": "915fb9b18730da3ef67948005aca0d39a435762076ae24649d477d8e319f858c",
+  "content_digest": "a02b5b9b0e6667195064af3512f39d507b9137fe60cae8fddf7e3038239ed774",
+  "evidence_design": "SEQUENTIAL_REPLAY_NOT_UNTOUCHED_HOLDOUT",
+  "generated_at_utc": "2026-07-23T01:40:07Z",
+  "phase": "pre_publication_replay",
+  "phase_boundary": {
+    "end_exclusive": "2019-10-30",
+    "start": "2010-09-16"
+  },
+  "prior_phase_bundle": null,
+  "product_effects": "NONE",
+  "schema_version": 1,
+  "source": {
+    "acquired_at_utc": "2026-07-22T17:10:04.544372+00:00",
+    "bytes": 1178046,
+    "parent_manifest_path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\source-manifest.json",
+    "parent_manifest_sha256": "2cdd23b899ff2e9c8917a300a1a3cbe205e6e228a977f55dc874416d5fd72310",
+    "path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\raw\\coinmetrics-btc.json",
+    "provider": "Coin Metrics Community API current-vintage cache reuse",
+    "sha256": "a3db438f73d903d22a4260be36b85da784e2d3a5f5122b62ea21199b870f874d",
+    "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD%2CCapMVRVCur%2CCapMrktCurUSD%2CHashRate&frequency=1d&start_time=2010-07-18&end_time=2026-07-21&page_size=10000&paging_from=start"
+  },
+  "source_identity_digest": "3850cc23cc1067481a416baf99e4ed8a3f4241f9eb6a2043e792ad7daed05a7f",
+  "study_sha256": "37d794e15e53b961ff5936920e2fd72bc20704792e3ce29d6cfd1fbb1ec446af"
+}

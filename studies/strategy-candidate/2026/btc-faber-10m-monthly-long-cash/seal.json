@@ -1,0 +1,20 @@
+{
+  "archive_count": 203,
+  "artifact": "semantic_seal",
+  "canonical_digest": "3fce247bde336bc189a00bd6c8048984cc526d3ba550d77de61992736ffb69d8",
+  "checkpoint_canonical_digest": "8c6fe0c5956909dbecc6251437cd4b3f60e1fcd1f77cd2183b0e696053a64fe6",
+  "created_at_utc": "2026-07-23T21:01:26.134621Z",
+  "market_data_used": false,
+  "outcomes_computed": false,
+  "retained_object_count": 406,
+  "sealed_by": "root",
+  "semantic_digest": "080d7388fbdbd7088f92c40d0dc563e2720c2b7f2bf0db4d7c408ec054901158",
+  "semantic_file_sha256": {
+    "README.md": "e38f30298ecbfc07322ca71080ec7345c8873182716bb5b6065df3d50d13f05f",
+    "checkpoint.json": "2b8838cd564d60403fd24f8c06236aa726724bea77f30def8466cfde54b98db9",
+    "preregistration.md": "8bf8b875ad1d341c5b5970c8999aa03774ac848d7939fb6219529d6ee3e21685",
+    "sources.md": "1e83b439fb292b02f0bcd0bf33ce6cabdeb2989f475ace0bb569d5a74d5c84a9",
+    "study.py": "c25e9c1e771dabd1cea2707fe7c0b275d438681e19cf73d6d974d0582ec8d921"
+  },
+  "source_contract_digest": "f85f0160404305d4039415c3d1af364690a9c284c814051bba0782b0b2ce7550"
+}

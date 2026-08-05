@@ -1,0 +1,49 @@
+{
+  "computed_bti_path": false,
+  "computed_outcomes": false,
+  "coverage": {
+    "evaluation_first_action": "2023-10-16",
+    "monthly_archives": [
+      "2023-04",
+      "2026-06"
+    ],
+    "reference_count": 1167,
+    "reference_first": "2023-04-20",
+    "reference_last": "2026-06-29",
+    "required_terminal_daily_archive": "BTCUSDT-1h-2026-07-01.zip",
+    "source_end": "2026-06-30",
+    "source_start": "2023-04-20",
+    "split": "2025-02-21",
+    "terminal_action": null,
+    "terminal_mark": "2026-06-30"
+  },
+  "expected_key_contract_digest": "77a493ff37dc1466f52cb6a872f38276ef8a088aee79fec53ea3c47eaad6492a",
+  "schema_version": 1,
+  "seal_semantic_digest": "b03fc4fa17e3d48b0ba1f1c684ed937ecea10ef6b59a060fe0c10b21eee2e3ef",
+  "source_contract": {
+    "expected_role_counts": {
+      "BASE_ACTION_OPEN": 677,
+      "BASE_MARK_OPEN": 989,
+      "REFERENCE_CLOSE": 1167,
+      "STRESS_ACTION_OPEN": 677,
+      "STRESS_MARK_OPEN": 989
+    },
+    "expected_unique_keys": 3145,
+    "matched_unique_keys": 3145,
+    "raw_diagnostics": {
+      "consumed_rows": 3145,
+      "duplicate_non_consumed_timestamps": 0,
+      "invalid_close_time_rows": 0,
+      "non_consumed_rows": 25367,
+      "non_exact_timestamps": 0,
+      "samples": [],
+      "short_or_invalid_ohlc_rows": 0,
+      "timestamp_parse_errors": 0,
+      "total_rows": 28512
+    },
+    "strict_issue_count": 0,
+    "strict_issue_samples": []
+  },
+  "source_identity_digest": "cd47e4c2f09357989c22e98d61256cc2b2931d4f12f9b31182c7c7a4b2f31e1d",
+  "status": "PASS"
+}

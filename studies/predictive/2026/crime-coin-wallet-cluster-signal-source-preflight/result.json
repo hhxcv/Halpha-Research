@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE",
+  "research_kind": "PREDICTIVE",
+  "claim_strength": "EXPOSED_CASE_RECONSTRUCTION_AND_SOURCE_FEASIBILITY_ONLY",
+  "timezone": "Asia/Shanghai",
+  "fixed_replay_sha256": "3266dc9d596677c610a510b8182e0e5873c2ba0ff27627c3497ce8c098431942",
+  "myx": {
+    "chain": "bsc",
+    "token": "0xd82544bf0dfe8385ef8fa34d67e6e4940cc63e16",
+    "pool": "0x6ec31af1bb9a72aacec12e4ded508861b05f4503",
+    "wbnb": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+    "common_recipient": "0x0303e4fe3d5a3d4f225e7690f038786648657b2b",
+    "window_start_local": "2025-08-04T18:32:03+08:00",
+    "window_end_local": "2025-08-05T18:32:03+08:00",
+    "from_block": 56407313,
+    "to_block": 56522503,
+    "published_wallets": [
+      "0x0e1b19fcb76165120ab6fa9bd8be9062849427f1",
+      "0xe5ada4ffebdffe51c44389d79d61739d11a0b858",
+      "0xcf7d3acab025eb35f958e29423624ca0cb7730c7",
+      "0x90b8328962ba55e406fbbd52fda484201f60431b",
+      "0x9e6deda3ed0dd5bc2fcec855726560f4e5ef23cb",
+      "0x52d3d55a9c94282ddf08a0216dd890693ff5fc60"
+    ],
+    "all_myx_transfer_logs_to_recipient": 2435,
+    "all_myx_amount_to_recipient": "7284346.698010755687898112",
+    "published_wallet_unique_successful_transactions": 2239,
+    "published_wallet_myx_amount": "6764952.432609381426829824",
+    "published_wallet_wbnb_to_pool": "5141.297166278529829264",
+    "shared_execution_contract": "0x8f3930b7594232805dd780dc3b02f02cbf44016a",
+    "shared_method_selector": "0x4d6d5089",
+    "all_published_wallet_transfers_from_main_pool": true,
+    "all_published_wallet_receipts_successful": true,
+    "wallet_aggregates": [
+      {
+        "wallet": "0x0e1b19fcb76165120ab6fa9bd8be9062849427f1",
+        "transactions": 423,
+        "myx": "1187535.103692852999092160",
+        "wbnb": "755.621662204083826075",
+        "min_block": 56407913,
+        "max_block": 56522192,
+        "min_nonce": 150132,
+        "max_nonce": 150920,
+        "nonce_gaps": 366
+      },
+      {
+        "wallet": "0xe5ada4ffebdffe51c44389d79d61739d11a0b858",
+        "transactions": 317,
+        "myx": "1048543.513950795771695744",
+        "wbnb": "975.099669287111905472",
+        "min_block": 56407649,
+        "max_block": 56521926,
+        "min_nonce": 164732,
+        "max_nonce": 165407,
+        "nonce_gaps": 359
+      },
+      {
+        "wallet": "0xcf7d3acab025eb35f958e29423624ca0cb7730c7",
+        "transactions": 425,
+        "myx": "1223556.101530641336097152",
+        "wbnb": "763.932247434144845813",
+        "min_block": 56407481,
+        "max_block": 56522143,
+        "min_nonce": 150147,
+        "max_nonce": 150922,
+        "nonce_gaps": 351
+      },
+      {
+        "wallet": "0x90b8328962ba55e406fbbd52fda484201f60431b",
+        "transactions": 301,
+        "myx": "931571.727778390022151104",
+        "wbnb": "902.256869610593702258",
+        "min_block": 56409633,
+        "max_block": 56521982,
+        "min_nonce": 165838,
+        "max_nonce": 166506,
+        "nonce_gaps": 368
+      },
+      {
+        "wallet": "0x9e6deda3ed0dd5bc2fcec855726560f4e5ef23cb",
+        "transactions": 302,
+        "myx": "990416.065772881211967904",
+        "wbnb": "893.938518136923952776",
+        "min_block": 56407641,
+        "max_block": 56521946,
+        "min_nonce": 167064,
+        "max_nonce": 167741,
+        "nonce_gaps": 376
+      },
+      {
+        "wallet": "0x52d3d55a9c94282ddf08a0216dd890693ff5fc60",
+        "transactions": 471,
+        "myx": "1383329.919883820085825760",
+        "wbnb": "850.448199605671596870",
+        "min_block": 56407365,
+        "max_block": 56522192,
+        "min_nonce": 150093,
+        "max_nonce": 150934,
+        "nonce_gaps": 371
+      }
+    ],
+    "published_claim": {
+      "transactions": 2240,
+      "myx_minimum": "6720000",
+      "usd_approx": "3924000"
+    },
+    "reproduction_status": "NEAR_EXACT_NUMERIC_AND_STRONG_BEHAVIOURAL_CONFIRMATION"
+  },
+  "coai": {
+    "chain": "bsc",
+    "token": "0x0a8d6c86e1bce73fe4d0bd531e1a567306836ea5",
+    "main_pair": "0x778121b464151fe5d931587c457e48fcaaa0dc7a",
+    "claimed_wallet_count": 60,
+    "claimed_funding_local": "2025-03-25T19:00:00+08:00 approximately",
+    "bubblemaps_post_local": "2025-10-17T00:49:34+08:00",
+    "claimed_common_funding": "1 BNB from Binance",
+    "claimed_behaviour": "thousands of automated Binance Alpha transactions",
+    "full_wallet_list_publicly_available": false,
+    "independent_chain_replay_status": "BLOCKED_BY_MISSING_ADDRESS_LIST",
+    "alternative_interpretation": "external cross-token Binance Alpha arbitrage or quantitative trading group",
+    "core_team_link": "NO_PUBLIC_EVIDENCE_IN_BUBBLEMAPS_REPORT"
+  },
+  "limitations": [
+    "Both cases were selected after their price outcomes and public investigations were known.",
+    "MYX public RPC replay uses an undocumented historical-filter compatibility path rather than a production-grade indexed source.",
+    "MYX exact 24-hour counts do not equal the analyst's reported counts.",
+    "COAI's full 60-wallet address list was not public, preventing independent transaction-level replay.",
+    "Common CEX funding, a shared router or a shared deposit address does not alone prove common beneficial ownership or manipulation intent.",
+    "No matched-negative cohort, alert denominator, untouched interval or after-cost trading test was run."
+  ]
+}

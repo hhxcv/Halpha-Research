@@ -1,0 +1,31 @@
+{
+  "artifact": "source_manifest",
+  "candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2",
+  "canonical_digest": "ce52b8d7b77f2e6f40d59d128117d0085cf95a4d0f67e465992ed1320a5fce36",
+  "created_at_utc": "2026-07-24T04:01:42.057148Z",
+  "fetch_manifest_digest": "b7197d5d081dcf34d78879b04e83b735fe2d9726fc667c783b8ec8cdf015c39a",
+  "market_data_used_for_integrity_only": true,
+  "outcomes_computed": false,
+  "pre_result_review_digest": "3a57877689eba5f3b6f87d0ae7711d423b32688fdb3ea4e3c38a6eaae90a83e3",
+  "prices_persisted": false,
+  "seal_canonical_digest": "545ecc3ed202e57fa05ce00eba2fead007342ccc4921bafa02fe51a7f9451d41",
+  "semantic_digest": "6122a5cac93570b08303b9225bf3b1344727b1285c5f637356f1dffcc22c6107",
+  "source_binding_digest": "c5684b484a8815b77c696428d860c040450a78894e47f43c3f0b91fa74693863",
+  "source_contract_digest": "f85f0160404305d4039415c3d1af364690a9c284c814051bba0782b0b2ce7550",
+  "source_identity": "41fa0e2f390f90ad32058258ec9f51f2c691a4c424756b7517361742ddcaff58",
+  "structural_summary": {
+    "archive_count": 203,
+    "daily_rows_validated": 3225,
+    "execution_daily_range_cross_checks": 96,
+    "execution_keys_bound": 97,
+    "first_day_split_low_keys_bound": 97,
+    "minute_rows_validated": 139680,
+    "price_values_persisted_by_preflight": false,
+    "retained_object_count": 406,
+    "signals_or_returns_computed_by_preflight": false,
+    "timestamp_unit_row_counts": {
+      "microseconds": 27906,
+      "milliseconds": 114999
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "claim_limit": "even two PASS gates support only a historical predictive screen; a separately frozen, sufficient set of future untouched events is required before any stronger claim",
+  "comparators": [
+    "PriceUSD SMA10/20 upward-cross event baseline only; not an H-to-P test",
+    "every eligible reference day unconditional 180-day return"
+  ],
+  "content_digest": "e6f2946f64f83df0dd755c318a58a2e43075f5079b2333faa1974518e8ab4894",
+  "environment": {
+    "python": "3.13.14"
+  },
+  "framework_decision": "standard-library rolling means, event grouping and deterministic bootstrap are small and auditable; no new third-party dependency is introduced",
+  "frozen_file_sha256": {
+    "README.md": "c647f9b1984a4a3afee09e1f6db321e20d3a261177a9d79c16cda971e4964c62",
+    "preregistration.md": "3ff1fadff312593368b31fe58ecbaa8f024de4135ab79f87ff6db2f7b85cf8ac",
+    "sources.md": "91109a50d370c31323c5ea9846c393334f4b86820a512a02a6efcfb1d872a2bf",
+    "study.py": "37d794e15e53b961ff5936920e2fd72bc20704792e3ce29d6cfd1fbb1ec446af"
+  },
+  "gates": {
+    "post_publication_replay": {
+      "minimum_bootstrap_vs_each": 0.8,
+      "minimum_hash_clusters": 4,
+      "minimum_hash_clusters_per_era": 2,
+      "minimum_hit_rate": 0.6,
+      "minimum_mean_simple_excess": 0.1,
+      "minimum_price_clusters_per_era": 2
+    },
+    "pre_publication_replay": {
+      "minimum_bootstrap_vs_each": 0.8,
+      "minimum_hash_clusters": 6,
+      "minimum_hash_clusters_per_era": 2,
+      "minimum_hash_events": 12,
+      "minimum_hit_rate": 0.6,
+      "minimum_mean_simple_excess": 0.1,
+      "minimum_price_clusters_per_era": 2
+    }
+  },
+  "generated_at_utc": "2026-07-23T01:40:07Z",
+  "known_exposure": "all history is current-vintage and broadly exposed; phases are sequential replays, not untouched holdouts, and sealing only prevents within-question tuning",
+  "phase_eras": {
+    "post_publication_replay": [
+      {
+        "end_exclusive": "2024-04-20",
+        "name": "publication_to_2024_halving",
+        "start": "2019-10-30"
+      },
+      {
+        "end_exclusive": "2026-01-21",
+        "name": "post_2024_halving",
+        "start": "2024-04-20"
+      }
+    ],
+    "pre_publication_replay": [
+      {
+        "end_exclusive": "2012-11-28",
+        "name": "pre_2012_halving",
+        "start": "2010-09-16"
+      },
+      {
+        "end_exclusive": "2016-07-09",
+        "name": "2012_to_2016_halving",
+        "start": "2012-11-28"
+      },
+      {
+        "end_exclusive": "2019-10-30",
+        "name": "2016_halving_to_publication",
+        "start": "2016-07-09"
+      }
+    ]
+  },
+  "phases": {
+    "post_publication_replay": [
+      "2019-10-30",
+      "2026-01-21"
+    ],
+    "pre_publication_replay": [
+      "2010-09-16",
+      "2019-10-30"
+    ]
+  },
+  "pre_checkpoint_attempts_sha256": "8f6e49503fc575346ed9740cc5b74b157b59ca53f7ee6aa6921f17b9ed1f2cb8",
+  "predictor_id": "RESEARCH_BTC_HASHRATE_SMA30_60_RECOVERY_NEXT180D_2026",
+  "primary_hypothesis": "HashRate SMA30(t) > SMA60(t) after SMA30(t-1) <= SMA60(t-1), using only complete, contiguous UTC daily windows without interpolation",
+  "product_effects": "NONE",
+  "publication_date": "2019-10-30",
+  "question": "Does a daily BTC HashRate SMA30 upward cross of SMA60 predict a superior next-180-day BTC return versus PriceUSD SMA10/20 recovery events and unconditional 180-day holding?",
+  "research_kind": "PREDICTIVE",
+  "research_requirements_sha256": "a3ca6a16eda85ef9f9fea11f12cb6ff83195fa93095004832d5b974a49368ed1",
+  "schema_version": 1,
+  "source": {
+    "parent_manifest_path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\source-manifest.json",
+    "parent_manifest_sha256": "2cdd23b899ff2e9c8917a300a1a3cbe205e6e228a977f55dc874416d5fd72310",
+    "raw_path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\raw\\coinmetrics-btc.json",
+    "raw_sha256": "a3db438f73d903d22a4260be36b85da784e2d3a5f5122b62ea21199b870f874d",
+    "vintage": "CURRENT_VINTAGE_NOT_POINT_IN_TIME"
+  },
+  "stage_open_rule": "post_publication_replay can open only after pre_publication_replay gate PASS",
+  "statistics": {
+    "baseline_era_match": "price and unconditional baselines use candidate-covered fixed eras",
+    "best_cluster_removal": "remove the highest-simple-return candidate cluster, delete price clusters and unconditional labels whose full target intervals overlap it, then rematch eras",
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 20260723,
+    "candidate_price_bootstrap": "resample clusters independently within each fixed era",
+    "cluster_era_assignment": "era containing the cluster's first reference date",
+    "cluster_outcome": "arithmetic mean of member event outcomes",
+    "event_clusters": "connected components of overlapping [t+2,t+182] target intervals; fixed-horizon equivalence is consecutive reference-date gap <=180 days",
+    "hit_rate": "era-equal weighted share of clusters with positive mean simple return",
+    "phase_seed_offsets": {
+      "post_publication_replay": 100000,
+      "pre_publication_replay": 0
+    },
+    "point_weighting": "fixed eras equal-weighted; clusters equal-weighted within era",
+    "unconditional_block_days": 180,
+    "unconditional_bootstrap": "resample circular 180-day blocks independently within each fixed era",
+    "weighted_median": "lower weighted median (first value reaching cumulative weight 0.5)"
+  },
+  "target": {
+    "anchor": "PriceUSD at t+2",
+    "availability": "complete day t is conservatively evaluable on date t+2",
+    "end": "PriceUSD at t+182",
+    "horizon_days": 180,
+    "interpretation": "predictive reference-price label, never executable PnL",
+    "outputs": [
+      "simple_return",
+      "log_return"
+    ]
+  }
+}

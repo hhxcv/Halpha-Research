@@ -1,0 +1,81 @@
+{
+  "artifacts": {
+    "classifications_sha256": "95b67a01fdfa20a161d8ba35bc4d683d0da084d0df7213eb688371fbb45248dd",
+    "sample_sha256": "3e4488a7c32aa6823c78a5da77eb6a47ffce8f688998eede3a6a9e2549714a09",
+    "source_manifest_sha256": "3f1856ac59ae4f9f7732ebb1e3a63576d5a6633e1f3107f620649fe60dca5ae5",
+    "study_py_sha256": "c54503b68f6df33e3634f59f8a66cc85c3095b9799904fcaa81cf9812dc90161"
+  },
+  "conclusion": "SUPPORTS_WITHIN_SCOPE",
+  "coverage": {
+    "identity_mapping": 1.0,
+    "integrity_route": 1.0,
+    "project_kind": 1.0,
+    "project_substance_route": 1.0
+  },
+  "distributions": {
+    "integrity_route": {
+      "ENHANCED_TECHNICAL_DUE_DILIGENCE": 25,
+      "NATIVE_OR_UNSUPPORTED_CHAIN_NOT_AUTOMATICALLY_ASSESSED": 22,
+      "STANDARD_REVIEW_NO_MATERIAL_AUTOMATED_FLAG_OBSERVED": 1
+    },
+    "mapping_status": {
+      "EXACT_ID_AMONG_SYMBOL_COLLISIONS_TENTATIVE": 5,
+      "EXACT_NAME_AMONG_SYMBOL_COLLISIONS_TENTATIVE": 2,
+      "MANUAL_EXACT_SYMBOL_OVERRIDE_FROM_REVIEW": 17,
+      "MANUAL_EXCHANGE_ALIAS_OVERRIDE_FROM_REVIEW": 2,
+      "UNIQUE_EXACT_SYMBOL_TENTATIVE": 22
+    },
+    "project_kind": {
+      "CONSUMER_GAMING_OR_PAYMENT_APP": 4,
+      "DEFI_PROTOCOL_OR_APP": 10,
+      "EXCHANGE_OR_PLATFORM_TOKEN": 1,
+      "HYBRID_MEME_WITH_PROJECT_CLAIM": 5,
+      "INFRASTRUCTURE_OR_MIDDLEWARE": 1,
+      "MEME_COMMUNITY_FIRST": 8,
+      "NATIVE_NETWORK": 14,
+      "OTHER_PROJECT_OR_ASSET_CLAIM": 5
+    },
+    "project_substance": {
+      "COMMUNITY_FIRST_NO_PRODUCT_EXPECTATION": 8,
+      "DORMANT_OR_LIMITED_PUBLIC_DELIVERY_SIGNAL": 2,
+      "PROJECT_IDENTITY_ONLY_NO_PILOT_ACTIVITY_EVIDENCE": 31,
+      "RECENT_PUBLIC_DELIVERY_OBSERVED": 7
+    },
+    "stratum": {
+      "AI": 8,
+      "CONSUMER_PAYMENT": 6,
+      "DEFI": 8,
+      "MEME": 10,
+      "NETWORK_INFRA": 8,
+      "NEW_EVENT": 4,
+      "UNTYPED": 4
+    },
+    "token_project_link": {
+      "NATIVE_NETWORK_ASSET": 14,
+      "NO_PRODUCT_VALUE_LINK_EXPECTED": 8,
+      "PROJECT_LINK_REQUIRES_MANUAL_REVIEW": 6,
+      "UNRESOLVED_REQUIRES_PROJECT_REVIEW": 20
+    }
+  },
+  "evidence_cutoff_utc": "2026-07-26T17:17:51Z",
+  "gates": {
+    "identity_mapping_coverage": true,
+    "integrity_route_coverage": true,
+    "project_kind_coverage": true,
+    "project_substance_route_coverage": true,
+    "required_manual_reviews_complete": true,
+    "sample_exact_and_unique": true
+  },
+  "not_claimed": [
+    "fraud or manipulation finding",
+    "asset safety",
+    "project quality ranking",
+    "predictability",
+    "strategy profitability",
+    "product eligibility"
+  ],
+  "required_review_assets": [],
+  "reviewed_required_assets": [],
+  "sample_rows": 48,
+  "scope": "fixed 48-asset current Binance sample; discovery and research routing only"
+}

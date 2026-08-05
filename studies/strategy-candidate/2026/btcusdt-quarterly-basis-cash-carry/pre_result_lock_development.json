@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "e1688e078a5a8930e8db781f242dc2ad23302080e973182ddb24312bd9056efe",
+  "content_digest": "269002384e5c1553da81c1e0ec24fe2edaaa867b5bcf707ae2f8316757ee3057",
+  "created_at": "2026-07-22T23:30:43Z",
+  "manifest_content_identity": "f9d84d0fa9b22a90eecbcf9a9b4e39cfbfcd23693923e08c1f95e561731b3110",
+  "manifest_sha256": "f0f1a9ffce30f85d7d46e2e8056a3807eafc31abbe8ee184d95d73dc5f445abc",
+  "phase": "development",
+  "rule_state": "FROZEN_BEFORE_PRICE_RESULT",
+  "schema_version": 1,
+  "study_sha256": "9b69a1dc04e18c8fbcc5da2bacd263d99f5277033df8697f9754ef8c0abcaf4e"
+}

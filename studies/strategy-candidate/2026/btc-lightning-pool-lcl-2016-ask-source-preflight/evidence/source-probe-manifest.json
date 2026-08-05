@@ -1,0 +1,53 @@
+{
+  "probe_kind": "INTEGRITY_AND_LATEST_SOURCE_PREFLIGHT",
+  "user_agent": "HalphaResearchSourcePreflight/1.0",
+  "records": [
+    {
+      "name": "auction-terms",
+      "url": "https://pool.lightning.finance/v1/pool/auction/terms",
+      "acquired_at_utc": "2026-07-24T02:52:29.432842+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 447,
+      "sha256": "ca128c3a04f0cad4d75ad3c30ae37c1479bf060a9912ced7f323541c4e2b69ee",
+      "relative_path": "evidence/auction-terms.json",
+      "top_level_keys": [
+        "auto_renew_extension_blocks",
+        "execution_fee",
+        "lease_duration_buckets",
+        "lease_durations",
+        "max_account_value",
+        "max_order_duration_blocks",
+        "next_batch_clear_timestamp",
+        "next_batch_conf_target",
+        "next_batch_fee_rate_sat_per_kw"
+      ]
+    },
+    {
+      "name": "market-info",
+      "url": "https://pool.lightning.finance/v1/pool/market/info",
+      "acquired_at_utc": "2026-07-24T02:52:30.123336+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 1306,
+      "sha256": "cb19496a0d70024a749d522985e323d6b8d8a4108107a42c0e29cfaf53a2df84",
+      "relative_path": "evidence/market-info.json",
+      "top_level_keys": [
+        "markets"
+      ]
+    },
+    {
+      "name": "latest-batch",
+      "url": "https://pool.lightning.finance/v1/pool/batch/snapshots?num_batches_back=1",
+      "acquired_at_utc": "2026-07-24T02:52:30.769119+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 1735,
+      "sha256": "b63462e9f60de833341540e6ed7bdc1d65460b7615562aa47a60ef5cb836e1ea",
+      "relative_path": "evidence/latest-batch.json",
+      "top_level_keys": [
+        "batches"
+      ]
+    }
+  ]
+}

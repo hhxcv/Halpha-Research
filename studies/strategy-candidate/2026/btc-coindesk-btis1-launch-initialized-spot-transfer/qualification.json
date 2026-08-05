@@ -1,0 +1,28 @@
+{
+  "canonical_digest": "f353ec9fca893d27972e03b8d7509515979371137b74e3ab2a4d3765f87c4afb",
+  "conclusion": "DOES_NOT_SUPPORT",
+  "economic_gates": {
+    "base_mdd_improvement_min_inclusive": true,
+    "base_terminal_strictly_above_bh": true,
+    "early_stress_relative_to_bh_strictly_positive": false,
+    "late_stress_relative_to_bh_strictly_positive": true,
+    "stress_mdd_improvement_min_inclusive": true,
+    "stress_relative_to_bh_min_inclusive": false,
+    "stress_terminal_strictly_above_bh": false,
+    "stress_terminal_strictly_above_one": true
+  },
+  "failed_economic_gates": [
+    "stress_terminal_strictly_above_bh",
+    "stress_relative_to_bh_min_inclusive",
+    "early_stress_relative_to_bh_strictly_positive"
+  ],
+  "prerequisites": {
+    "deterministic_replay": true,
+    "semantic_seal": true,
+    "source_identity": true,
+    "source_preflight": true
+  },
+  "schema_version": 1,
+  "scope": "post-BTIS1-launch initialized Binance Spot venue/rule transfer only; never BTIS1 point replication; any PASS permits only proposing a separately authorized Demo/paper forward validation",
+  "status": "FAIL"
+}

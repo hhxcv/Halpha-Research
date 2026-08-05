@@ -1,0 +1,191 @@
+{
+  "all_five_variants": [
+    {
+      "model": "M1_LINEAR_CORE__alpha=0",
+      "parameter": 0.0,
+      "pooled_skill_vs_m0": -0.5050073119652274,
+      "pooled_wis": 0.5988463638992632,
+      "selected": false,
+      "variant_family": "linear_alpha"
+    },
+    {
+      "model": "M1_LINEAR_CORE__alpha=0.01",
+      "parameter": 0.01,
+      "pooled_skill_vs_m0": -0.3702948361536631,
+      "pooled_wis": 0.5372979595399534,
+      "selected": false,
+      "variant_family": "linear_alpha"
+    },
+    {
+      "model": "M1_LINEAR_CORE__alpha=0.05",
+      "parameter": 0.05,
+      "pooled_skill_vs_m0": -0.20372405027295956,
+      "pooled_wis": 0.45554886056975236,
+      "selected": true,
+      "variant_family": "linear_alpha"
+    },
+    {
+      "model": "M2_GBR_CORE__depth=1",
+      "parameter": 1.0,
+      "pooled_skill_vs_m0": -0.1492989437980825,
+      "pooled_wis": 0.4304312655709987,
+      "selected": true,
+      "variant_family": "gbr_depth"
+    },
+    {
+      "model": "M2_GBR_CORE__depth=2",
+      "parameter": 2.0,
+      "pooled_skill_vs_m0": -0.20473829701830792,
+      "pooled_wis": 0.4623809732881356,
+      "selected": false,
+      "variant_family": "gbr_depth"
+    }
+  ],
+  "artifacts": {
+    "development_cell_skills": {
+      "bytes": 5962,
+      "path": "evidence\\development-cell-skills.csv",
+      "sha256": "12c224694570911e5b36e4aa68c1368596400ad48b52f636735c2839a573cad8"
+    },
+    "development_gate": {
+      "bytes": 477,
+      "path": "evidence\\development-gate.json",
+      "sha256": "e39c5df9f7e87a130deb0a633be27918c23d80ff7cdbd7d5bd1d1b57fdb99646"
+    },
+    "development_horizon_nesting": {
+      "bytes": 11730,
+      "path": "evidence\\development-horizon-nesting.csv",
+      "sha256": "90e4e34b979258c2e88282bb6d9a081b5844f70b8903dbe85571ab427fa9cd73"
+    },
+    "development_joint_coverage": {
+      "bytes": 3561,
+      "path": "evidence\\development-joint-coverage.csv",
+      "sha256": "7974f879ccccbb015a911c7f91363d4dce3b89802fbb5f1e8719c871a9340154"
+    },
+    "development_predictions": {
+      "bytes": 1205356,
+      "path": "evidence\\development-predictions.csv",
+      "sha256": "4255dec7741ca5e025e1263fc195d5358947ec6c309d12b1c349861be9174c62"
+    },
+    "development_quantiles": {
+      "bytes": 19357,
+      "path": "evidence\\development-quantile-metrics.csv",
+      "sha256": "548cfebe47c3aa40979c4214eabfaf58b97850405c7c2977b0ea580af9ca7c5e"
+    },
+    "development_robustness": {
+      "bytes": 5782,
+      "path": "evidence\\development-robustness.json",
+      "sha256": "02a892eb6c9acc32519ccb94c0692fd6bfb80be8bf0f1d844bfe33f697baecc8"
+    },
+    "development_summary": {
+      "bytes": 11266,
+      "path": "evidence\\development-model-summary.csv",
+      "sha256": "908f61281de4a7c0fee70e9e5e23b8216810a3eb594e01a776fbda02cb825eb9"
+    },
+    "development_variants": {
+      "bytes": 503,
+      "path": "evidence\\development-variant-selection.csv",
+      "sha256": "c247e144b657b4420d3949852220668b3ac0547d48d58a1dda3c9eef75f28ab6"
+    },
+    "later_cell_skills": {
+      "bytes": 4287,
+      "path": "evidence\\later-cell-skills.csv",
+      "sha256": "d32bd49ce731df148cbfadcf7b91dfd35861310300d3e9aee9ab889261f98c5d"
+    },
+    "later_gate": {
+      "bytes": 363,
+      "path": "evidence\\later-gate.json",
+      "sha256": "987b5a713a84d78519a1eceab8b0b8406c18c3d15f9e8d2ab399a6b6c3919d62"
+    },
+    "later_horizon_nesting": {
+      "bytes": 7981,
+      "path": "evidence\\later-horizon-nesting.csv",
+      "sha256": "c2739b204ba26c9d6db5bb9e22ba9697df9507650c2e295d24c4958d656be779"
+    },
+    "later_joint_coverage": {
+      "bytes": 2395,
+      "path": "evidence\\later-joint-coverage.csv",
+      "sha256": "7e7b853bfc9419098386862b8be43fcc904d55987d7cd41ea3efeb87ac705d17"
+    },
+    "later_predictions": {
+      "bytes": 711164,
+      "path": "evidence\\later-predictions.csv",
+      "sha256": "4f5d3f5b4ca6d7e96dc24413f436df09187d8df7fe83034fb513ce6b46b220a7"
+    },
+    "later_quantiles": {
+      "bytes": 14096,
+      "path": "evidence\\later-quantile-metrics.csv",
+      "sha256": "696a546168069a6fed8e71f506318696c5f395a461d2c4fa07c50acf48dab686"
+    },
+    "later_robustness": {
+      "bytes": 3895,
+      "path": "evidence\\later-robustness.json",
+      "sha256": "1fd4751939a343ec6c043d802ecb291661a9ad48c9248ceaa2ed9c8cad6b22bb"
+    },
+    "later_summary": {
+      "bytes": 7649,
+      "path": "evidence\\later-model-summary.csv",
+      "sha256": "4b30c6f9fab7ae05f86a7ce48af11fe6e6a636b1914afdcdb2adeb47f5057631"
+    },
+    "result": {
+      "bytes": 1703,
+      "path": "result.md",
+      "sha256": "745c4c699c4a73963842f731e3b349790b5c0e532cdf8a602081437820354a5f"
+    }
+  },
+  "command": "python study.py --phase all",
+  "conclusion": "DOES_NOT_SUPPORT",
+  "created_at_utc": "2026-07-22T17:36:26.412441+00:00",
+  "development_gate": {
+    "conditions": {
+      "bootstrap_probability_positive_at_least_0.80": false,
+      "both_fixed_subperiods_positive": false,
+      "high_direction_skill_strictly_positive": false,
+      "low_direction_skill_strictly_positive": false,
+      "mean_absolute_coverage_error_at_most_0.10": false,
+      "pooled_wis_skill_at_least_0.05": false,
+      "worst_horizon_target_skill_at_least_-0.05": false,
+      "worst_leave_one_year_out_at_least_-0.05": false
+    },
+    "passed": false
+  },
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.14",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.18.0"
+  },
+  "identity": {
+    "checkpoint_sha256": "b52bd0a48f0952e7fdac3b988ef7391b6f5234f804c68d481a854c697557d191",
+    "data_manifest_sha256": "6bb7f5ebca4290153b1766a9c25090157ef9b5f32cd365f0232cdefa7d9a4c9e",
+    "panel_path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\processed\\monthly_panel.csv",
+    "panel_sha256": "a43791eedf72d800ea8a6c5b77e6d04b6fea9f7602bee000066bb09f379a1c90",
+    "study_py_sha256": "14ad21dfa11a9023d9d65f8e28808fffbd760cb569f844cbf7eac67743b42d5f"
+  },
+  "later_gate": {
+    "conditions": {
+      "high_direction_skill_nonnegative": false,
+      "low_direction_skill_nonnegative": true,
+      "mean_absolute_coverage_error_at_most_0.10": true,
+      "pooled_skill_strictly_positive": false,
+      "worst_horizon_target_skill_at_least_-0.05": false,
+      "worst_leave_one_score_year_out_at_least_-0.05": false
+    },
+    "passed": false
+  },
+  "later_open_reason": "automatic_confirmation_of_rejection",
+  "later_opened": true,
+  "limits": [
+    "current-vintage sequential replay, not a full point-in-time archive",
+    "predictive range evidence only; no strategy or trading return",
+    "cutoff snapshot is prospective and never scored"
+  ],
+  "phase_requested": "all",
+  "research_type": "PREDICTIVE",
+  "selected_hyperparameters": {
+    "gbr_max_depth": 1,
+    "linear_alpha": 0.05
+  }
+}

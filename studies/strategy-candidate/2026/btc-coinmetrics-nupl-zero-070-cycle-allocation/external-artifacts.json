@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "data_root_env": "HALPHA_RESEARCH_DATA_ROOT",
+  "migration_receipt": {
+    "relative_path": "migration-receipts/2026-07-25-current-btc-research-v1.json",
+    "sha256": "3d374144b104ea68a50936d28aa870f0cde6f134707f2d322ab7e222d51c8602"
+  },
+  "artifacts": [
+    {
+      "kind": "raw",
+      "original_path": "evidence/raw/page-0000.json",
+      "relative_path": "raw/coinmetrics-community-api/coinmetrics/BTC/asset-metrics-mvrv-price/1d/2010-07-18_2026-06-30/2c7d329b78e7f5b61567b52c58aa657112fc35f46cd81f56ab6a067d2a0ed052.json",
+      "bytes": 661188,
+      "sha256": "2c7d329b78e7f5b61567b52c58aa657112fc35f46cd81f56ab6a067d2a0ed052"
+    },
+    {
+      "kind": "derived",
+      "original_path": "evidence/result.json",
+      "relative_path": "derived/btc-coinmetrics-nupl-zero-070-cycle-allocation/result.json",
+      "bytes": 11753961,
+      "sha256": "e08cd9db7e56c1f22d1bfe6aee388c16aef7ab44a724a6eaf2ad3050d456b459"
+    },
+    {
+      "kind": "replay",
+      "original_path": "evidence/replay.json",
+      "relative_path": "replay/btc-coinmetrics-nupl-zero-070-cycle-allocation/replay.json",
+      "bytes": 11753968,
+      "sha256": "4925aac08baab22654f49204484f7935a4bb8d3507a5ea700266056664eeeb09"
+    }
+  ]
+}

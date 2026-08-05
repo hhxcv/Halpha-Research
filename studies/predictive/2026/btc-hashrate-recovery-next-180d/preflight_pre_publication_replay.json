@@ -1,0 +1,58 @@
+{
+  "checkpoint_content_digest": "e6f2946f64f83df0dd755c318a58a2e43075f5079b2333faa1974518e8ab4894",
+  "checkpoint_sha256": "915fb9b18730da3ef67948005aca0d39a435762076ae24649d477d8e319f858c",
+  "content_digest": "9de7cc6f8de7ffc2b90e20fa17103e3ca75038db789b13a9653a920e11263676",
+  "data_quality": {
+    "coverage_matches_expected": true,
+    "duplicate_dates": 0,
+    "invalid_rows": 0,
+    "missing_calendar_days": 0,
+    "raw_rows": 5848,
+    "source_sha256": "a3db438f73d903d22a4260be36b85da784e2d3a5f5122b62ea21199b870f874d",
+    "status": "PASS",
+    "valid_rows": 5848
+  },
+  "generated_at_utc": "2026-07-23T01:40:08Z",
+  "manifest_content_digest": "a02b5b9b0e6667195064af3512f39d507b9137fe60cae8fddf7e3038239ed774",
+  "manifest_sha256": "9fba18608e85331e03ad64af76e647f9e0a1ba440320a9345f77db2259c39a00",
+  "phase": "pre_publication_replay",
+  "predictor_only_diagnostics": {
+    "contains_event_dates": false,
+    "contains_outcome_summary": false,
+    "hash_cluster_count_by_fixed_era": {
+      "2012_to_2016_halving": 2,
+      "2016_halving_to_publication": 2,
+      "pre_2012_halving": 1
+    },
+    "hash_event_count": 11,
+    "hash_event_count_by_fixed_era": {
+      "2012_to_2016_halving": 6,
+      "2016_halving_to_publication": 2,
+      "pre_2012_halving": 3
+    },
+    "hash_overlap_clusters": 5,
+    "price_cluster_count_by_fixed_era": {
+      "2012_to_2016_halving": 0,
+      "2016_halving_to_publication": 0,
+      "pre_2012_halving": 1
+    },
+    "price_event_count": 80,
+    "price_event_count_by_fixed_era": {
+      "2012_to_2016_halving": 34,
+      "2016_halving_to_publication": 27,
+      "pre_2012_halving": 19
+    },
+    "price_overlap_clusters": 1,
+    "unconditional_reference_count_by_fixed_era": {
+      "2012_to_2016_halving": 1319,
+      "2016_halving_to_publication": 1208,
+      "pre_2012_halving": 804
+    },
+    "unconditional_reference_days": 3331
+  },
+  "prior_phase_bundle": null,
+  "product_effects": "NONE",
+  "schema_version": 1,
+  "source_identity_digest": "3850cc23cc1067481a416baf99e4ed8a3f4241f9eb6a2043e792ad7daed05a7f",
+  "study_sha256": "37d794e15e53b961ff5936920e2fd72bc20704792e3ce29d6cfd1fbb1ec446af"
+}

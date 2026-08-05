@@ -1,0 +1,158 @@
+{
+  "audit_date": "2026-07-21",
+  "baseline_commit": "0bdfeffa616260cebd2d2188ddc8deb9e85c77f4",
+  "formal_strategy": {
+    "id": "ONE_SHOT_DONCHIAN_ATR_BREAKOUT",
+    "version": "1.0.1",
+    "instrument": "BTCUSDT-PERP",
+    "basis": "HISTORICAL_CHECKPOINT_NOT_CURRENT_PRODUCT_STATE"
+  },
+  "validated_inputs": [
+    {
+      "path": "studies/comparative-or-mechanism/2026/btc-market-relationship-monitor/result.md",
+      "bytes": 8253,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/legacy/2026/ethusdt-2h-extreme-reversal/results.json",
+      "bytes": 2146,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/legacy/2026/mature-alt-spot-top2-momentum/results.json",
+      "bytes": 1716,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/legacy/2026/btc-eth-spot-dual-momentum/results.json",
+      "bytes": 971,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/legacy/2026/core-perp-conservative-volscaled-tsmom/results.json",
+      "bytes": 3551,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/legacy/2026/mature-alt-continuous-cash-carry-basket/results.json",
+      "bytes": 5297,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/predictive/2026/btc-shock-beta-gap-predictability/development.json",
+      "bytes": 36122,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/predictive/2026/btc-neutral-alt-residual-reversal/development.json",
+      "bytes": 39857,
+      "source": "standalone_research_repository"
+    },
+    {
+      "path": "studies/predictive/2026/btc-shock-mid-activity-beta-gap/development.json",
+      "bytes": 34533,
+      "source": "standalone_research_repository"
+    }
+  ],
+  "data_reuse": {
+    "unique_official_monthly_zip_files": 420,
+    "unique_zip_bytes": 144160250,
+    "basis": "HISTORICAL_RESULT_SUMMARY_NOT_REVALIDATED_BY_THIS_SYNTHESIS"
+  },
+  "evidence": {
+    "descriptive_relationship": {
+      "conclusion": "SUPPORTS_WITHIN_SCOPE",
+      "claim": "BTC is a common daily return reference for many currently observed coins; not causal, predictive or tradable evidence."
+    },
+    "mature_alt_lead_lag": {
+      "conclusion": "DOES_NOT_SUPPORT",
+      "mean_bps": 2.0756129554525,
+      "ci_bps": [
+        0.016658268401731846,
+        4.134567642503269
+      ],
+      "btc_sign_baseline_bps": 2.339004823889983,
+      "own_sign_baseline_bps": 2.373412731472788,
+      "economic_release_floor_bps": 12
+    },
+    "mid_activity_alt_lead_lag": {
+      "conclusion": "DOES_NOT_SUPPORT",
+      "mean_bps": 2.409361592390202,
+      "ci_bps": [
+        -0.39326724827722265,
+        5.211990433057627
+      ],
+      "own_sign_baseline_bps": 2.683132372320188,
+      "extra_5m_latency_bps": 0.2492486873772924,
+      "economic_release_floor_bps": 12
+    },
+    "slow_residual_reversal": {
+      "conclusion": "DOES_NOT_SUPPORT",
+      "mean_bps": -10.610736355557135,
+      "median_bps": 25.77691400142173,
+      "ci_bps": [
+        -34.796873876318124,
+        13.575401165203838
+      ],
+      "favorable_paired_cost_bps": 24.75069919098841,
+      "base_paired_cost_bps": 66.00186450930242
+    },
+    "legacy_strategy_context": {
+      "eth_2h_reversal": "DOES_NOT_SUPPORT",
+      "alt_top2_momentum": "DOES_NOT_SUPPORT",
+      "btc_eth_momentum": "INSUFFICIENT_EVIDENCE",
+      "conservative_perp_tsmom": "INSUFFICIENT_EVIDENCE",
+      "funding_carry_basket": "SUPPORTS_WITHIN_SCOPE"
+    }
+  },
+  "frontier": [
+    {
+      "direction": "direct BTC-to-alt lead-lag on mature/high activity",
+      "disposition": "CLOSED_DOES_NOT_SUPPORT",
+      "reopen_only_with": "new period/venue or materially better verified latency/cost"
+    },
+    {
+      "direction": "direct BTC-to-alt lead-lag on mid activity",
+      "disposition": "CLOSED_DOES_NOT_SUPPORT",
+      "reopen_only_with": "point-in-time historical spread/depth and a new untouched test"
+    },
+    {
+      "direction": "lower-activity/new-coin 1m lead-lag",
+      "disposition": "DO_NOT_START_UNDER_CURRENT_DATA_AND_RISK_BOUNDARY",
+      "reopen_only_with": "L1/L2 execution evidence, delisting/integrity model and owner-approved scope"
+    },
+    {
+      "direction": "BTC-neutral residual mean reversion",
+      "disposition": "CLOSED_DOES_NOT_SUPPORT_FOR_FIXED_SIMPLE_RULE",
+      "reopen_only_with": "independent structural relation rather than selected sign/symbol/window"
+    },
+    {
+      "direction": "correlation/dispersion as sizing or risk state",
+      "disposition": "DEFER_RISK_MODEL_NOT_STANDALONE_ALPHA",
+      "reopen_only_with": "an owner-selected multi-asset strategy requiring the risk model"
+    },
+    {
+      "direction": "causal buyer/order-flow identity",
+      "disposition": "CANNOT_DETERMINE_FROM_OHLCV",
+      "reopen_only_with": "trade/order-flow/cross-venue data and an identification design"
+    },
+    {
+      "direction": "funding/cash-carry",
+      "disposition": "SEPARATE_SUPPORTED_MECHANISM_NOT_BTC_CORRELATION_ALPHA",
+      "reopen_only_with": "its own funding, execution and current-regime review"
+    }
+  ],
+  "decision": {
+    "new_btc_correlation_strategy_candidate": false,
+    "continue_parameter_or_subgroup_search": false,
+    "change_product_or_capital_state": false,
+    "current_scope_substantially_covered": true
+  },
+  "conclusion": "DOES_NOT_SUPPORT",
+  "limitations": [
+    "Does not rule out future regimes, lower-activity one-minute effects, cross-venue effects or order-flow alpha.",
+    "The 2024 fixed-survivor Binance sample is not a historical point-in-time whole-market universe.",
+    "OHLCV cannot identify who bought, causal motives, spread/depth, funding, fills, margin or liquidation.",
+    "Supported carry evidence is a different economic mechanism and must not be counted as correlation alpha."
+  ]
+}

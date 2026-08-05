@@ -1,0 +1,13 @@
+{
+  "artifact": "pre_result_lock",
+  "binding_digest": "8ab83bfa99ae66b11a4c53b29a3a7132d6a09f7fb75d7ca243e15864cf89d4b0",
+  "candidate_id": "BTC_COINMETRICS_MVRV_MOMENTUM_365D_LONG_CASH_D2_V1",
+  "canonical_digest": "a069da81140d739d9f294a5ff6459049571250236351294741a210d7ec1c3e1f",
+  "checkpoint_digest": "497e5e47ef4e91f41e5d62b1814d784e59f5de358de516b36c06d8aa6940089a",
+  "locked_at_utc": "2026-07-24T00:11:38Z",
+  "next_allowed_stage": "analyze_once",
+  "preflight_digest": "5cfc17015feaf6cad8ac58a9d771ee610228bc0564af8b5d9c8937c2d68c5d9b",
+  "protocol_review": "PASS_BEFORE_SOURCE_VALUE_ANALYSIS",
+  "seal_digest": "64925b022912fdff9d5318106aad74a030fd70be9f91db51dfeb8790e49aaae3",
+  "source_structure_review": "PASS_BEFORE_OUTCOME_ANALYSIS"
+}

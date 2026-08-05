@@ -1,0 +1,110 @@
+{
+  "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+  "analysis_kind": "FROZEN_BOUNDED_SOURCE_PREFLIGHT_ONLY",
+  "current_core_state": {
+    "block_number": 37184642,
+    "block_number_hex": "0x2376482",
+    "chain_id_hex": "0x45c",
+    "client_version": "Geth/v1.0.22-aafd10a8-20251210/linux-amd64/go1.23.0",
+    "latest_staking_round": 20658,
+    "system_contract_code_identity": {
+      "bitcoin_agent": {
+        "bytes": 8861,
+        "sha256": "022658a857431a3b4d752ccb649b8042053699d96b38f61cedf78b86643f737a"
+      },
+      "bitcoin_stake": {
+        "bytes": 27188,
+        "sha256": "bd40525531308197aeb0e94ea4f69cc19bb565cedba2376e4462b486acd88798"
+      },
+      "btc_light_client": {
+        "bytes": 15513,
+        "sha256": "ac603e240fa6c2459b6736f53770777c1e38bb8e59cfd2f410ab0dbe7148cace"
+      },
+      "candidate_hub": {
+        "bytes": 22101,
+        "sha256": "aa9805dd51e538f0d9436239d9c2cc4b43d90be5aa0ba2db87c2c8bbcffb2839"
+      },
+      "gov_hub": {
+        "bytes": 14620,
+        "sha256": "eeacc2f9ffb52a72f007890dec24f9037c1e69e254034adcad56ef384cde3eb4"
+      },
+      "stake_hub": {
+        "bytes": 16874,
+        "sha256": "fdc985d692ac2e68af403bb175fd8893c678f52d8778b1fa748d2dc53b8e322f"
+      },
+      "validator_set": {
+        "bytes": 24298,
+        "sha256": "f61a403317a69d7e843f176cba1f2ab257868597ebf8be5b9ff996b6f6b27113"
+      }
+    }
+  },
+  "current_staking_schema": {
+    "active_validator_count": 22,
+    "btc_staker_count": 1773,
+    "current_active_example": {
+      "estimated_btc_reward_rate": "0.0059",
+      "interpretation": "CURRENT SCHEMA EXAMPLE ONLY; NOT A HISTORICAL SELECTION OR EXPECTED RETURN",
+      "name": "Foundry",
+      "operator_address": "0x2e50087fb834747606ed01ad67ad0f32129ab431",
+      "status_value_inferred_from_count_only": 17
+    },
+    "dual_staking_grades": [
+      {
+        "percentage": 1000,
+        "stakeRate": 0
+      },
+      {
+        "percentage": 2000,
+        "stakeRate": 8500
+      },
+      {
+        "percentage": 3000,
+        "stakeRate": 25500
+      },
+      {
+        "percentage": 50000,
+        "stakeRate": 68000
+      }
+    ],
+    "inactive_validator_count": 12,
+    "staked_btc": 2462.66547028,
+    "staked_btc_sats": 246266547028,
+    "validator_status_counts": {
+      "11": 1,
+      "17": 22,
+      "3": 7,
+      "9": 4
+    },
+    "validators_returned": 34
+  },
+  "fixed_conversion_path": {
+    "btc_usdt_http_status": 200,
+    "btcusdt_spot_allowed": true,
+    "btcusdt_status": "TRADING",
+    "btcusdt_symbol": "BTCUSDT",
+    "coreusdt_http_status": 400,
+    "coreusdt_response": {
+      "code": -1121,
+      "msg": "Invalid symbol."
+    },
+    "path_available": false
+  },
+  "historical_price_outcomes_opened": false,
+  "historical_reward_outcomes_opened": false,
+  "parameter_trials": 1,
+  "source_gates": {
+    "current_core_rpc_and_system_code_reachable": true,
+    "current_official_staking_json_reachable": true,
+    "fixed_conversion_execution_replay": false,
+    "fixed_coreusdt_symbol_exists": false,
+    "historical_contract_version_binding": "NOT_OPENED",
+    "historical_per_staker_reward_replay": "NOT_OPENED",
+    "historical_validator_rule_replay": "NOT_OPENED"
+  },
+  "stop": {
+    "candidate_increment": 0,
+    "reason": "The preregistered Binance COREUSDT leg returns Invalid symbol. The study forbids switching venues after the probe, and no reward or price history was opened.",
+    "research_conclusion": "DOES_NOT_SUPPORT_STOP_BEFORE_OUTCOMES",
+    "status": "NO_GO_FIXED_CONVERSION_PATH_DOES_NOT_EXIST"
+  }
+}

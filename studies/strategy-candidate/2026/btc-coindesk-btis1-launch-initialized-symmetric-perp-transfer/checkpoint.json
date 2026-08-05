@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-24T00:00:00+08:00",
+  "status": "DESIGN_AND_CODE_FROZEN_BEFORE_SOURCE_PREFLIGHT_OR_OUTCOME",
+  "research_type": "STRATEGY_CANDIDATE",
+  "mechanism_family_id": "BTC_COINDESK_BTIS1_TREND_2026",
+  "candidate_family_id": "BTC_COINDESK_BTIS1_LAUNCH_INITIALIZED_TRANSFER_2026",
+  "candidate_id": "BTC_COINDESK_BTIS1_LAUNCH_INITIALIZED_SYMMETRIC_PERP_2026",
+  "predeclared_variant": "2_OF_2_FINAL",
+  "sibling": {
+    "path": "research/studies/strategy-candidate/2026/btc-coindesk-btis1-launch-initialized-spot-transfer",
+    "outcome_at_freeze": "NOT_REQUESTED_OR_COMPUTED",
+    "selection_rule": "Both variants must pass their own frozen gates; no winner selection and no third mapping."
+  },
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "question": "Does a frozen 0.5x-to-1.5x long-only Binance USD-M perpetual exposure mapping of the launch-initialized CoinDesk BTIS1 signal beat same-start 1x Binance Spot BTC buy-and-hold after funding, basis, delayed execution, conservative turnover costs and an hourly solvency buffer?",
+  "signal": {
+    "reference_instrument": "Binance Spot BTCUSDT",
+    "reference_time": "15:00-16:00 America/New_York daily bar close",
+    "reference_window_calendar_days": 180,
+    "half_life_pairs": [[1, 5], [2.5, 10], [5, 20], [10, 40]],
+    "comparison": "short EWMA >= long EWMA gives +1, otherwise -1",
+    "raw_values": [-1, -0.5, 0, 0.5, 1],
+    "initial_applied": "raw on 2023-10-16",
+    "maximum_level_change_after_initialization": 2,
+    "rebalance_calendar": "Monday-Friday excluding frozen Federal Reserve standard closing dates"
+  },
+  "exposure": {
+    "instrument": "Binance USD-M BTCUSDT perpetual, long-only",
+    "formula": "1 + 0.5 * applied_indicator",
+    "levels": [0.5, 0.75, 1, 1.25, 1.5],
+    "maximum": 1.5,
+    "cash_yield": 0,
+    "quantity": "continuous scale-free research quantity; venue rounding deferred to separately authorized Demo"
+  },
+  "evaluation": {
+    "source_boundary": ["2023-04-20", "2026-06-30"],
+    "first_action": "2023-10-16",
+    "split_date": "2025-02-21",
+    "terminal_mark": "2026-06-30",
+    "terminal_action": "NONE",
+    "equity_frequency": "exact hourly"
+  },
+  "source_key_binding": {
+    "rule": "Every consumed spot, contract, mark and actual funding key is bound by kind plus exact UTC timestamp to one canonical frozen source_object.",
+    "wrong_object": "STRICT_FAIL even when timestamp and values otherwise match",
+    "terminal_daily": ["spot", "mark", "funding"],
+    "terminal_contract_consumed_key": false,
+    "terminal_contract_daily_object_frozen": true,
+    "included_in_expected_key_contract_digest": true
+  },
+  "scenarios": {
+    "base": {
+      "execution_local_hour": 21,
+      "cost_per_unit_notional_turnover": 0.002,
+      "effective_funding_rate": "archived_rate"
+    },
+    "stress": {
+      "execution_local_hour": 22,
+      "cost_per_unit_notional_turnover": 0.005,
+      "effective_funding_rate": "archived_rate + 0.25 * abs(archived_rate)"
+    }
+  },
+  "event_order": [
+    "advance old position to current mark open",
+    "apply funding to old position",
+    "rebalance at contract open when eligible",
+    "check mark-low solvency buffer",
+    "record hourly equity"
+  ],
+  "solvency_gate": {
+    "equity_strictly_positive": true,
+    "minimum_equity_to_long_notional_at_hourly_mark_low": 0.5,
+    "claim_boundary": "conservative research buffer, not exact historical Binance liquidation replication"
+  },
+  "benchmark": "same-start same-local-hour 1x Binance Spot BTCUSDT buy-and-hold with same initial scenario cost, hourly spot-open marks and no terminal sale",
+  "subperiods": {
+    "early": ["2023-10-16", "2025-02-21"],
+    "late": ["2025-02-21", "2026-06-30"],
+    "boundary_semantics": "early marks before boundary action; late resets equity/position and applies boundary action"
+  },
+  "economic_gates": {
+    "base_terminal_strictly_above_bh": true,
+    "stress_terminal_strictly_above_bh": true,
+    "stress_terminal_strictly_above_one": true,
+    "stress_relative_to_bh_min_inclusive": 0.1,
+    "base_hourly_mdd_not_worse_than_bh": true,
+    "stress_hourly_mdd_not_worse_than_bh": true,
+    "early_stress_relative_to_bh_strictly_positive": true,
+    "late_stress_relative_to_bh_strictly_positive": true
+  },
+  "conclusions": {
+    "identity_key_recompute_or_solvency_failure": "INSUFFICIENT_EVIDENCE",
+    "economic_failure": "DOES_NOT_SUPPORT",
+    "all_pass": "SUPPORTS_WITHIN_SCOPE_FOR_SEPARATELY_AUTHORIZED_DEMO_OR_PAPER_FORWARD_VALIDATION_ONLY"
+  },
+  "known_exposure": "Broad BTC history is known. No sibling launch-initialized BTI path, position, trade, funding, return, drawdown or relative buy-and-hold result was requested or computed before this design.",
+  "product_effects": "NONE",
+  "forbidden_after_seal": [
+    "select a winner between the two predeclared variants or add a third exposure mapping",
+    "change signal, initialization, half-lives, window, equality, maximum level change or calendar",
+    "change symmetric exposure formula, levels, maximum leverage or long-only constraint",
+    "change execution time, cost, funding stress, event order, hourly ledger or solvency buffer",
+    "change dates, subperiod semantics, benchmark or economic gates",
+    "add any price, trend, volatility, macro, valuation, on-chain, stop-loss or discretionary filter",
+    "substitute venue or provider after outcome access",
+    "run Demo, product, account, capital or order action"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "error": "hourly timestamp is not exact: 1518168494789",
+  "error_type": "StudyError",
+  "schema_version": 1,
+  "status": "FAIL"
+}

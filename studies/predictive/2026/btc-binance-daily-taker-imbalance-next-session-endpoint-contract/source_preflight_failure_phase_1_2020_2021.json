@@ -1,0 +1,106 @@
+{
+  "artifact": "SOURCE_PREFLIGHT_FAILURE",
+  "canonical_digest": "dcf9d85b02f77c3460b75e94aecab65a2d8bae72543d53fe0c64e37f79e42476",
+  "checkpoint_canonical_digest": "982dac6fda59c7473b95b14e5ea5e745382e76b6a9f2942b910d244ba5b2c80b",
+  "checkpoint_sha256": "dbcc78c781b5087b08bca844f97f1f4ec9ae4f0ff426900788f46755bb76c6db",
+  "code_sha256": "071dac5e0b972d65b9b5850486983590687857f218fc78911ad9bd00a2ae54bf",
+  "feature_values_calculated": false,
+  "frozen_contract": "every exact UTC-hour 1h row close_time equals open_time plus one hour minus one millisecond",
+  "generated_at_utc": "2026-07-23T17:15:58Z",
+  "manifest_canonical_digest": "9c120523ba6af465432d982ec1d8aa09ca9728c118f1dc7e446cd40eef29ef0b",
+  "manifest_sha256": "bfd58238436e873b0020c4dc814062a93a3b6162f4c0a18209500d86d9cf4373",
+  "model_input_written": false,
+  "outcome_metrics_calculated": false,
+  "parent_study_sha256": "132edeca1ae1620bd38002b990b9f0f4a2f51d9e1572216d4b900951a167f53a",
+  "phase": "phase_1_2020_2021",
+  "phase_role": "DEVELOPMENT_SIGN_DISCOVERY",
+  "product_effects": "NONE",
+  "question_id": "BTC_BINANCE_DAILY_TAKER_FLOW_NEXT_SESSION_ENDPOINT_CONTRACT_V2",
+  "reason": "EXACT_GRID_HOURLY_CLOSE_TIME_SEMANTICS_FAILED",
+  "source_structure": {
+    "exact_grid_invalid_close_count": 13,
+    "exact_grid_invalid_close_rows": [
+      {
+        "archive": "1h/BTCUSDT-1h-2017-09.zip",
+        "close_utc": "2017-09-06T16:00:00+00:00",
+        "duration_ms_inclusive": 3600001,
+        "open_utc": "2017-09-06T15:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2017-12.zip",
+        "close_utc": "2017-12-18T12:29:13.419000+00:00",
+        "duration_ms_inclusive": 1753420,
+        "open_utc": "2017-12-18T12:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2018-01.zip",
+        "close_utc": "2018-01-04T03:00:14.838000+00:00",
+        "duration_ms_inclusive": 14839,
+        "open_utc": "2018-01-04T03:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2018-02.zip",
+        "close_utc": "2018-02-08T00:28:14.788000+00:00",
+        "duration_ms_inclusive": 1694789,
+        "open_utc": "2018-02-08T00:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2018-07.zip",
+        "close_utc": "2018-07-04T00:22:25.551000+00:00",
+        "duration_ms_inclusive": 1345552,
+        "open_utc": "2018-07-04T00:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2019-06.zip",
+        "close_utc": "2019-06-07T21:13:13.524000+00:00",
+        "duration_ms_inclusive": 793525,
+        "open_utc": "2019-06-07T21:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2020-02.zip",
+        "close_utc": "2020-02-19T11:35:32.286000+00:00",
+        "duration_ms_inclusive": 2132287,
+        "open_utc": "2020-02-19T11:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2020-03.zip",
+        "close_utc": "2020-03-04T09:21:46.694000+00:00",
+        "duration_ms_inclusive": 1306695,
+        "open_utc": "2020-03-04T09:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2020-12.zip",
+        "close_utc": "2020-12-21T13:47:20.521000+00:00",
+        "duration_ms_inclusive": -759478,
+        "open_utc": "2020-12-21T14:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2021-02.zip",
+        "close_utc": "2021-02-11T03:40:54.773000+00:00",
+        "duration_ms_inclusive": 2454774,
+        "open_utc": "2021-02-11T03:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2021-04.zip",
+        "close_utc": "2021-04-25T04:00:58.146000+00:00",
+        "duration_ms_inclusive": 58147,
+        "open_utc": "2021-04-25T04:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2021-08.zip",
+        "close_utc": "2021-08-13T01:59:59+00:00",
+        "duration_ms_inclusive": 3599001,
+        "open_utc": "2021-08-13T01:00:00+00:00"
+      },
+      {
+        "archive": "1h/BTCUSDT-1h-2021-12.zip",
+        "close_utc": "2021-12-24T04:59:54.362000+00:00",
+        "duration_ms_inclusive": 3594363,
+        "open_utc": "2021-12-24T04:00:00+00:00"
+      }
+    ],
+    "off_grid_rows_recorded_before_stop": 43
+  },
+  "status": "CANNOT_DETERMINE",
+  "target_values_calculated": false
+}

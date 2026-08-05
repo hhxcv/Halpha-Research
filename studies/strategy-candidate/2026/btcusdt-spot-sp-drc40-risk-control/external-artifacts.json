@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "data_root_env": "HALPHA_RESEARCH_DATA_ROOT",
+  "migration_receipt": {
+    "relative_path": "migration-receipts/2026-07-25-current-btc-research-v1.json",
+    "sha256": "3d374144b104ea68a50936d28aa870f0cde6f134707f2d322ab7e222d51c8602"
+  },
+  "artifacts": [
+    {
+      "kind": "derived",
+      "original_path": "development.json",
+      "relative_path": "derived/btcusdt-spot-sp-drc40-risk-control/development.json",
+      "bytes": 1329608,
+      "sha256": "15053513d38c0099363cd80e62d5b35f94fec8dc4668227781eaa616db75fc44"
+    },
+    {
+      "kind": "replay",
+      "original_path": "development_replay.json",
+      "relative_path": "replay/btcusdt-spot-sp-drc40-risk-control/development.json",
+      "bytes": 1329608,
+      "sha256": "15053513d38c0099363cd80e62d5b35f94fec8dc4668227781eaa616db75fc44",
+      "materialization": "hardlink"
+    }
+  ]
+}

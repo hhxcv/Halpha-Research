@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE",
+  "research_kind": "PREDICTIVE",
+  "claim_strength": "EXPOSED_CASE_RECONSTRUCTION_AND_SOURCE_FEASIBILITY_ONLY",
+  "manifest_sha256": "7f556145eed3bbf7fcecc330bc10c55b06c6aa1d29ca95f7a055a9f374c31131",
+  "venue_identity": {
+    "snapshot_time_utc": "2026-07-21T06:42:30Z",
+    "market": "BINANCE_USD_M",
+    "symbol": "UAIUSDT",
+    "status": "TRADING",
+    "currently_trading": "True",
+    "base_asset": "UAI",
+    "quote_asset": "USDT",
+    "margin_asset": "USDT",
+    "contract_type": "PERPETUAL",
+    "contract_size": "",
+    "underlying_type": "COIN",
+    "underlying_subtypes": "Alpha",
+    "classification_subtypes": "Alpha",
+    "classification_subtype_source": "CURRENT_INSTRUMENT_OFFICIAL_METADATA",
+    "onboard_date_utc": "2025-11-06T11:30:00Z",
+    "age_days": "256",
+    "delivery_date_utc": "2100-12-25T08:00:00Z",
+    "tick_size": "0.0001000",
+    "step_size": "1",
+    "min_qty": "1",
+    "min_notional": "5",
+    "ticker_volume_24h_raw": "17263119",
+    "quote_volume_24h": "5516712.5623000",
+    "activity_notional_24h_usd_proxy": "5516712.5623000",
+    "activity_proxy_source": "QUOTE_VOLUME_IN_DOLLAR_LIKE_QUOTE_PROXY",
+    "trade_count_24h": "124726",
+    "bid_price": "0.3230000",
+    "ask_price": "0.3231000",
+    "relative_spread_bps": "3.09549605",
+    "activity_tier_24h": "A2_10_TO_40PCT_PROVISIONAL_24H",
+    "market_quality_evidence": "PROVISIONAL_SINGLE_24H_ACTIVITY_AND_SINGLE_BOOK_SNAPSHOT",
+    "economic_exposure": "CRYPTO_NATIVE",
+    "economic_exposure_source": "DEFAULT_CRYPTO_NATIVE_AFTER_EXPLICIT_EXCLUSIONS",
+    "research_bucket": "CRYPTO_ALT_HIGHER_ACTIVITY_PROVISIONAL",
+    "research_eligibility": "CANDIDATE_AFTER_30_90D_MARKET_QUALITY_GATE",
+    "market_integrity_review": "STANDARD_DUE_DILIGENCE",
+    "risk_flags": "DOLLAR_LIKE_QUOTE_PARITY_ASSUMPTION_FOR_ACTIVITY_PROXY|ECONOMIC_EXPOSURE_DEFAULTED_NOT_OFFICIAL_TAXONOMY|OFFICIAL_BINANCE_ALPHA_SUBTYPE|SHORT_HISTORY_LT_365D|SINGLE_24H_ACTIVITY_ONLY|SINGLE_TOP_OF_BOOK_SNAPSHOT_ONLY",
+    "method_profile": "cross-sectional and time-series tests after history gate; control market beta, size, momentum, liquidity and single-asset concentration"
+  },
+  "event": {
+    "selected_onset_utc": "2026-07-29T06:10:00Z",
+    "selection_status": "POST_EVENT_EXPOSED_DESCRIPTIVE_THRESHOLD",
+    "precursor_candidate_utc": "2026-07-29T05:40:00Z",
+    "precursor_lead_minutes": 30.0,
+    "binance_precursor": {
+      "bar_return_pct": 0.03272251308901186,
+      "quote_volume_prior_24h_median_multiple": 6.083878011492761,
+      "taker_buy_sell_ratio": 1.4512,
+      "mark_index_basis_bp": 37.66406056247895,
+      "basis_percentile_prior_5d": 0.7978547854785478
+    },
+    "bitget_precursor": {
+      "bar_return_pct": 0.0950757327388363,
+      "quote_volume_prior_24h_median_multiple": 43.14024373188394
+    },
+    "binance_onset": {
+      "bar_return_pct": 1.303780964797907,
+      "quote_volume_prior_24h_median_multiple": 8.538721770704084,
+      "taker_buy_sell_ratio": 2.2859,
+      "mark_index_basis_bp": 46.49015378064058
+    },
+    "bitget_onset": {
+      "bar_return_pct": 1.2967923172404694,
+      "quote_volume_prior_24h_median_multiple": 15.044515531443912
+    },
+    "oi_change_precursor_to_onset_pct": 0.609794987956036,
+    "global_long_short_ratio_precursor": 1.2139,
+    "global_long_short_ratio_onset": 1.1978,
+    "funding_before": {
+      "time_utc": "2026-07-29T04:00:00Z",
+      "rate": 5e-05
+    },
+    "funding_after": {
+      "time_utc": "2026-07-29T08:00:00.002000Z",
+      "rate": 0.00045326
+    },
+    "forward_observed_hours": 23.416666666666668,
+    "forward_high_utc": "2026-07-30T03:25:00Z",
+    "forward_high": 0.4967,
+    "gain_onset_close_to_observed_high_pct": 59.813384813384786
+  },
+  "pre_event_context": {
+    "1d": {
+      "open_to_last_close_return_pct": -0.7124352331606354,
+      "high_low_range_pct": 9.476565172767714,
+      "close_range_pct": 7.463694697737244
+    },
+    "3d": {
+      "open_to_last_close_return_pct": -8.368200836820094,
+      "high_low_range_pct": 17.92678754704071,
+      "close_range_pct": 15.737926376224266
+    },
+    "5d": {
+      "open_to_last_close_return_pct": -8.06596701649176,
+      "high_low_range_pct": 19.70578173109818,
+      "close_range_pct": 15.737926376224266
+    }
+  },
+  "recurrent_large_move_diagnostic": {
+    "method": "Greedy non-overlapping 24h windows anchored on 4h bars whose maximum high is at least 20% above anchor open; descriptive, not manipulation labels.",
+    "sample_start_utc": "2025-11-22T08:00:00Z",
+    "sample_end_utc": "2026-07-30T04:00:00Z",
+    "count": 36,
+    "events": [
+      {
+        "anchor_utc": "2025-11-30T16:00:00Z",
+        "max_24h_gain_pct": 20.800696257615314
+      },
+      {
+        "anchor_utc": "2025-12-01T16:00:00Z",
+        "max_24h_gain_pct": 22.455089820359287
+      },
+      {
+        "anchor_utc": "2025-12-11T04:00:00Z",
+        "max_24h_gain_pct": 24.745497259201233
+      },
+      {
+        "anchor_utc": "2025-12-14T04:00:00Z",
+        "max_24h_gain_pct": 42.62187088274045
+      },
+      {
+        "anchor_utc": "2025-12-21T20:00:00Z",
+        "max_24h_gain_pct": 20.292397660818693
+      },
+      {
+        "anchor_utc": "2026-01-01T16:00:00Z",
+        "max_24h_gain_pct": 20.98214285714286
+      },
+      {
+        "anchor_utc": "2026-01-12T12:00:00Z",
+        "max_24h_gain_pct": 20.36316472114137
+      },
+      {
+        "anchor_utc": "2026-01-13T12:00:00Z",
+        "max_24h_gain_pct": 26.08938547486035
+      },
+      {
+        "anchor_utc": "2026-01-31T20:00:00Z",
+        "max_24h_gain_pct": 28.05023923444978
+      },
+      {
+        "anchor_utc": "2026-02-01T20:00:00Z",
+        "max_24h_gain_pct": 23.906560636182906
+      },
+      {
+        "anchor_utc": "2026-02-03T04:00:00Z",
+        "max_24h_gain_pct": 23.552290406222998
+      },
+      {
+        "anchor_utc": "2026-02-25T12:00:00Z",
+        "max_24h_gain_pct": 30.061349693251536
+      },
+      {
+        "anchor_utc": "2026-03-01T04:00:00Z",
+        "max_24h_gain_pct": 22.122302158273378
+      },
+      {
+        "anchor_utc": "2026-03-05T04:00:00Z",
+        "max_24h_gain_pct": 21.37555665512123
+      },
+      {
+        "anchor_utc": "2026-03-06T04:00:00Z",
+        "max_24h_gain_pct": 57.967377666248424
+      },
+      {
+        "anchor_utc": "2026-03-07T16:00:00Z",
+        "max_24h_gain_pct": 31.822144725370528
+      },
+      {
+        "anchor_utc": "2026-03-11T08:00:00Z",
+        "max_24h_gain_pct": 24.088888888888892
+      },
+      {
+        "anchor_utc": "2026-03-12T08:00:00Z",
+        "max_24h_gain_pct": 36.93353474320242
+      },
+      {
+        "anchor_utc": "2026-03-18T16:00:00Z",
+        "max_24h_gain_pct": 24.08223201174742
+      },
+      {
+        "anchor_utc": "2026-03-19T16:00:00Z",
+        "max_24h_gain_pct": 27.680897975546202
+      },
+      {
+        "anchor_utc": "2026-03-20T16:00:00Z",
+        "max_24h_gain_pct": 21.094758585076168
+      },
+      {
+        "anchor_utc": "2026-04-10T16:00:00Z",
+        "max_24h_gain_pct": 25.568743818001984
+      },
+      {
+        "anchor_utc": "2026-04-19T16:00:00Z",
+        "max_24h_gain_pct": 34.79682391405885
+      },
+      {
+        "anchor_utc": "2026-04-20T16:00:00Z",
+        "max_24h_gain_pct": 43.59154929577467
+      },
+      {
+        "anchor_utc": "2026-04-27T00:00:00Z",
+        "max_24h_gain_pct": 24.678747940691935
+      },
+      {
+        "anchor_utc": "2026-05-05T12:00:00Z",
+        "max_24h_gain_pct": 24.390243902439003
+      },
+      {
+        "anchor_utc": "2026-05-20T08:00:00Z",
+        "max_24h_gain_pct": 20.077054794520556
+      },
+      {
+        "anchor_utc": "2026-06-09T20:00:00Z",
+        "max_24h_gain_pct": 28.391608391608415
+      },
+      {
+        "anchor_utc": "2026-06-14T04:00:00Z",
+        "max_24h_gain_pct": 27.400295420974885
+      },
+      {
+        "anchor_utc": "2026-06-15T04:00:00Z",
+        "max_24h_gain_pct": 21.657021017362176
+      },
+      {
+        "anchor_utc": "2026-06-20T20:00:00Z",
+        "max_24h_gain_pct": 26.64272890484738
+      },
+      {
+        "anchor_utc": "2026-07-06T20:00:00Z",
+        "max_24h_gain_pct": 20.385126162018572
+      },
+      {
+        "anchor_utc": "2026-07-08T04:00:00Z",
+        "max_24h_gain_pct": 38.46402065182315
+      },
+      {
+        "anchor_utc": "2026-07-13T12:00:00Z",
+        "max_24h_gain_pct": 21.69926650366749
+      },
+      {
+        "anchor_utc": "2026-07-22T04:00:00Z",
+        "max_24h_gain_pct": 21.50966554157716
+      },
+      {
+        "anchor_utc": "2026-07-28T12:00:00Z",
+        "max_24h_gain_pct": 26.279527559055115
+      }
+    ]
+  },
+  "funding_and_chain_context": {
+    "bitget_last_100_funding_distinct_rates": [
+      5e-05
+    ],
+    "main_dex": {
+      "dex_id": "uniswap",
+      "pair_address": "0x82ED13117144344B39e5ec74d614D54465897a24",
+      "liquidity_usd": 4010.13,
+      "volume_24h_usd": 55114.89
+    },
+    "bitget_spot_plus_perp_volume_24h_usd": 29425862.007069997,
+    "dex_to_bitget_cex_volume_pct": 0.1873008511586095,
+    "interpretation": "DEX activity is context/risk data, not the primary price-discovery trigger in this snapshot."
+  },
+  "limitations": [
+    "The event and candidate thresholds were viewed before the checkpoint.",
+    "No false-positive denominator or untouched forward period exists.",
+    "No synchronized historical liquidation, order-book, social, event or exchange-flow archive was available.",
+    "Official BNB Chain public RPC disables eth_getLogs and BscScan history required an API key, so historical token transfers were not reconstructed.",
+    "Repeated >=20% windows are volatility diagnostics, not labels of manipulation or independent events.",
+    "No trading cost, fill, latency or actionable strategy result was evaluated."
+  ]
+}

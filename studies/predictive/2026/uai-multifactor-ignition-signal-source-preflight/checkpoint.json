@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-30T05:37:00Z",
+  "baseline_commit": "4cd5141f583c0d4e96125a63d813568f7cd64502",
+  "current_product_strategy": "ONE_SHOT_DONCHIAN_ATR_BREAKOUT 1.0.1 / BTCUSDT-PERP",
+  "research_kind": "PREDICTIVE",
+  "predictor_id": "RESEARCH_WATCHLIST_UAI_MULTIFACTOR_IGNITION_2026",
+  "question": "For owner-watchlisted UAIUSDT, can availability-corrected market, derivatives, on-chain and event features identify a later sharp-upward activation earlier and more selectively than a simple price-volume anomaly baseline?",
+  "baseline": "five-minute robust price and quote-volume anomaly using only prior observations",
+  "candidate_incremental_features": [
+    "cross_venue_confirmation",
+    "open_interest_change",
+    "taker_buy_sell_ratio",
+    "mark_index_basis",
+    "funding_rate",
+    "long_short_account_ratio",
+    "large_transfer_and_exchange_flow_context",
+    "as_of_event_and_social_context"
+  ],
+  "primary_outcomes_for_future_forward_test": [
+    "lead_time_to_fixed_activation",
+    "alert_burden_per_asset_day",
+    "confirmed_event_recall",
+    "positive_unlabelled_selectivity",
+    "post_alert_max_favourable_excursion",
+    "post_alert_max_adverse_excursion"
+  ],
+  "known_exposure": "The 2026-07-29 UAI event, current tickers, five-minute paths and several candidate thresholds were inspected before this checkpoint. The event is exposed case-reconstruction evidence only.",
+  "pre_checkpoint_target_result_exposure": "FULL_CURRENT_EVENT_EXPOSED",
+  "allowed_claim_strength": "source feasibility and descriptive case reconstruction; no stable predictive, causal or tradable claim",
+  "falsifier": "No incremental lead-time/selectivity over the simple price-volume baseline, excessive alert burden, unstable/missing as-of data, or failure in a later frozen forward period.",
+  "product_effects": "NONE",
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE"
+}

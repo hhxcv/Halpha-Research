@@ -1,0 +1,126 @@
+{
+  "availability": {
+    "action": "first Binance 00:00 UTC daily open strictly after available_at",
+    "available_at": "later(current, previous): normal timely Friday uses 15:30 America/New_York; known backlog, non-Friday, or >4-day lag uses the end of that ET date",
+    "source": "official archived weekly HTML Updated date",
+    "vintage": "CURRENT_VINTAGE_NOT_POINT_IN_TIME"
+  },
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "content_digest": "ecd91340a8ee4f245093c7562b0dceceaca7b3fc7ecd9f74090d4c7700fcbcbd",
+  "control": "BTCUSDT action-7-calendar-day open to action-open simple return",
+  "data_root": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-cftc-leveraged-money-next-week\\2026-07-23-v1",
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.13.14",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6"
+  },
+  "framework_decision": "standard-library download and identity controls reuse repository patterns; existing NumPy/statsmodels provide mature regression and HAC covariance",
+  "frozen_file_sha256": {
+    "README.md": "69282fccd39a1249ca8e171e3581b1b67c4dd53f8df252987f8dbc83076f9570",
+    "preregistration.md": "df1361c3c53c2a5446bf56c0322797e0a806edc2a8ca75427786f66017e5dcae",
+    "sources.md": "f418935cb65cbd85db2e85c5830c829064965b189d1edea981bbf2838b7f3dce",
+    "study.py": "8506e62b1d4a92247b0af276236b31c514b301f42ec83c1a3ad3b62f71c26cd6"
+  },
+  "gates": {
+    "confirmation": {
+      "minimum_accuracy": 0.51,
+      "minimum_bootstrap_positive": 0.65,
+      "minimum_bootstrap_vs_long": 0.55,
+      "minimum_bootstrap_vs_momentum": 0.55,
+      "minimum_hac_t": 0.0,
+      "minimum_mean_signed": 0.001,
+      "minimum_minority_signal_share": 0.2,
+      "minimum_nonzero_coverage": 0.95,
+      "minimum_positive_years": 2,
+      "minimum_scored": 105
+    },
+    "development": {
+      "minimum_accuracy": 0.53,
+      "minimum_bootstrap_positive": 0.8,
+      "minimum_bootstrap_vs_long": 0.7,
+      "minimum_bootstrap_vs_momentum": 0.7,
+      "minimum_hac_t": 1.65,
+      "minimum_mean_signed": 0.003,
+      "minimum_minority_signal_share": 0.2,
+      "minimum_nonzero_coverage": 0.95,
+      "minimum_positive_years": 2,
+      "minimum_scored": 80
+    },
+    "evaluation": {
+      "minimum_accuracy": 0.53,
+      "minimum_bootstrap_positive": 0.75,
+      "minimum_bootstrap_vs_long": 0.65,
+      "minimum_bootstrap_vs_momentum": 0.65,
+      "minimum_hac_t": 1.28,
+      "minimum_mean_signed": 0.002,
+      "minimum_minority_signal_share": 0.2,
+      "minimum_nonzero_coverage": 0.95,
+      "minimum_positive_years": 2,
+      "minimum_scored": 110
+    }
+  },
+  "generated_at_utc": "2026-07-23T00:54:01Z",
+  "known_exposure": "broad BTC history was previously inspected; sealing prevents within-question result-driven changes but is not claimed as psychological untouchedness",
+  "outcome": "BTCUSDT USD-M perpetual action-open to action+7-calendar-day open simple return",
+  "phases": {
+    "confirmation": [
+      "2024-01-11",
+      "2026-07-01"
+    ],
+    "development": [
+      "2019-10-01",
+      "2021-08-01"
+    ],
+    "evaluation": [
+      "2021-08-01",
+      "2024-01-11"
+    ]
+  },
+  "pre_checkpoint_attempts_sha256": "d498d81c2e88dfa5d3bc81aa7fbae4af5808c6d5529eb206557a167873aead90",
+  "pre_checkpoint_attempts_summary": "No target-return summary, regression, bootstrap, gate, or parameter alternative for this question was viewed before checkpoint.",
+  "pre_result_amendments": [
+    {
+      "amended_at_utc": "2026-07-23T00:58:00Z",
+      "before_any_target_result": true,
+      "reason": "Binance USD-M checksum archives begin in 2020; use one exact bounded official USD-M REST response for the required 2019 development boundary",
+      "unchanged": [
+        "signal",
+        "availability",
+        "action price definition",
+        "outcome",
+        "phase boundaries",
+        "statistics",
+        "gates"
+      ],
+      "prior_checkpoint_content_digest": "1815d04160a43a4fce9fc9ed23cd8ce2085865ec6c8ea83fdfd1b34f341fad8e",
+      "prior_study_sha256": "96c5ff101b231e14eb2affb11949f5359eb942d46c67b88aabfad34d7977eb7c"
+    }
+  ],
+  "predictor_id": "RESEARCH_BTC_CFTC_LM_DNP_NEXT7D_2026",
+  "product_effects": "NONE",
+  "question": "Does the sign of the weekly change in release-aligned CFTC CME Bitcoin leveraged-money net-position share predict the next 7-day BTCUSDT perpetual return beyond lagged 7-day momentum and always-long?",
+  "replication_status": "availability-corrected CME-only transfer to Binance perpetual outcomes; not a numerical replication",
+  "research_kind": "PREDICTIVE",
+  "research_requirements_sha256": "a3ca6a16eda85ef9f9fea11f12cb6ff83195fa93095004832d5b974a49368ed1",
+  "schema_version": 1,
+  "signal": {
+    "contract_code": "133741",
+    "formula": "sign(delta((leveraged_money_long-leveraged_money_short)/open_interest_all))",
+    "same_action_backlog": "keep_latest_report_date",
+    "zero_change": "NO_SIGNAL"
+  },
+  "source_paper_sample_end": "2021-07-31",
+  "stage_open_rule": "development -> evaluation on PASS -> confirmation on PASS",
+  "statistics": {
+    "bootstrap": {
+      "block_observations": 4,
+      "draws": 5000,
+      "method": "paired circular moving block over scored action-observation sequence",
+      "seed": 20260723
+    },
+    "hac_maxlags": 4,
+    "regression": "future_return ~ const + lag7_return + signal",
+    "tail_trim": "drop ceil(5 percent of n) largest absolute future returns"
+  }
+}

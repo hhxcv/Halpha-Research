@@ -1,0 +1,80 @@
+{
+  "canonical_digest": "219381bfbee7a42a1fec81c673f37ff3966ff5cc7803c9f8e684a2521763ca5e",
+  "checkpoint_canonical_digest": "1650d19a5bdd723ae27757b0d52e1839bedde753373c9203c40b2d1fa65724e6",
+  "checkpoint_sha256": "8b2d07be64b544c0c8aaded8440f1fbbe304fddc11dfd59bd523f7d571028c9b",
+  "dvol_structure": {
+    "all_ohlc_positive_finite_and_ordered": true,
+    "duplicate_identical_count": 0,
+    "excluded_before_fixed_start_count": 0,
+    "expected_rows": 46512,
+    "extra_hour_count": 0,
+    "first_hour": "2021-04-01T00:00:00Z",
+    "last_hour": "2026-07-21T23:00:00Z",
+    "missing_hour_count": 0,
+    "rows": 46512,
+    "timestamp_digest": "ec0bc5e74504b19cbb80235b1fd6bdec111a8f72eefd6a6e40a9a93fa16784ec"
+  },
+  "forbidden_computations_confirmed_absent": [
+    "hourly_log_returns",
+    "daily_realized_variance",
+    "future_variance_target",
+    "model_forecast",
+    "forecast_loss"
+  ],
+  "generated_at_utc": "2026-07-23T05:59:41Z",
+  "manifest_canonical_digest": "46e9de2dc16d9434bf9d8729b59060ef4ad7274df15903fbf5e4c5196aff35db",
+  "manifest_sha256": "6e06c07b04150db5ad1583e07400071d115ab9b286335d3ac3d09a4ffbb602ab",
+  "origin_structure": {
+    "chronological_thirds": {
+      "third_1": {
+        "first_origin": "2023-06-05",
+        "last_origin": "2024-06-03",
+        "origins": 53
+      },
+      "third_2": {
+        "first_origin": "2024-06-10",
+        "last_origin": "2025-06-09",
+        "origins": 53
+      },
+      "third_3": {
+        "first_origin": "2025-06-16",
+        "last_origin": "2026-06-15",
+        "origins": 53
+      }
+    },
+    "complete_calendar_years": [
+      "2024",
+      "2025"
+    ],
+    "eligible_weekly_origin_count": 159,
+    "first_feature_date": "2021-04-30",
+    "first_origin": "2023-06-05",
+    "last_feature_date_with_complete_target": "2026-06-20",
+    "last_origin": "2026-06-15",
+    "origin_dates_digest": "8bb4b625e79bc5128f93047ac961fc0711c0e5465c4797bbd49f29a417533312"
+  },
+  "price_structure": {
+    "all_ohlc_positive_finite_volume_nonnegative_and_ohlc_ordered": true,
+    "duplicate_identical_count": 186,
+    "excluded_outside_global_count": 1,
+    "expected_rows": 46513,
+    "extra_hour_count": 0,
+    "first_hour": "2021-03-31T23:00:00Z",
+    "last_hour": "2026-07-21T23:00:00Z",
+    "missing_hour_count": 13,
+    "rows": 46500,
+    "timestamp_digest": "a97cf8b8102f437caed20b0dc6fd6fe7fc5fca77eb0f5720f911de620c97a70e"
+  },
+  "product_effects": "NONE",
+  "quality_status": "INSUFFICIENT_EVIDENCE_STOP",
+  "question_id": "BTC_DVOL_INCREMENTAL_NEXT_30D_REALIZED_VARIANCE_V1",
+  "schema_version": 1,
+  "source_identity_digest": "847b9f61af5935148b2eb664d03d23048e3ce54aa66ff5c1c1dc077113614622",
+  "structural_checks": {
+    "dvol_exact_hour_grid": true,
+    "enough_complete_delete_years_by_dates_only": true,
+    "enough_origins_in_each_third_by_dates_only": true,
+    "enough_weekly_origins_by_dates_only": true,
+    "price_exact_hour_grid": false
+  }
+}

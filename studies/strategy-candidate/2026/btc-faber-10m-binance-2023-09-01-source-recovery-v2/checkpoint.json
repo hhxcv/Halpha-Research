@@ -1,0 +1,57 @@
+{
+  "checkpoint_version": 1,
+  "fixed_at_local_date": "2026-07-24",
+  "timezone": "Asia/Shanghai",
+  "research_kind": "STRATEGY_CANDIDATE_SOURCE_RECOVERY",
+  "candidate_id": "FABER_10M_BINANCE_2023_09_01_SOURCE_RECOVERY_V2",
+  "parent_candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V1",
+  "project_baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "question": "Do two fixed current acquisitions of the one previously inconsistent official Binance archive/checksum pair now match each other and the official checksum without parsing any CSV price rows, sufficient only to authorize a separately sealed full-source v2 study?",
+  "parent_state": {
+    "decision": "CANNOT_DETERMINE",
+    "failed_at_utc": "2026-07-23T21:06:58.8403482Z",
+    "failure": "DOWNLOADED_ARCHIVE_CHECKSUM_MISMATCH:spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip",
+    "strategy_outcomes_computed": false,
+    "rerun_parent_allowed": false
+  },
+  "probe_scope": {
+    "acquisition_rounds": 2,
+    "archive_url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip",
+    "checksum_url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip.CHECKSUM",
+    "expected_csv_member": "BTCUSDT-1m-2023-09-01.csv",
+    "checks": [
+      "HTTP status",
+      "official checksum syntax",
+      "streamed archive SHA-256 and byte count",
+      "exactly one expected ZIP member",
+      "ZIP CRC",
+      "same-round official checksum equality",
+      "cross-round hash, size, and official checksum equality"
+    ],
+    "csv_rows_parsed": 0,
+    "market_price_outcomes": "PROHIBITED",
+    "strategy_outcomes": "PROHIBITED",
+    "other_source_objects": "PROHIBITED"
+  },
+  "method_identity": {
+    "script": "source_probe.py",
+    "sha256": "723fc07d20ec08f9e201841af926d32bc7da995fbbd7106f3362d29eb2950fd3",
+    "python": "3.13.14",
+    "dependencies": "stdlib_only",
+    "probe_attempt": 1
+  },
+  "conclusion_rule": {
+    "all_checks_pass": "PASS_TO_SEPARATELY_SEALED_FULL_SOURCE_V2_ONLY",
+    "any_check_fails": "CANNOT_DETERMINE_SOURCE_BYTES_STILL_UNSTABLE_OR_INCONSISTENT",
+    "candidate_increment": 0
+  },
+  "forbidden_rescues": [
+    "Run a third acquisition",
+    "Use a mirror, alternate venue, alternate date, or adjacent bar",
+    "Ignore the official checksum or accept ZIP CRC alone",
+    "Parse CSV rows or inspect market-price outcomes",
+    "Rerun the parent v1 fetch",
+    "Claim strategy support, create Demo, or access product, account, capital, or orders"
+  ],
+  "opening_rule": "Run source_probe.py once after verifying its SHA-256. The script may acquire only the two fixed URLs for exactly two rounds, may inspect archive metadata and CRC, and may not parse CSV rows or access any strategy outcome."
+}

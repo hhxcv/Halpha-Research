@@ -1,0 +1,240 @@
+{
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "benchmark": {
+    "cash_return": "0",
+    "initial": "buy BTC at the first window PriceUSD using the same scenario transition cost",
+    "name": "same-start buy-and-hold",
+    "terminal": "mark at final PriceUSD without forced sell"
+  },
+  "candidate_family_id": "BTC_COINMETRICS_NUPL_ZERO_070_LONG_CASH_2026",
+  "canonical_digest": "444b319d3397729f74cca45ca9ba5886f2b076a7a377dc8c556aa84671663eba",
+  "conclusions": {
+    "economic_failure": "DOES_NOT_SUPPORT",
+    "identity_or_completeness_failure": "CANNOT_DETERMINE",
+    "scope": "current-vintage historical pressure replication only; may justify separately authorized paper/Demo forward validation, never Demo or real-account action",
+    "support": "SUPPORTS_WITHIN_SCOPE only if every frozen gate and exact replay passes"
+  },
+  "created_at": "2026-07-23T00:00:00+08:00",
+  "cross_provider_boundary": "the paper uses Bitcoin Magazine Pro NUPL and Investing.com prices with circulating-supply wording, while this study uses Coin Metrics current-supply MVRV and PriceUSD; this is a rule-level cross-provider pressure replication, and date differences cannot trigger provider selection",
+  "data": {
+    "asset": "btc",
+    "end_inclusive": true,
+    "end_time": "2026-06-30",
+    "endpoint": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics",
+    "failure_conclusion": "CANNOT_DETERMINE",
+    "frequency": "1d",
+    "metric_date_semantics": "row D represents the complete UTC day D and is unavailable until that day has ended",
+    "metrics": [
+      "CapMVRVCur",
+      "PriceUSD"
+    ],
+    "optional_status_fields": [
+      "CapMVRVCur-status",
+      "CapMVRVCur-status-time",
+      "PriceUSD-status",
+      "PriceUSD-status-time"
+    ],
+    "optional_status_policy": "if present, -status must be one of flash/reviewed/revised and -status-time must be a valid UTC RFC3339 string; these fields are raw-bound metadata only and never enter signals, prices, returns or gates",
+    "page_size": 10000,
+    "paging_from": "start",
+    "price_semantics": "PriceUSD row D is the fixed closing price as of 00:00 UTC the following day",
+    "provider": "Coin Metrics Community API v4",
+    "quality": "one unique consecutive row per calendar day; both metrics present, finite and strictly positive; no fill, drop or substitute; an execution date inside a simulation window must have its row, while a pending execution strictly after the window end is legal and is only reported",
+    "raw_identity": "save every requested or returned page URL, raw bytes, response headers, acquired_at_utc and SHA-256",
+    "start_inclusive": true,
+    "start_time": "2010-07-18",
+    "status": "all",
+    "timestamp": "exact UTC 00:00:00.000000000Z start-of-interval label",
+    "timezone": "UTC",
+    "vintage": "CURRENT_VINTAGE_SNAPSHOT_NOT_POINT_IN_TIME"
+  },
+  "era_interpretation": "continuous judgmental calendar robustness slices fixed after exposure to broad history; not independently identified market cycles or independent samples",
+  "eras": [
+    {
+      "end": "2013-12-06",
+      "label": "PRE_PAPER_CALENDAR",
+      "start": "2010-07-18"
+    },
+    {
+      "end": "2017-12-31",
+      "label": "CALENDAR_2013_2017",
+      "start": "2013-12-07"
+    },
+    {
+      "end": "2021-12-31",
+      "label": "CALENDAR_2018_2021",
+      "start": "2018-01-01"
+    },
+    {
+      "end": "2026-06-30",
+      "label": "CALENDAR_2022_2026H1",
+      "start": "2022-01-01"
+    }
+  ],
+  "external_anchor": {
+    "authors_acknowledge_exit_threshold_hindsight_risk": true,
+    "central_exit": "NUPL >= 0.70",
+    "central_nupl2_published_rows": [
+      {
+        "entry_signal_date": "2014-10-05",
+        "exit_signal_or_mark_date": "2017-05-24",
+        "status": "CLOSED"
+      },
+      {
+        "entry_signal_date": "2018-11-20",
+        "exit_signal_or_mark_date": "2021-01-02",
+        "status": "CLOSED"
+      },
+      {
+        "entry_signal_date": "2022-06-14",
+        "exit_signal_or_mark_date": "2025-04-12",
+        "status": "OPEN_MARK_AT_PAPER_SAMPLE_END_NOT_EXIT"
+      }
+    ],
+    "diagnostic_comparison": "compare raw Coin Metrics threshold signal dates mechanically with published paper signal dates; list delayed execution dates separately; never treat the paper's 2025-04-12 terminal mark as an exit",
+    "doi": "10.1016/j.ribaf.2026.103486",
+    "entry": "NUPL < 0",
+    "other_paper_exits_forbidden": [
+      "0.67",
+      "0.73"
+    ],
+    "paper": "Grobys, Näsman and Sandretto (2026), Research in International Business and Finance 89, 103486",
+    "paper_main_table_cost": "0",
+    "paper_sample": [
+      "2013-12-07",
+      "2025-04-12"
+    ],
+    "paper_start_selection": "first date after the 2013 peak with at least a 50 percent decline",
+    "paper_third_trade_open_at_end": true,
+    "paper_unreported_cost_sensitivity": "2 percent per trade, exact implementation unavailable"
+  },
+  "forbidden": [
+    "NUPL exits 0.67 or 0.73",
+    "same-row or zero-delay execution",
+    "alternative source or price",
+    "threshold, equality, lag, cost, start, end, era or gate change",
+    "macro, policy, trend, volatility, bull-bear or gradual-allocation filter",
+    "forced terminal liquidation, missing-value fill, row deletion or rescue diagnostic"
+  ],
+  "framework": "Python standard library only; no new third-party dependency or test file",
+  "gates": {
+    "earliest_base_relative_min_inclusive": "0.25",
+    "earliest_stress_all_completed_trade_returns_strictly_positive": true,
+    "earliest_stress_completed_trade_entry_eras_min": 3,
+    "earliest_stress_completed_trades_min": 3,
+    "earliest_stress_exposure_fraction_max_inclusive": "0.85",
+    "earliest_stress_exposure_fraction_min_inclusive": "0.35",
+    "earliest_stress_mdd_improvement_min_inclusive": "0.15",
+    "earliest_stress_positive_eras_min": 3,
+    "earliest_stress_positive_log_episode_concentration_max_inclusive": "0.50",
+    "earliest_stress_positive_trade_count_min": 3,
+    "earliest_stress_relative_min_inclusive": "0.25",
+    "paper_start_extended_base_relative_min_inclusive": "0.25",
+    "paper_start_extended_stress_all_completed_trade_returns_strictly_positive": true,
+    "paper_start_extended_stress_completed_trades_min": 2,
+    "paper_start_extended_stress_mdd_improvement_min_inclusive": "0.15",
+    "paper_start_extended_stress_relative_min_inclusive": "0.25",
+    "source_and_replay_identity": true
+  },
+  "historical_availability_boundary": "D+1 and D+2 are synthetic price lags on a current-vintage reconstruction; absent point-in-time metric vintages or daily publication timestamps, support cannot establish that historical signals were then available or tradable",
+  "known_exposure": "The paper publishes historical rule results and trade dates through 2025-04, and external search results expose approximate recent NUPL levels. No historical era is independent OOS. The two windows substantially overlap and the economic gates and calendar slices are judgmental choices made after broad historical exposure, without statistical or multiple-selection correction. Exact Coin Metrics time-series values have not been requested before this checkpoint.",
+  "metrics": {
+    "completed_trade_return": "sell proceeds / cash committed immediately before buy - 1 including both transition costs",
+    "daily_mdd": "min_t(E_t / max(1,E_1,...,E_t) - 1), including first-buy cost in that day's close",
+    "era_relative_to_bh": "strategy era wealth factor / bh era wealth factor - 1 using the prior date close as denominator except the first era",
+    "exposure_fraction": "daily closes holding BTC / evaluated daily closes",
+    "mdd_improvement": "strategy_mdd - bh_mdd",
+    "positive_log_episode_concentration": "maximum positive natural-log wealth contribution / sum positive natural-log wealth contributions across completed trades plus a terminal marked open episode; terminal open episode cannot escape concentration; fewer than 3 positive completed trades still fails",
+    "terminal_open_episode_return": "final marked equity / cash committed immediately before its unmatched buy - 1, including buy cost and no fictional sale or sale cost",
+    "terminal_relative_to_bh": "strategy_terminal / bh_terminal - 1"
+  },
+  "post_gate_diagnostics": [
+    "frozen base and stress trades and terminal pending actions",
+    "signal CapMVRVCur and derived NUPL plus execution fixing",
+    "mechanical difference between raw Coin Metrics threshold signal dates and already-published central-rule paper signal dates, with delayed execution dates listed separately",
+    "fixed four-era detail"
+  ],
+  "precision": {
+    "arithmetic": "Python Decimal with precision 80 and ROUND_HALF_EVEN",
+    "comparison": "main and independent replay exact canonical equality with no tolerance",
+    "gate_values": "unrounded values",
+    "natural_log": "Decimal.ln() in the same precision-80 ROUND_HALF_EVEN context",
+    "persistence": "fixed-point decimal strings with insignificant trailing zeros, trailing point and negative zero removed; exponent notation forbidden"
+  },
+  "product_effects": "NONE; no product runtime, Demo, database, credential, account, capital or order effects",
+  "question": "Does the externally anchored NUPL below 0 entry and at least 0.70 exit rule beat same-start buy-and-hold with materially lower daily drawdown under current-vintage Coin Metrics data, full-day execution delays and transition costs in both earliest-available and paper-start-extended simulations?",
+  "research_type": "STRATEGY_CANDIDATE_REPLICATION",
+  "scenarios": {
+    "base": {
+      "cost_per_transition": "0.002",
+      "cost_semantics": "one-way all-in pressure proxy deducted once per BTC/cash conversion",
+      "execution_price_label_offset_days": 1,
+      "minimum_complete_days_after_signal_row": 1
+    },
+    "stress": {
+      "cost_per_transition": "0.01",
+      "cost_semantics": "one-way all-in pressure proxy deducted once per BTC/cash conversion",
+      "execution_price_label_offset_days": 2,
+      "minimum_complete_days_after_signal_row": 2
+    }
+  },
+  "schema_version": 1,
+  "seal_contract": {
+    "reject_before_seal": [
+      "raw",
+      "manifest",
+      "preflight",
+      "lock",
+      "result",
+      "replay",
+      "gate",
+      "diagnostics",
+      "result.md"
+    ],
+    "semantic_files": [
+      "README.md",
+      "sources.md",
+      "preregistration.md",
+      "study.py"
+    ],
+    "sidecar": "seal.json"
+  },
+  "sealed_at_utc": "2026-07-23T13:54:10Z",
+  "sequence": [
+    "design-and-code-audit",
+    "seal",
+    "fetch",
+    "preflight",
+    "pre-result-lock",
+    "analyze",
+    "independent-replay",
+    "qualify",
+    "fixed-post-gate-diagnostics"
+  ],
+  "signal": {
+    "buy_comparison": "CapMVRVCur < 1",
+    "daily_event_order": [
+      "execute an action scheduled for row D at PriceUSD_D and clear pending",
+      "record row-D close equity and post-execution BTC exposure",
+      "if pending is empty, evaluate CapMVRVCur_D exactly once against the post-execution position and schedule D plus scenario lag"
+    ],
+    "pending": "one pending action maximum; no new signal until it executes",
+    "position_constraints": "long-only, no leverage, no short, no scaling, no stop and no filter",
+    "reported_nupl": "1 - 1 / CapMVRVCur",
+    "sell_comparison": "3 * CapMVRVCur >= 10",
+    "state": "100 percent BTC or 100 percent zero-return cash",
+    "terminal": "mark open BTC at final PriceUSD; do not force liquidation; report unexecuted terminal pending action"
+  },
+  "status": "SEALED_BEFORE_OUTCOME_READ",
+  "window_interpretation": "overlapping start-date sensitivity checks, not independent samples",
+  "windows": {
+    "EARLIEST_AVAILABLE": [
+      "2010-07-18",
+      "2026-06-30"
+    ],
+    "PAPER_START_EXTENDED": [
+      "2013-12-07",
+      "2026-06-30"
+    ]
+  }
+}

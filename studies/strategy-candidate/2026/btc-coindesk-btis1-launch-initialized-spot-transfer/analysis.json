@@ -1,0 +1,8940 @@
+{
+  "canonical_digest": "f353ec9fca893d27972e03b8d7509515979371137b74e3ab2a4d3765f87c4afb",
+  "core": {
+    "candidate_family_id": "BTC_COINDESK_BTIS1_BINANCE_SPOT_TRANSFER_2026",
+    "candidate_id": "BTC_COINDESK_BTIS1_LAUNCH_INITIALIZED_BINANCE_SPOT_TRANSFER_2026",
+    "evaluation": {
+      "applied_change_days": 122,
+      "eligible_action_days": 677,
+      "first_action": "2023-10-16",
+      "initial_applied_rule": "same-day raw BTI",
+      "source_start": "2023-04-20",
+      "split_date": "2025-02-21",
+      "terminal_action": null,
+      "terminal_mark": "2026-06-30"
+    },
+    "expected_key_contract_digest": "77a493ff37dc1466f52cb6a872f38276ef8a088aee79fec53ea3c47eaad6492a",
+    "indicator_diagnostics": [
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2023-10-16",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2023-10-17",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2023-10-18",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2023-10-19",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2023-10-20",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-25",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-10-31",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-11-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-19",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-28",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2023-12-29",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-16",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-01-17",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-19",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-22",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-23",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-24",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-25",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-26",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-29",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-30",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-01-31",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-02-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-19",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-20",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-21",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-22",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-25",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-03-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-02",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-03",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-04",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-05",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-04-12",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-15",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-16",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-19",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-22",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-24",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-25",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-26",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-29",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-04-30",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-01",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-02",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-03",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-06",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-07",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-08",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-09",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-10",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-13",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-14",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-05-15",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "date": "2024-05-16",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-05-31",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-11",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-12",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-06-13",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-06-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-06-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-06-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-06-20",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-21",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-24",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-25",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-26",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-27",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-06-28",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2024-07-01",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-08",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-15",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-16",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-07-19",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-07-22",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-07-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-07-24",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-07-25",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-07-26",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-07-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-07-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-07-31",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-08-01",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-08-02",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-06",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-07",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-08",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-13",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-14",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-15",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-16",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-19",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-20",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-21",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-22",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-23",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-26",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-27",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-28",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-29",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-08-30",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-06",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-12",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-13",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-16",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-19",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2024-09-20",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-09-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-09-24",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-09-25",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-09-26",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2024-09-27",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-09-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-02",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-03",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-04",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-09",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-10-10",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-11",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-25",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-10-31",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-04",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-19",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-25",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-11-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-19",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-20",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-24",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2024-12-26",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-12-27",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-12-30",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2024-12-31",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-02",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-03",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-08",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-09",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-10",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-13",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-01-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-28",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-01-31",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-02-03",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-04",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-05",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-06",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-07",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-10",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-11",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-12",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-13",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-02-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-18",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-19",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-20",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-21",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-24",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-25",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-26",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-27",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-02-28",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-06",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-07",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-13",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-14",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-17",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-18",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-19",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-20",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-21",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-24",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-25",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-26",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-27",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-28",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-03-31",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-01",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-02",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-07",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-08",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-14",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-15",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-16",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-21",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-22",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2025-04-23",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-04-24",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-04-25",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-04-28",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-04-29",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-04-30",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2025-05-01",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-19",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-20",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-05-30",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-02",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-03",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-04",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-05",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-06",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-13",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-17",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-18",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-06-20",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-06-23",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-06-24",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-06-25",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-26",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-27",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-06-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-01",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-21",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-22",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-23",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-24",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-25",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-28",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-29",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-30",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-07-31",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-01",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-04",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-05",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-06",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-18",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-08-19",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-20",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-21",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-22",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-25",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-26",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-27",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-08-28",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-08-29",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-02",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-03",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-04",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-05",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-08",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-09",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-10",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-11",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "date": "2025-09-12",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-16",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-17",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-18",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-19",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-22",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-09-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-09-24",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-09-25",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-26",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-29",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-09-30",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "date": "2025-10-01",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-02",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-03",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-09",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2025-10-10",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-10-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-10-15",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2025-10-16",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-10-17",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-10-20",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2025-10-21",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-22",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-27",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-28",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-29",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-30",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-10-31",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-06",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-07",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-13",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-14",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-17",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-18",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-19",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-20",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-21",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-25",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-11-28",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-01",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-03",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-04",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-08",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-09",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-10",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-11",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-15",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-16",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-17",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-18",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-19",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-22",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-29",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-30",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2025-12-31",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-02",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-05",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-06",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-07",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-08",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-09",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-12",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-13",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-15",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-01-16",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-01-20",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-21",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-22",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-27",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-28",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-29",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-01-30",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-06",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-13",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-17",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-18",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-19",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-20",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-25",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-02-27",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-03",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-04",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-05",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-06",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-09",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-10",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-11",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-12",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-13",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-16",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-17",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-18",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-19",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-20",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-25",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-27",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-30",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-03-31",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-01",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-06",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-07",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": false,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-08",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-09",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-10",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-13",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "date": "2026-04-14",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-15",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-16",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-17",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-20",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-21",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-22",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-23",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-24",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-27",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-28",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-29",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-04-30",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "date": "2026-05-01",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": true,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-04",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-05",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-06",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-07",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-08",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-11",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-12",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-13",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-14",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 1.0,
+        "changed": false,
+        "components": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-15",
+        "raw_indicator": 1.0,
+        "target_weight": 1.0
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": true,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-18",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-19",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.5,
+        "changed": false,
+        "components": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "date": "2026-05-20",
+        "raw_indicator": 0.5,
+        "target_weight": 0.75
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-21",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-22",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-26",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-27",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-28",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": 0.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "date": "2026-05-29",
+        "raw_indicator": 0.0,
+        "target_weight": 0.5
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "date": "2026-06-01",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-02",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-03",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-04",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-05",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-08",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-09",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-10",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-11",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-12",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-15",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -0.5,
+        "changed": true,
+        "components": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-16",
+        "raw_indicator": -0.5,
+        "target_weight": 0.25
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": true,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-17",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-18",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-22",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-23",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-24",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-25",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-26",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      },
+      {
+        "applied_indicator": -1.0,
+        "changed": false,
+        "components": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "date": "2026-06-29",
+        "raw_indicator": -1.0,
+        "target_weight": 0.0
+      }
+    ],
+    "lineage": {
+      "parent_conclusion": "INSUFFICIENT_EVIDENCE_STOP",
+      "parent_economic_outcomes": "NOT_COMPUTED",
+      "parent_path": "research/studies/strategy-candidate/2026/btc-coindesk-btis1-spot-allocation-transfer",
+      "parent_semantic_digest": "184f9278f1cd0cafe72f0216f99dacb0252cb4f38c6b7c0ff67090dd04a13bad"
+    },
+    "scenarios": {
+      "base": {
+        "early": {
+          "annualized_turnover": 11.718833182669153,
+          "average_actual_btc_weight": 0.7371209310493181,
+          "bh_maximum_drawdown": -0.2598579104007165,
+          "bh_terminal": 3.3963097128401594,
+          "calendar_marks": 495,
+          "end_mark": "2025-02-21",
+          "mdd_improvement": -0.07105003375278074,
+          "rebalances": 61,
+          "relative_to_bh": -0.31831442824673317,
+          "start": "2023-10-16",
+          "strategy_maximum_drawdown": -0.3309079441534972,
+          "strategy_terminal": 2.3152153284486174,
+          "terminal_btc_weight": 0.2514761943088776,
+          "total_cost_paid": 0.059271544136755124,
+          "turnover": 15.849701826799622
+        },
+        "full": {
+          "annualized_turnover": 11.566292916552639,
+          "average_actual_btc_weight": 0.5817659289264957,
+          "bh_maximum_drawdown": -0.5310203855167451,
+          "bh_terminal": 2.067292823851104,
+          "calendar_marks": 989,
+          "end_mark": "2026-06-30",
+          "mdd_improvement": 0.2001124413632479,
+          "rebalances": 122,
+          "relative_to_bh": 0.08418352069066115,
+          "start": "2023-10-16",
+          "strategy_maximum_drawdown": -0.3309079441534972,
+          "strategy_terminal": 2.241324812061429,
+          "terminal_btc_weight": 0.0,
+          "total_cost_paid": 0.13489549994530625,
+          "turnover": 31.286782755794682
+        },
+        "late": {
+          "annualized_turnover": 11.59749103814825,
+          "average_actual_btc_weight": 0.4257148870267027,
+          "bh_maximum_drawdown": -0.5310203855167452,
+          "bh_terminal": 0.6074730119780639,
+          "calendar_marks": 495,
+          "end_mark": "2026-06-30",
+          "mdd_improvement": 0.3038023561583256,
+          "rebalances": 62,
+          "relative_to_bh": 0.5931589501510035,
+          "start": "2025-02-21",
+          "strategy_maximum_drawdown": -0.22721802935841962,
+          "strategy_terminal": 0.9678010660080403,
+          "terminal_btc_weight": 0.0,
+          "total_cost_paid": 0.03315142657809219,
+          "turnover": 15.68558678397053
+        }
+      },
+      "stress": {
+        "early": {
+          "annualized_turnover": 11.709105326837134,
+          "average_actual_btc_weight": 0.737113515527438,
+          "bh_maximum_drawdown": -0.2621059966827701,
+          "bh_terminal": 3.3814438910741216,
+          "calendar_marks": 495,
+          "end_mark": "2025-02-21",
+          "mdd_improvement": -0.09286731991896924,
+          "rebalances": 61,
+          "relative_to_bh": -0.3607157808436775,
+          "start": "2023-10-16",
+          "strategy_maximum_drawdown": -0.35497331660173936,
+          "strategy_terminal": 2.161703717526237,
+          "terminal_btc_weight": 0.2509993656186131,
+          "total_cost_paid": 0.1420382720887095,
+          "turnover": 15.8365449184327
+        },
+        "full": {
+          "annualized_turnover": 11.556912753447358,
+          "average_actual_btc_weight": 0.5817830783153638,
+          "bh_maximum_drawdown": -0.5287042124061118,
+          "bh_terminal": 2.06272344557181,
+          "calendar_marks": 989,
+          "end_mark": "2026-06-30",
+          "mdd_improvement": 0.1737308958043724,
+          "rebalances": 122,
+          "relative_to_bh": -0.042036578462392615,
+          "start": "2023-10-16",
+          "strategy_maximum_drawdown": -0.35497331660173936,
+          "strategy_terminal": 1.976013609605814,
+          "terminal_btc_weight": 0.0,
+          "total_cost_paid": 0.3137196486034795,
+          "turnover": 31.261409446696753
+        },
+        "late": {
+          "annualized_turnover": 11.58864514977184,
+          "average_actual_btc_weight": 0.4257649215974113,
+          "bh_maximum_drawdown": -0.5287042124061117,
+          "bh_terminal": 0.6069777308120528,
+          "calendar_marks": 495,
+          "end_mark": "2026-06-30",
+          "mdd_improvement": 0.2737640286114743,
+          "rebalances": 62,
+          "relative_to_bh": 0.5043131472156148,
+          "start": "2025-02-21",
+          "strategy_maximum_drawdown": -0.25494018379463734,
+          "strategy_terminal": 0.9130845805276714,
+          "terminal_btc_weight": 0.0,
+          "total_cost_paid": 0.08057518514375694,
+          "turnover": 15.673622735078137
+        }
+      }
+    },
+    "schema_version": 1,
+    "source_identity_digest": "cd47e4c2f09357989c22e98d61256cc2b2931d4f12f9b31182c7c7a4b2f31e1d"
+  },
+  "schema_version": 1,
+  "seal_semantic_digest": "b03fc4fa17e3d48b0ba1f1c684ed937ecea10ef6b59a060fe0c10b21eee2e3ef",
+  "status": "ANALYZED_NOT_YET_QUALIFIED"
+}

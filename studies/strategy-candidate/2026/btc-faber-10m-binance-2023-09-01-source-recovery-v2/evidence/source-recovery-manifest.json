@@ -1,0 +1,94 @@
+{
+  "acquisition_rounds": 2,
+  "candidate_id": "FABER_10M_BINANCE_2023_09_01_SOURCE_RECOVERY_V2",
+  "candidate_increment": 0,
+  "created_at_utc": "2026-07-24T03:42:57.296374+00:00",
+  "csv_rows_parsed": 0,
+  "decision": "PASS_TO_SEPARATELY_SEALED_FULL_SOURCE_V2_ONLY",
+  "market_price_outcomes_opened": false,
+  "probe": "FABER_10M_SINGLE_OBJECT_SOURCE_RECOVERY_V2",
+  "rounds": [
+    {
+      "archive": {
+        "acquired_at_utc": "2026-07-24T03:42:56.400980+00:00",
+        "bytes": 68022,
+        "crc_ok": true,
+        "csv_rows_parsed": 0,
+        "exact_member": true,
+        "headers": {
+          "cache_control": null,
+          "content_length": "68022",
+          "content_type": "application/zip",
+          "etag": "\"f8809d18f21d6d873173b9a4f7316d75\"",
+          "last_modified": "Sat, 02 Sep 2023 02:55:31 GMT"
+        },
+        "http_status": 200,
+        "members": [
+          "BTCUSDT-1m-2023-09-01.csv"
+        ],
+        "sha256": "e388f76fcedae45f59aacd85938687c34ccecc2b9d3cbc9006eb74b3c9b99371",
+        "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip"
+      },
+      "archive_matches_official": true,
+      "checksum": {
+        "acquired_at_utc": "2026-07-24T03:42:56.078700+00:00",
+        "bytes": 91,
+        "headers": {
+          "cache_control": null,
+          "content_length": "91",
+          "content_type": "application/zip",
+          "etag": "\"17b06bfb6b58ced3d8035ea0170f3bd3\"",
+          "last_modified": "Sat, 02 Sep 2023 02:55:31 GMT"
+        },
+        "http_status": 200,
+        "official_archive_sha256": "e388f76fcedae45f59aacd85938687c34ccecc2b9d3cbc9006eb74b3c9b99371",
+        "raw_sha256": "3e058eeb67ce24359082ce7e8cefff491c5c3004353058021f724bab82617b1e",
+        "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip.CHECKSUM"
+      },
+      "round": 1
+    },
+    {
+      "archive": {
+        "acquired_at_utc": "2026-07-24T03:42:56.968038+00:00",
+        "bytes": 68022,
+        "crc_ok": true,
+        "csv_rows_parsed": 0,
+        "exact_member": true,
+        "headers": {
+          "cache_control": null,
+          "content_length": "68022",
+          "content_type": "application/zip",
+          "etag": "\"f8809d18f21d6d873173b9a4f7316d75\"",
+          "last_modified": "Sat, 02 Sep 2023 02:55:31 GMT"
+        },
+        "http_status": 200,
+        "members": [
+          "BTCUSDT-1m-2023-09-01.csv"
+        ],
+        "sha256": "e388f76fcedae45f59aacd85938687c34ccecc2b9d3cbc9006eb74b3c9b99371",
+        "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip"
+      },
+      "archive_matches_official": true,
+      "checksum": {
+        "acquired_at_utc": "2026-07-24T03:42:56.739818+00:00",
+        "bytes": 91,
+        "headers": {
+          "cache_control": null,
+          "content_length": "91",
+          "content_type": "application/zip",
+          "etag": "\"17b06bfb6b58ced3d8035ea0170f3bd3\"",
+          "last_modified": "Sat, 02 Sep 2023 02:55:31 GMT"
+        },
+        "http_status": 200,
+        "official_archive_sha256": "e388f76fcedae45f59aacd85938687c34ccecc2b9d3cbc9006eb74b3c9b99371",
+        "raw_sha256": "3e058eeb67ce24359082ce7e8cefff491c5c3004353058021f724bab82617b1e",
+        "url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09-01.zip.CHECKSUM"
+      },
+      "round": 2
+    }
+  ],
+  "same_archive_hash": true,
+  "same_archive_size": true,
+  "same_official_checksum": true,
+  "strategy_outcomes_opened": false
+}

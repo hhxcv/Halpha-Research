@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "review_time_utc": "2026-07-23T19:19:32.5669982Z",
+  "reviewer_task": "local-review-task/btis1_v2_preresult_review",
+  "verdict": "PASS",
+  "seal_semantic_digest": "e8a2d9b1a4718efcf5cccf0c974ae6bc1bf5b694797bfa3fdf1c94fe29cac168",
+  "seal_canonical_digest": "8f8806db3fcda94d4d3792761b937780f4487d6aa6b2ad28e9b934876307fda3",
+  "seal_file_sha256": "03f76897191cf589d7f8aa7aff7764cd52041635c0609468aaa2b5f8106057f9",
+  "checkpoint_sha256": "1fd804a944f4a5c14d76b56fd688f471e205bab516c65807e603f049424f8211",
+  "checkpoint_canonical_digest": "32a1a65457bb761c79adfdc4fffde4caa6df64bb150efbcd20850711202f7abf",
+  "checkpoint_semantic_digest": "da0baafa19038d45508f2a1bb5c31b30c11bcfb4b6653999b8d01086725b4eee",
+  "semantic_file_sha256": {
+    "README.md": "84c914d683a5abd423872865ae1c4668655ebdac888a1857a56ede2d74a75985",
+    "preregistration.md": "9289524289aea8e312655773b69880f6f5a810f2970cd82041d5e71a44cba8c2",
+    "sources.md": "5f55222025c3ace14c550bf24aca935443cbb97a6a727cb9e62eb0af781e391c",
+    "study.py": "ea635e5e3e256dc8964d2360e3b342193af62165465d1f7ab3920a10d016d3c1"
+  },
+  "outcome_access": false,
+  "market_data_access": false,
+  "commands_run": [
+    {
+      "command": "independent line-by-line static review of study.py against README.md, sources.md, preregistration.md and checkpoint.json",
+      "result": "PASS",
+      "evidence": {
+        "state_machine_and_terminal_semantics": "MATCH",
+        "ledger_funding_basis_cost_and_episode_semantics": "MATCH",
+        "source_contract_manifest_and_binding_semantics": "MATCH",
+        "sample_sufficiency_and_economic_gate_count": 10
+      }
+    },
+    {
+      "command": "ruff check study.py",
+      "result": "PASS"
+    },
+    {
+      "command": "compile(study.py source, study.py, exec)",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS"
+    },
+    {
+      "command": "python study.py self-check before semantic seal",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "evidence": {
+        "market_data_used": false,
+        "market_outcomes_computed": false,
+        "expected_archives": 264,
+        "expected_zip_and_checksum_objects": 528,
+        "expected_price_binding_digest": "e7b4e74e8fd41c44ef86f94811f696decfcc08468354aa503b9ed83d6a7187a1",
+        "state_machine_synthetic_cases": 4,
+        "economic_gate_count": 10
+      }
+    },
+    {
+      "command": "independently recompute every frozen semantic file SHA-256, checkpoint SHA-256, checkpoint semantic and canonical digests, seal canonical digest and semantic identity",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "e8a2d9b1a4718efcf5cccf0c974ae6bc1bf5b694797bfa3fdf1c94fe29cac168"
+    },
+    {
+      "command": "execute study.py verify_seal() without invoking its command dispatcher",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "e8a2d9b1a4718efcf5cccf0c974ae6bc1bf5b694797bfa3fdf1c94fe29cac168",
+      "pre_result_review_outside_semantic_digest": true
+    }
+  ],
+  "commands_not_run": [
+    "fetch",
+    "preflight",
+    "analyze",
+    "replay",
+    "qualify"
+  ],
+  "blocking_findings": [],
+  "semantic_files_modified_by_review": [],
+  "review_artifact_in_semantic_digest": false
+}

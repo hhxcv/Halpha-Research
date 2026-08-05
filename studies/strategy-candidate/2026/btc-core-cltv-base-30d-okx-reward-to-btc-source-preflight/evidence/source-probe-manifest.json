@@ -1,0 +1,34 @@
+{
+  "account_or_auth_action": false,
+  "acquired_at_utc": "2026-07-24T03:29:40.548473+00:00",
+  "current_instruments_only": true,
+  "entries": [
+    {
+      "acquired_at_utc": "2026-07-24T03:29:40.548473+00:00",
+      "bytes": 1068,
+      "content_type": "application/json",
+      "filename": "okx-core-usdt-instrument.json",
+      "http_status": 200,
+      "method": "GET",
+      "sha256": "a3f903d84bed8efb665ae48e22a34ecbbd57ac890e263995ceb16f36c57b8284",
+      "url": "https://www.okx.com/api/v5/public/instruments?instType=SPOT&instId=CORE-USDT"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:29:40.548473+00:00",
+      "bytes": 1045,
+      "content_type": "application/json",
+      "filename": "okx-btc-usdt-instrument.json",
+      "http_status": 200,
+      "method": "GET",
+      "sha256": "322fbe759fa034eaab5102bc8491f245ee14d965b49415f0966e75e0f1b57268",
+      "url": "https://www.okx.com/api/v5/public/instruments?instType=SPOT&instId=BTC-USDT"
+    }
+  ],
+  "historical_price_opened": false,
+  "historical_reward_opened": false,
+  "probe": "CORE_BTC_OKX_BOUNDED_CURRENT_INSTRUMENT_PREFLIGHT",
+  "ticker_or_order_book_opened": false,
+  "timeout_seconds": 30,
+  "user_agent": "Halpha-Research/1.0 core-btc-okx-instrument-preflight",
+  "wallet_or_fund_action": false
+}

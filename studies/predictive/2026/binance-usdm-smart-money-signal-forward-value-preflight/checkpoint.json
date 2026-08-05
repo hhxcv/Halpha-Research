@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-26T05:36:05Z",
+  "baseline_commit": "3c003bcf6f7ca924e7676be5b7fc35cb45cc8880",
+  "research_kind": "PREDICTIVE",
+  "predictor_id": "RESEARCH_BINANCE_USDM_SMART_MONEY_FLOW_NEXT1H_2026",
+  "question": "Does the availability-corrected BTCUSDT 30-minute Binance USD-M smart-money signed flow normalized by open-interest notional incrementally predict the next one-hour return beyond lagged return, taker imbalance, open-interest change, and funding?",
+  "primary_feature": "(longNotional-shortNotional)/open_interest_notional",
+  "primary_outcome": "next actionable Binance BTCUSDT one-minute open to the open 60 minutes later",
+  "sampling_rule": "one observation per UTC hour using the last successful response completed before the action time",
+  "controls": [
+    "lag_30m_return",
+    "taker_buy_sell_imbalance",
+    "open_interest_change",
+    "funding_rate"
+  ],
+  "phases": {
+    "development": "first 4 complete weeks after collection starts",
+    "evaluation": "next 4 complete weeks, opened only after data-quality and frozen-model checks pass",
+    "confirmation": "next 4 complete weeks, opened only after evaluation passes"
+  },
+  "known_exposure": "current endpoint fields and contemporaneous snapshots were inspected; no future outcome for this fixed question was inspected",
+  "pre_checkpoint_target_result_exposure": "NONE",
+  "api_support_status": "UNDOCUMENTED_BINANCE_WEB_FRONTEND_API",
+  "product_effects": "NONE",
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE"
+}

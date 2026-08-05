@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-27T20:53:25Z",
+  "baseline_commit": "4cd5141f583c0d4e96125a63d813568f7cd64502",
+  "research_kind": "PREDICTIVE",
+  "predictor_id": "RESEARCH_ALTERNATIVE_ME_BTC_FG_NEXT1D_FORWARD_PIT_2026",
+  "parent_preflight": "research/studies/predictive/2026/btc-alternative-fear-greed-next-week-source-preflight",
+  "question": "Does the first Halpha-observed daily Alternative.me Bitcoin Fear & Greed value incrementally predict the next 24-hour Binance USD-M BTCUSDT return beyond a fixed contemporaneous price and volume state baseline?",
+  "decision_informed": "Whether a separate costed BTC strategy-candidate question is worth opening; this checkpoint cannot authorize a product strategy or Demo trade.",
+  "primary_predictor": "contrarian_fg = (50 - first_observed_value_for_provider_date) / 50",
+  "availability_rule": "For each provider_date, only the first successful response completed after this checkpoint is eligible. Later captures of that date are revision diagnostics and never replace the first observation.",
+  "action_time": "The first Binance BTCUSDT one-minute bar whose open time is strictly later than the API response_completed_at_utc.",
+  "primary_outcome": "Simple return from the action-time one-minute open to the open exactly 1440 minutes later.",
+  "baseline_features": [
+    "30_complete_utc_day_log_return",
+    "90_complete_utc_day_log_return",
+    "30_complete_utc_day_annualized_realized_volatility",
+    "90_complete_utc_day_max_drawdown",
+    "log_previous_complete_utc_day_quote_volume_over_trailing_30_day_median"
+  ],
+  "models": {
+    "zero": "forecast 0",
+    "price_volume_baseline": "z-scored fixed baseline features with Ridge alpha=1",
+    "augmented": "same baseline plus contrarian_fg with Ridge alpha=1"
+  },
+  "model_fit_rule": "Fit scalers and coefficients on development only, hold fixed for evaluation; if evaluation passes, refit once on development plus evaluation and hold fixed for confirmation.",
+  "primary_metric": "mean squared forecast error",
+  "secondary_diagnostics": [
+    "mean absolute forecast error",
+    "return-sign accuracy",
+    "contrarian_fg coefficient sign",
+    "HAC lag-2 confidence interval for paired squared-loss improvement"
+  ],
+  "phases": {
+    "development": "first 90 eligible distinct provider dates",
+    "evaluation": "next 90 eligible distinct provider dates, opened only after source integrity, data quality, coefficient direction and a prospective power check pass",
+    "confirmation": "next 90 eligible distinct provider dates, opened only if evaluation passes"
+  },
+  "phase_gate": "Evaluation and confirmation each require augmented MSE <= 95% of price-volume baseline MSE, a positive contrarian_fg coefficient, positive mean paired squared-loss improvement, and a positive lower bound of the predeclared 90% HAC lag-2 interval. Otherwise stop.",
+  "search_scope": {
+    "predictors": 1,
+    "horizons": 1,
+    "feature_sets": 2,
+    "models_per_feature_set": 1,
+    "primary_metrics": 1,
+    "threshold_or_rule_search": 0
+  },
+  "current_data_boundary": "No current or historical Alternative.me API value has been downloaded for this question. The parent source preflight inspected documentation and published composition only.",
+  "known_exposure": "The provider page displayed its current headline value during documentation review, but no value has been paired with a future BTC return and no target result for this fixed question has been inspected.",
+  "pre_checkpoint_target_result_exposure": "NONE",
+  "opening_rule": "Do not fetch or calculate BTC target returns before 90 eligible development dates exist and the evaluator identity is recorded. Never use Alternative.me limit=0 history.",
+  "allowed_fixes": "Before target opening, source-client, parsing, manifest and integrity defects may be corrected with an attempts entry and a new code hash; predictor, horizon, baseline features, models, phase lengths, metrics and gates may not be changed after any target is exposed.",
+  "collector_sha256": "4216ff789a59307440dc5f593828c44d0aff64a18b0634e7b6abc449b9c92c30",
+  "collector_revisions": [
+    {
+      "recorded_at_utc": "2026-07-27T20:55:56Z",
+      "previous_sha256": "e7138ab93354f83faf2a63a178d28da8e3a402b1dbabb5bb3a673cf2a73ccd84",
+      "current_sha256": "4216ff789a59307440dc5f593828c44d0aff64a18b0634e7b6abc449b9c92c30",
+      "reason": "Correct response-header lookup to use the collector's normalized lowercase content-type key after the first capture failed before persistence.",
+      "target_result_exposure": "NONE",
+      "research_semantics_changed": false
+    }
+  ],
+  "api_contract_status": "DOCUMENTED_PUBLIC_API_WITHOUT_REVISION_OR_METHOD_VERSION_HISTORY",
+  "product_effects": "NONE",
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE"
+}

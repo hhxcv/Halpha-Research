@@ -1,0 +1,149 @@
+{
+  "canonical_digest": "7df41bdf5a2c88f487f750adbbc9144e0c2761af00b0ffd1e24c13dced0bcb76",
+  "checkpoint_version": 1,
+  "claim_boundary": {
+    "does_not_support": [
+      "causality",
+      "cost_adjusted_profitability",
+      "strategy_candidate",
+      "cycle_turning_points",
+      "valuation_range",
+      "demo_or_live_trading",
+      "capital_or_order_action"
+    ],
+    "supports_at_most": "incremental_next_session_return_prediction"
+  },
+  "data": {
+    "archive_integrity": "adjacent_official_CHECKSUM_SHA256_required",
+    "external_cache": "${HALPHA_RESEARCH_DATA_ROOT}/btc-binance-daily-taker-imbalance-next-session-return/2026-07-23-v1",
+    "first_archive_month": "2017-08",
+    "intervals": [
+      "1d",
+      "1h"
+    ],
+    "last_archive_month": "2026-06",
+    "market": "spot",
+    "missing_policy": "STOP_NO_FILL_NO_REST_PATCH",
+    "provider": "Binance official data.binance.vision",
+    "symbol": "BTCUSDT",
+    "timestamp_units": {
+      "from_2025_01": "microseconds_only_normalize_to_milliseconds",
+      "through_2024_12": "milliseconds_only"
+    }
+  },
+  "evaluation": {
+    "final_bootstrap": {
+      "block_length_scored_days": 20,
+      "quantile": 0.05,
+      "repetitions": 5000,
+      "seed": 20260723,
+      "type": "paired_noncircular_moving_block"
+    },
+    "final_delete_year": "delete_each_scored_calendar_year_without_refit",
+    "lad_skills": [
+      "ADD_vs_BASE_MAE",
+      "ADD_vs_ZERO_MAE",
+      "ADD_vs_HIST_MEDIAN_MAE"
+    ],
+    "ols_skills": [
+      "ADD_vs_BASE_MSE",
+      "ADD_vs_ZERO_MSE",
+      "ADD_vs_HIST_MEAN_MSE"
+    ],
+    "phase_order": "strict_sequential_previous_gate_PASS_required"
+  },
+  "failure_policy": "IDENTITY_OR_COVERAGE_FAILURE_CANNOT_DETERMINE_VALID_EVIDENCE_SIGN_OR_SKILL_FAILURE_DOES_NOT_SUPPORT_ALL_FAILURES_STOP_NO_RESCUE",
+  "features": {
+    "add_columns": [
+      "r_d",
+      "dlog_qv_d",
+      "of_d"
+    ],
+    "base_columns": [
+      "r_d",
+      "dlog_qv_d"
+    ],
+    "order_flow": "natural_log_taker_buy_quote_volume_minus_natural_log_quote_volume_minus_taker_buy_quote_volume",
+    "quote_volume_change": "natural_log_daily_quote_volume_over_previous_daily_quote_volume",
+    "return": "natural_log_daily_close_over_previous_daily_close",
+    "zero_or_negative_flow_component_policy": "STOP_NO_EPSILON"
+  },
+  "frozen_file_sha256": {
+    "README.md": "1af920d1921058f6425566f470257facc7fe992bec69b9a3dd894d9b2319ec9b",
+    "preregistration.md": "2852e1d24ab16b536a67e04275f5d8c935a069c7c706b990da43d99ad12caeec",
+    "sources.md": "e38cb69792198e985ab86655b78d9f43825160451913444fe07d2832b634d806",
+    "study.py": "132edeca1ae1620bd38002b990b9f0f4a2f51d9e1572216d4b900951a167f53a"
+  },
+  "gate": {
+    "development_ols_lad_of_coefficient_median_and_end_all_nonzero_same_sign": true,
+    "each_phase_all_point_skills_strictly_positive": true,
+    "evaluation_confirmation_ols_lad_of_coefficient_median_and_end_match_development_sign": true,
+    "final_each_bootstrap_skill_q05_strictly_positive": true,
+    "final_each_delete_year_skill_strictly_positive": true,
+    "main_replay_content_and_observation_digests_equal": true,
+    "maximum_consecutive_add_fit_failure_months_each_method": 1,
+    "minimum_add_fit_coverage_each_method_phase_refits": 0.9,
+    "minimum_successful_refits_each_year_rule": "ceil_0_83_times_available_months"
+  },
+  "model": {
+    "add_failure": "retain_origin_and_use_corresponding_base_prediction",
+    "base_failure": "retain_origin_and_use_corresponding_historical_location_for_base_and_add",
+    "hyperparameter_search_count": 0,
+    "lad": "statsmodels_QuantReg_q_0_5_with_intercept_max_iter_10000_p_tol_1e_8",
+    "lad_robust_loss": "MAE",
+    "minimum_training_rows": 365,
+    "naive_predictions": [
+      "ZERO",
+      "HIST_MEAN",
+      "HIST_MEDIAN"
+    ],
+    "ols": "statsmodels_OLS_with_intercept",
+    "ols_primary_loss": "MSE",
+    "refit": "first_scored_origin_each_utc_month_expanding_mature_history_then_fixed_within_month"
+  },
+  "opened_at": "2026-07-23T00:00:00+08:00",
+  "phases": [
+    {
+      "archive_end_month": "2021-12",
+      "decision_end": "2021-12-31",
+      "decision_start": "2020-01-01",
+      "id": "phase_1_2020_2021"
+    },
+    {
+      "archive_end_month": "2023-12",
+      "decision_end": "2023-12-31",
+      "decision_start": "2022-01-01",
+      "id": "phase_2_2022_2023"
+    },
+    {
+      "archive_end_month": "2026-06",
+      "decision_end": "2026-06-30",
+      "decision_start": "2024-01-01",
+      "id": "phase_3_2024_2026h1"
+    }
+  ],
+  "pre_checkpoint_attempts_bytes": 1294,
+  "pre_checkpoint_attempts_sha256": "27dae27f92ab3c3a7cce79f84942a3fedc9f1bae1d022b2b9b180b8072a07474",
+  "product_baseline": {
+    "git_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+    "product_effects": "NONE_UNTIL_OWNER_SELECTS_A_SEPARATE_RESULT"
+  },
+  "question": "Does Binance Spot BTCUSDT daily log taker-buy/sell quote-flow ratio add cross-stage reproducible next-session return prediction beyond same-day return and quote-volume change, with direction discovered once in 2020-2021 and then locked?",
+  "question_id": "BTC_BINANCE_DAILY_TAKER_FLOW_NEXT_SESSION_RETURN_V1",
+  "research_kind": "PREDICTIVE",
+  "research_requirements_sha256": "a3ca6a16eda85ef9f9fea11f12cb6ff83195fa93095004832d5b974a49368ed1",
+  "sealed_at_utc": "2026-07-23T07:39:38Z",
+  "search_disclosure": {
+    "historical_btc_campaign_optional_stopping": true,
+    "rescue_variants_allowed_after_failure": 0,
+    "within_question_variants": 1
+  },
+  "target": {
+    "available": "d_plus_2_00_00_utc",
+    "decision": "daily_bar_d_complete_then_d_plus_1_00_05_utc",
+    "entry": "d_plus_1_01_00_utc_hour_bar_open",
+    "exit": "d_plus_1_23_00_utc_hour_bar_close",
+    "formula": "natural_log_exit_close_over_entry_open",
+    "training_maturity": "target_available_at_or_before_monthly_refit_decision"
+  }
+}

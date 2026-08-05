@@ -1,0 +1,20 @@
+{
+  "failures": [
+    {
+      "http_status": 404,
+      "interpretation": "STALE_OR_INACCESSIBLE_AGGREGATOR_LINK_NOT_PROJECT_INACTIVITY",
+      "observed_at_utc": "2026-07-26T17:13:51Z",
+      "repository": "hashgraph/hashgraph.github.io",
+      "source_key": "github_repo_hashgraph_hashgraph_github_io",
+      "url": "https://api.github.com/repos/hashgraph/hashgraph.github.io"
+    },
+    {
+      "http_status": 404,
+      "interpretation": "STALE_OR_INACCESSIBLE_AGGREGATOR_LINK_NOT_PROJECT_INACTIVITY",
+      "observed_at_utc": "2026-07-26T17:13:52Z",
+      "repository": "ElKornacio/contracts-early",
+      "source_key": "github_repo_ElKornacio_contracts_early",
+      "url": "https://api.github.com/repos/ElKornacio/contracts-early"
+    }
+  ]
+}

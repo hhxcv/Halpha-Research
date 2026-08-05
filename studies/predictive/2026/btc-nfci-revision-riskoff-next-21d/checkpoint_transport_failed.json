@@ -1,0 +1,93 @@
+{
+  "attempts_sha256_before_outcomes": "7b6922dab752f32f325dcfdcfe4999ce10462ffbea8f7e9c8aa0289a7b51690d",
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "bootstrap": {
+    "block_rows": 4,
+    "draws": 5000,
+    "joint_within_era": true
+  },
+  "content_digest": "7cee5c38a0e04d2898b2f08ece8936ff43ea739d16d6b6db769a0b6e9214c625",
+  "data_root": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-nfci-revision-riskoff-next-21d\\2026-07-23-v1",
+  "environment": {
+    "numpy": "2.4.6",
+    "python": "3.13.14",
+    "scipy": "1.18.0",
+    "statsmodels": "0.14.6"
+  },
+  "evidence_design": "SEQUENTIAL_REPLAY_NOT_UNTOUCHED_HOLDOUT",
+  "frozen_file_sha256": {
+    "README.md": "6320783d835dd6825803db50ea875aa9f6770605ffd51fc147d4bd6d3f2705c2",
+    "preregistration.md": "adc8985828548e28e75e0bfa435c76bfc8f2ed409b712755f72830b2b0921191",
+    "sources.md": "ee44ede2ccdc660cf8b6ea39792c7ab4ff259d28358107224db6ac3ea3bf2bf1",
+    "study.py": "adaf8a99f5a32ff5617af30d66a1b49376790470736c5b596bd8f9a644c6eaa5"
+  },
+  "gates": {
+    "beta_x_max": -0.05,
+    "bootstrap_p95_max_exclusive": 0.0,
+    "each_era_beta_max_exclusive": 0.0,
+    "each_loyo_beta_max_exclusive": 0.0,
+    "hac_t_max": -1.65,
+    "influence_block_beta_max": -0.025,
+    "minimum_robustness_rows": 40
+  },
+  "generated_at_utc": "2026-07-23T03:01:34Z",
+  "hac_maxlags": 3,
+  "model": "R21_simple ~ const + x + current_level + log_vix + vix_delta5 + btc_mom21",
+  "phases": {
+    "development_replay": {
+      "action_start": "2021-01-01",
+      "eras": [
+        [
+          "2021",
+          "2021-01-01",
+          "2022-01-01"
+        ],
+        [
+          "2022_to_etf",
+          "2022-01-01",
+          "2024-01-11"
+        ]
+      ],
+      "minimum_rows": 140,
+      "observation_end": "2023-12-15",
+      "observation_start": "2020-11-01",
+      "seed": 20260723,
+      "target_end": "2024-01-11",
+      "vintage_end": "2023-12-20",
+      "vintage_start": "2020-12-30"
+    },
+    "post_etf_replay": {
+      "action_start": "2024-01-11",
+      "eras": [
+        [
+          "2024_etf",
+          "2024-01-11",
+          "2025-01-01"
+        ],
+        [
+          "2025_to_cutoff",
+          "2025-01-01",
+          "2026-07-23"
+        ]
+      ],
+      "minimum_rows": 100,
+      "observation_end": "2026-06-19",
+      "observation_start": "2023-12-01",
+      "seed": 20261723,
+      "target_end": "2026-07-22",
+      "vintage_end": "2026-06-24",
+      "vintage_start": "2024-01-04"
+    }
+  },
+  "predictor_id": "RESEARCH_BTC_NFCI_REALTIME_REVISION_NEXT21D_2026",
+  "product_effects": "NONE",
+  "question": "Does the continuous real-time revision to NFCI T-1 predict lower next-21-day BTC-USD returns after the next actionable open beyond the frozen controls?",
+  "requirements_sha256": "a3ca6a16eda85ef9f9fea11f12cb6ff83195fa93095004832d5b974a49368ed1",
+  "research_kind": "PREDICTIVE",
+  "schema_version": 1,
+  "stage_open_rule": "post_etf_replay only after development_replay PASS",
+  "stage_order": [
+    "development_replay",
+    "post_etf_replay"
+  ]
+}

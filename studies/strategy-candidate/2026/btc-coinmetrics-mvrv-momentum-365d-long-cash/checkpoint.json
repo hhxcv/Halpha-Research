@@ -1,0 +1,220 @@
+{
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "benchmark": {
+    "cash_return": "0",
+    "initial": "independent of the candidate target: main runs buy at PriceUSD label signal_start plus 1 calendar day; the extra-delay sensitivity buys at label signal_start plus 2 calendar days; deduct the scenario transition cost once",
+    "name": "same-window same-cost 1x BTC buy-and-hold",
+    "terminal": "mark at PriceUSD label 2026-06-30, actual 2026-07-01 00:00 UTC, without forced sale"
+  },
+  "candidate_family_id": "BTC_ONCHAIN_REALIZED_CAP_STATE",
+  "candidate_id": "BTC_COINMETRICS_MVRV_MOMENTUM_365D_LONG_CASH_D2_V1",
+  "canonical_digest": "497e5e47ef4e91f41e5d62b1814d784e59f5de358de516b36c06d8aa6940089a",
+  "conclusions": {
+    "economic_failure": "DOES_NOT_SUPPORT",
+    "identity_or_completeness_failure": "CANNOT_DETERMINE",
+    "not_sealed_protocol_audit_failed_or_not_analyzed": "INSUFFICIENT_EVIDENCE",
+    "scope": "current-vintage historical pressure evidence that can at most justify separately authorized append-only paper/Demo forward validation",
+    "support": "SUPPORTS_WITHIN_SCOPE only if every frozen gate and exact replay passes"
+  },
+  "created_at": "2026-07-24T00:00:00+08:00",
+  "data_quality": {
+    "allowed_optional_status_values": [
+      "reviewed",
+      "revised"
+    ],
+    "asset_exact": "btc",
+    "duplicate_json_keys": "forbidden",
+    "flash_policy": "forbidden as a source-quality failure because the cutoff row is more than 23 days before acquisition",
+    "metric_json_type": "decimal strings only; JSON numbers and null are forbidden",
+    "metrics_finite_and_strictly_positive": true,
+    "missing_fill_drop_substitute": "forbidden",
+    "one_unique_consecutive_row_per_calendar_day": true,
+    "optional_status_pairing": "a metric -status and -status-time must either both be absent or both be present; status-time must be an ISO 8601 UTC timestamp ending Z with zero to nine fractional digits, at or after the row-label date plus one day 00:00 UTC and at or before 2026-07-23T13:54:28Z",
+    "root_keys": "required data plus optional next_page_token and next_page_url only; both pagination values must be absent or null",
+    "row_keys": "asset, time, CapMVRVCur and PriceUSD plus only their optional -status and -status-time fields; unexpected fields are forbidden",
+    "timestamp_exact": "YYYY-MM-DDT00:00:00.000000000Z",
+    "unexpected_pagination": "forbidden"
+  },
+  "execution_sensitivity": {
+    "actual_execution_time": "signal day d plus 3 days at 00:00 UTC",
+    "benchmark_initial": "buy at this sensitivity run's first delayed actionable fixing and deduct the stress transition cost once",
+    "execution_price_label_offset_days": 2,
+    "pending_semantics": "the action is locked pending for two label days; intervening signals are evaluated and recorded as discarded but cannot overwrite, queue or execute later",
+    "role": "falsification only; cannot replace the main rule",
+    "scenario": "stress",
+    "window": "POST_PUBLICATION"
+  },
+  "external_anchor": {
+    "published_date": "2023-02-22",
+    "publisher": "Glassnode / Checkmate",
+    "source_claim": "MVRV above its 1yr simple moving average typically describes bull markets and below typically describes bears; MVRV divided by its 1yr SMA forms a positive/negative momentum oscillator",
+    "title": "Mastering the MVRV Ratio",
+    "translation_boundary": "The source does not define a portfolio, execution, costs, benchmark or trading result; 1x BTC versus cash is this study's frozen translation, not a replication. The article uses Glassnode MVRV while this study uses the conceptually similar but methodologically non-identical Coin Metrics CapMVRVCur, so the rule is also a frozen cross-provider source transfer; support applies only to this Coin Metrics implementation and failure does not falsify Glassnode's metric.",
+    "url": "https://research.glassnode.com/mastering-the-mvrv-ratio/"
+  },
+  "forbidden": [
+    "MVRV absolute thresholds or z-scores",
+    "364/366-day, EMA or any alternative lookback",
+    "confirmation days, hysteresis or buffer",
+    "partial exposure, leverage, shorting or stop loss",
+    "price trend, volatility, macro, policy, ETF flow or funding overlay",
+    "alternative source, refreshed snapshot, missing-row fill or changed cutoff",
+    "using upstream NUPL results, trades, diagnostics or gates",
+    "using risk-adjusted performance to rescue a failed terminal-wealth gate"
+  ],
+  "gates": {
+    "mature_base_relative_min_inclusive": "0.25",
+    "mature_base_terminal_return_strictly_positive": true,
+    "mature_stress_completed_long_episodes_min": 3,
+    "mature_stress_exposure_fraction_max_inclusive": "0.90",
+    "mature_stress_exposure_fraction_min_inclusive": "0.35",
+    "mature_stress_mdd_improvement_min_inclusive": "0.15",
+    "mature_stress_positive_completed_episode_fraction_min_inclusive": "0.6666666666666666666666666667",
+    "mature_stress_positive_log_episode_concentration_max_inclusive": "0.60",
+    "mature_stress_relative_min_inclusive": "0.25",
+    "mature_stress_terminal_return_strictly_positive": true,
+    "post_publication_extra_delay_stress_relative_strictly_positive": true,
+    "post_publication_stress_relative_min_inclusive": "0.10",
+    "post_publication_stress_terminal_return_strictly_positive": true,
+    "source_and_replay_identity": true,
+    "stress_positive_protocol_clock_segments_min": 2
+  },
+  "historical_availability_boundary": "A full-day execution buffer does not reconstruct historical metric vintages. Only append-only snapshots collected after 2026-07-24 can provide truly prospective evidence.",
+  "known_exposure": "The external article displays historical cycles through publication; Halpha has broad BTC and realized-cap history exposure; the bound Coin Metrics current-vintage raw page already existed for another question before this rule was frozen. No exact MVRV-momentum strategy outcomes have been computed for this question, but no historical interval is a pristine untouched holdout.",
+  "metrics": {
+    "completed_long_episode_return": "cash after exit divided by cash immediately before entry minus 1, including both transition costs",
+    "daily_mdd": "minimum equity divided by running peak minus 1, with the running peak initialized to pre-action wealth 1.0 so the first entry cost is included",
+    "exposure_fraction": "daily fixings whose post-execution state holds BTC divided by all daily fixings from the common first evaluation fixing through the terminal fixing, both endpoints inclusive",
+    "mdd_improvement": "strategy MDD minus benchmark MDD",
+    "positive_completed_episode_fraction": "strictly positive completed long episodes divided by all completed long episodes",
+    "positive_log_episode_concentration": "completed episode factor is exit cash divided by pre-entry cash including both costs; terminal open episode factor is terminal marked equity divided by pre-entry cash including entry cost and no fictional exit cost. Include ln(factor) only when factor > 1. Cash with pending buy is not open; BTC with pending sell remains open. The largest positive ln factor divided by their sum must pass; no positive contribution fails, and fewer than three completed episodes fails separately",
+    "protocol_segment_relative": "using actual 00:00 UTC fixing endpoints, post-execution strategy equity at the segment end divided by post-execution strategy equity at the segment start, divided by the zero-extra-cost BTC price factor over the same endpoint fixings, minus 1; adjacent segments share a boundary mark without duplicating a return interval, and a transition cost at an end boundary is included in the preceding segment",
+    "terminal_relative_to_bh": "strategy terminal wealth divided by benchmark terminal wealth minus 1",
+    "terminal_return": "terminal wealth minus 1"
+  },
+  "numeric_contract": {
+    "context_precision": 80,
+    "engine": "Python Decimal only; binary float is forbidden for data, signals, wealth, metrics and gates",
+    "intermediate_quantization": "forbidden",
+    "natural_log": "Decimal.ln under the frozen context",
+    "rounding": "ROUND_HALF_EVEN",
+    "serialization": "plain non-exponent decimal string; strip insignificant trailing fractional zeros and a trailing decimal point; serialize exact zero as 0",
+    "signal_comparison": "exact Decimal sum and cross multiplication; no division, epsilon or rounding"
+  },
+  "product_effects": "NONE; no product runtime, Demo, database, credential, account, capital or order effects",
+  "protocol_clock_segments": [
+    {
+      "end_actual": "2020-05-11",
+      "label": "MATURE_TO_HALVING_2020",
+      "start_actual": "2017-08-19"
+    },
+    {
+      "end_actual": "2024-04-20",
+      "label": "HALVING_2020_TO_HALVING_2024",
+      "start_actual": "2020-05-11"
+    },
+    {
+      "end_actual": "2026-07-01",
+      "label": "HALVING_2024_TO_CUTOFF",
+      "start_actual": "2024-04-20"
+    }
+  ],
+  "question": "Does the sign of current-vintage Coin Metrics MVRV relative to its inclusive 365-day simple moving average, translated ex ante to unlevered BTC/cash with a full-day information buffer, beat same-cost 1x BTC buy-and-hold by a material terminal margin in both the mature-market and post-publication windows while reducing daily drawdown?",
+  "research_type": "STRATEGY_CANDIDATE",
+  "scenarios": {
+    "base": {
+      "cost_per_transition": "0.0015"
+    },
+    "stress": {
+      "cost_per_transition": "0.0050"
+    }
+  },
+  "schema_version": 1,
+  "sealed_at_utc": "2026-07-24T00:08:05Z",
+  "sequence": [
+    "design-and-code-audit",
+    "seal",
+    "bind-source-by-hash",
+    "structure-preflight",
+    "pre-result-review",
+    "analyze",
+    "independent-replay",
+    "qualify",
+    "fixed-post-gate-diagnostics"
+  ],
+  "signal": {
+    "actual_execution_time": "signal day d plus 2 days at 00:00 UTC",
+    "btc_target": "365 * CapMVRVCur_d > S_d using exact Decimal multiplication and comparison",
+    "cash_target": "365 * CapMVRVCur_d <= S_d; equality is cash",
+    "daily_event_order": [
+      "at data label D, execute the action scheduled by signal D-1 using PriceUSD_D",
+      "record fixing equity and post-execution BTC exposure",
+      "then evaluate CapMVRVCur_D and inclusive SMA365_D",
+      "schedule a changed target for PriceUSD label D+1"
+    ],
+    "exact_sum": "S_d is the exact Decimal sum of the 365 original decimal strings with no intermediate rounding",
+    "execution_price_label_offset_days": 1,
+    "float_epsilon_rounding_for_signal": "forbidden",
+    "lookback_days": 365,
+    "oscillator": "CapMVRVCur_d / SMA365_d - 1",
+    "pending": "one pending target maximum; while pending exists, later signals cannot overwrite or queue",
+    "position": "100 percent BTC or 100 percent zero-return cash",
+    "sma": "inclusive arithmetic mean of CapMVRVCur rows d-364 through d",
+    "terminal": "mark BTC at final PriceUSD without forced sale; report terminal pending action"
+  },
+  "source_binding": {
+    "exact_request_url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur%2CPriceUSD&frequency=1d&start_time=2010-07-18&end_time=2026-06-30&start_inclusive=true&end_inclusive=true&timezone=UTC&status=all&paging_from=start&page_size=10000",
+    "expected_first_date": "2010-07-18",
+    "expected_last_date": "2026-06-30",
+    "expected_row_count": 5827,
+    "frequency": "1d",
+    "metrics": [
+      "CapMVRVCur",
+      "PriceUSD"
+    ],
+    "price_semantics": "PriceUSD row D fixes at actual time D plus 1 day 00:00 UTC",
+    "provider": "Coin Metrics Community API v4",
+    "raw_byte_count": 661188,
+    "raw_sha256": "2c7d329b78e7f5b61567b52c58aa657112fc35f46cd81f56ab6a067d2a0ed052",
+    "relative_raw_path": "../btc-coinmetrics-nupl-zero-070-cycle-allocation/evidence/raw/page-0000.json",
+    "required_manifest_identity": {
+      "acquired_at_utc": "2026-07-23T13:54:28Z",
+      "byte_count": 661188,
+      "content_type_prefix": "application/json",
+      "filename": "page-0000.json",
+      "http_status": 200,
+      "page_count": 1,
+      "raw_sha256": "2c7d329b78e7f5b61567b52c58aa657112fc35f46cd81f56ab6a067d2a0ed052",
+      "request_url_equals_final_url": true,
+      "row_count": 5827
+    },
+    "reuse_boundary": "Bind and parse only the raw page; never read or import upstream result, replay, diagnostics, trades or gate decision",
+    "timestamp_semantics": "start-of-interval UTC day label",
+    "upstream_acquired_at_utc": "2026-07-23T13:54:28Z",
+    "upstream_manifest_byte_count": 3069,
+    "upstream_manifest_canonical_digest": "77a39f7a44bb1e7a0e79ecfa28c63581f4aca83a155ead49792c33a36a59e246",
+    "upstream_manifest_canonicalization": "parse with duplicate-key rejection, remove top-level canonical_digest, then UTF-8 SHA-256 of json.dumps(sort_keys=True, separators=(',', ':'), ensure_ascii=False)",
+    "upstream_manifest_raw_sha256": "6a6fe3cdce95b358fd8d4c06d7828656f25ccf9b4e2bab7c47340c760765eb3c",
+    "upstream_manifest_relative_path": "../btc-coinmetrics-nupl-zero-070-cycle-allocation/evidence/source_manifest.json",
+    "vintage": "CURRENT_VINTAGE_SNAPSHOT_NOT_POINT_IN_TIME"
+  },
+  "status": "SEALED_BEFORE_OUTCOME_READ",
+  "study_subtype": "EXTERNAL_RULE_TRANSLATION_SOURCE_TRANSFER",
+  "windows": {
+    "EARLIEST_365D": {
+      "end": "2026-06-30",
+      "main": false,
+      "signal_start": "FIRST_DATE_WITH_365_CONSECUTIVE_ROWS"
+    },
+    "MATURE_MARKET": {
+      "end": "2026-06-30",
+      "main": true,
+      "signal_start": "2017-08-17"
+    },
+    "POST_PUBLICATION": {
+      "end": "2026-06-30",
+      "main": true,
+      "signal_start": "2023-02-23"
+    }
+  }
+}

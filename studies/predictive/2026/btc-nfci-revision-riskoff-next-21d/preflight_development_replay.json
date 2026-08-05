@@ -1,0 +1,60 @@
+{
+  "checkpoint_content_digest": "d6a3277719b70a16038ca937672c2f584c14fe8754ef52288e7594b46366c856",
+  "checkpoint_sha256": "85601746fc29d0bc0ab03db6df4ea9a05dedcdbdda09b23350d5910f69fa733d",
+  "content_digest": "dbe01c1c75767e065844049b87dfe6f5a7a7c50de721aae8a0e0bce39d9ab59b",
+  "generated_at_utc": "2026-07-23T03:26:22Z",
+  "manifest_content_digest": "17df06c6e02e3969410197796c1e48112eb0cd7be5639e0ce7f81529edd922e1",
+  "manifest_sha256": "58f38db485849457d622b863e6dd7aded164dd089caf84f5deb8c19cb138985b",
+  "phase": "development_replay",
+  "product_effects": "NONE",
+  "quality": {
+    "checks": {
+      "all_listed_vintages_exactly_once": true,
+      "audit_count_and_exact_match": true,
+      "complete_btc_endpoint_coverage": true,
+      "condition_number": true,
+      "minimum_each_era_rows": true,
+      "minimum_phase_rows": true,
+      "negative_revision_share": true,
+      "no_invalid_T": true,
+      "no_missing_adjacent_revision": true,
+      "no_missing_btc_controls": true,
+      "no_missing_vix_controls": true,
+      "positive_revision_iqr": true,
+      "positive_revision_share": true,
+      "release_weekdays_valid": true,
+      "revision_vif": true,
+      "source_identity_bound": true
+    },
+    "condition_number": 1.7907152402752666,
+    "contains_target_return_summary": false,
+    "eligible_rows": 144,
+    "era_counts": {
+      "2021": 49,
+      "2022_to_etf": 95
+    },
+    "exclusions": {
+      "baseline": 1,
+      "invalid_T": 0,
+      "invalid_release_weekday": 0,
+      "listed_vintage_gap": 1,
+      "missing_adjacent_revision": 0,
+      "missing_btc_control": 0,
+      "phase_or_era_boundary": 2,
+      "technical_change": 6,
+      "vix_unavailable": 0
+    },
+    "failed_checks": [],
+    "negative_revision_share": 0.4652777777777778,
+    "positive_revision_share": 0.5347222222222222,
+    "predictor_rows_digest": "8d57a747dd98863179a2b93c67165b5f691a8b2b8222fc3abfc7616a8c4d7aee",
+    "revision_gt_0_05_count": 12,
+    "revision_iqr": 0.02521249999999997,
+    "revision_lt_minus_0_05_count": 3,
+    "revision_vif": 1.0527494831517645,
+    "status": "PASS"
+  },
+  "schema_version": 1,
+  "source_identity_digest": "fb43c1eddf081491112ec1e7dad7d81401e6eb6945ec583fcc46c46936c86dd0",
+  "study_sha256": "6854afc90e652a6557b94cd0757ed1e67e456c76bf8388299213a68bd940c23a"
+}

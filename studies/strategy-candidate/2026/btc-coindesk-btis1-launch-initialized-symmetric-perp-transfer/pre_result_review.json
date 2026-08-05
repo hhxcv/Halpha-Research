@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "review_time_utc": "2026-07-23T18:52:15.8714999Z",
+  "reviewer_task": "local-review-task/btis1_symmetric_preresult_review",
+  "verdict": "PASS_AFTER_BLOCKING_FIX",
+  "seal_semantic_digest": "29e091e34443b5319dae97058f2d9a707eb3d3fa4b881b9861e9099caee6d553",
+  "outcome_access": false,
+  "market_data_access": false,
+  "commands_run": [
+    {
+      "command": "ruff check study.py",
+      "result": "PASS"
+    },
+    {
+      "command": "compile(study.py source, study.py, exec)",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS"
+    },
+    {
+      "command": "python study.py self-check",
+      "environment": "Python 3.13.14 with tzdata 2026.3 from the existing research lock",
+      "result": "PASS",
+      "evidence": {
+        "market_data_used": false,
+        "market_outcomes_computed": false,
+        "expected_source_objects": 284,
+        "spot_unique_key_count": 23894,
+        "contract_unique_key_count": 1354,
+        "mark_unique_key_count": 23714,
+        "funding_event_candidate_key_count": 23714,
+        "economic_gate_count": 8
+      }
+    },
+    {
+      "command": "independently audit every expected key source_object against the frozen source bundle set, ET/DST round trips, terminal daily bindings and wrong-source synthetic counterexamples",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "evidence": {
+        "missing_bound_source_objects": 0,
+        "wrong_kind_bindings": 0,
+        "dst_roundtrip_failures": 0,
+        "wrong_kline_source_rejected": true,
+        "wrong_funding_source_rejected": true,
+        "terminal_contract_consumed_key": false,
+        "expected_key_contract_digest": "79ef2df471ad8c28c32f36382594d56efd8a5d0e64bd510f0bd9c1851c953dcd"
+      }
+    },
+    {
+      "command": "independently recompute semantic file SHA-256 values and canonical seal digest",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "29e091e34443b5319dae97058f2d9a707eb3d3fa4b881b9861e9099caee6d553"
+    },
+    {
+      "command": "execute study.py verify_seal() without invoking its command dispatcher",
+      "environment": "Python 3.13.14 with tzdata 2026.3 from the existing research lock",
+      "result": "PASS",
+      "observed_semantic_digest": "29e091e34443b5319dae97058f2d9a707eb3d3fa4b881b9861e9099caee6d553",
+      "pre_result_review_outside_semantic_digest": true
+    }
+  ],
+  "commands_not_run": [
+    "fetch",
+    "preflight",
+    "analyze",
+    "replay",
+    "qualify"
+  ],
+  "blocking_fix_summary": [
+    "Added one canonical source_object to every consumed Spot, contract and mark key and included the mapping in the expected-key contract digest.",
+    "Made kline scanning a strict failure when a consumed key comes from a different frozen object, even if timestamp and values otherwise match.",
+    "Added source_object identity to actual funding events and made a consumed funding key from the wrong monthly or daily object a strict failure.",
+    "Bound terminal Spot, mark and possible consumed funding keys to their 2026-07-01 daily objects while preserving no terminal contract action key.",
+    "Added pure synthetic wrong-source assertions for both kline and funding paths."
+  ],
+  "semantic_files_modified_by_review": [],
+  "review_artifact_in_semantic_digest": false
+}

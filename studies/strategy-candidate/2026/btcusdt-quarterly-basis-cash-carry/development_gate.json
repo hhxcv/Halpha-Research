@@ -1,0 +1,27 @@
+{
+  "content_digest": "1ca5b2bc18f205a85b64392b4a19af5704fe436d84df1689f63fafa0648adafd",
+  "fixed_rule": "BTCUSDT_SPOT_LONG_USDM_CURRENT_QUARTER_SHORT_STRESS_HURDLE_FIRST_CROSS_FULLY_FUNDED",
+  "gate_checks": {
+    "base_return_positive": true,
+    "basis_convergence": true,
+    "data_quality": true,
+    "delivery_year_concentration": false,
+    "margin_adverse_move": true,
+    "maximum_drawdown": true,
+    "minimum_entries": false,
+    "minimum_entry_years": false,
+    "single_contract_concentration": true,
+    "stress_excess_positive": true,
+    "stress_hit_rate": true,
+    "stress_return_positive": true,
+    "worst_contract": true
+  },
+  "generated_at": "2026-07-22T23:30:52Z",
+  "holdout_authorized": false,
+  "input_content_digest": "7ae0a3154b63ca997ccf657f19901a3a6c033fff390a6f120ea1ac11dea8da90",
+  "next_phase": null,
+  "phase": "development",
+  "product_effects": "NONE",
+  "qualification_status": "INSUFFICIENT_EVIDENCE_STOP",
+  "schema_version": 1
+}

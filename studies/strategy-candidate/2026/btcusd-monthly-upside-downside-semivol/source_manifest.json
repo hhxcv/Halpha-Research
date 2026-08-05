@@ -1,0 +1,274 @@
+{
+  "checkpoint_content_digest": "8bf89c090dc5a2c4c00ceb77f2f9568f0138e55dd7849019fd00d2e33a6721e8",
+  "checkpoint_sha256": "c924230910bf36761b458bcb645716d5e6893a08e540b1027848f3de3b2b0391",
+  "content_digest": "ac71684cf9bfa35ba8adf24db00bbdea9911e289acaaecb0e202248970f818df",
+  "generated_at": "2026-07-23T04:10:19Z",
+  "granularity_seconds": 86400,
+  "normalized_row_count": 3989,
+  "normalized_rows_digest": "75ca43289c8b7826621dcb541a0d22146966229e42b20b136400727537919760",
+  "product": "BTC-USD",
+  "product_effects": "NONE",
+  "raw_artifacts": [
+    {
+      "accepted_rows": 250,
+      "bytes": 13416,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2015-08-01_2016-04-07_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2016-04-07T00:00:00Z",
+          "granularity": 86400,
+          "start": "2015-08-01T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "3f4809ba63d9831759ef3b4751b9a60f16737f9a769e19293dc323d1cf328b18"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 13377,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2016-04-07_2016-12-13_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2016-12-13T00:00:00Z",
+          "granularity": 86400,
+          "start": "2016-04-07T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "0ff6a35932602f610373c10fb54b8dff18a127efe5a5de2b4765837bf65fa92f"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 13973,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2016-12-13_2017-08-20_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2017-08-20T00:00:00Z",
+          "granularity": 86400,
+          "start": "2016-12-13T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "8c8308bcafc0799d155f0ae701bf2218c0c664dfb01bd22e5b1a5d1d439d0eb0"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 14184,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2017-08-20_2018-04-27_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2018-04-27T00:00:00Z",
+          "granularity": 86400,
+          "start": "2017-08-20T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "09cdcbbae584a198db1cf5e09fe7ddd59db9a00f1e60326251a843c285c8ae9a"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 13962,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2018-04-27_2019-01-02_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2019-01-02T00:00:00Z",
+          "granularity": 86400,
+          "start": "2018-04-27T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "580a46543fffb69767baa06194ca461c7f666f4eff1ddfd386409af646bb1280"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 14536,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2019-01-02_2019-09-09_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2019-09-09T00:00:00Z",
+          "granularity": 86400,
+          "start": "2019-01-02T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "f63def2edd21ba0c9cafdb8fd17a5fe5c3b7909433e46f004e5662b1ac5232a9"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 14272,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2019-09-09_2020-05-16_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2020-05-16T00:00:00Z",
+          "granularity": 86400,
+          "start": "2019-09-09T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "39861055d05e8be1331bec6374b9941b290f6c5b60a3e256d9bc29153b70f19e"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 14946,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2020-05-16_2021-01-21_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2021-01-21T00:00:00Z",
+          "granularity": 86400,
+          "start": "2020-05-16T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "9304fd2b9625704cad243732740ff57d6b830d4dcba01e16b5cae61934902d9b"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15302,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2021-01-21_2021-09-28_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2021-09-28T00:00:00Z",
+          "granularity": 86400,
+          "start": "2021-01-21T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "0b46619a979b4f28a8ff0e2a1ec7517f65325fb2cc04cd48c36bbbe16b2579a8"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15387,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2021-09-28_2022-06-05_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2022-06-05T00:00:00Z",
+          "granularity": 86400,
+          "start": "2021-09-28T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "dd1d10a5130a2fa5dde63517759796ae6a12e2136d9cbc4fa6ca36424868cfed"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15614,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2022-06-05_2023-02-10_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2023-02-10T00:00:00Z",
+          "granularity": 86400,
+          "start": "2022-06-05T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "f90aa9b52d6a43b92050cdb051a98b6a3041675bbc8fbb95b585675ef4fb28d4"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15563,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2023-02-10_2023-10-18_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2023-10-18T00:00:00Z",
+          "granularity": 86400,
+          "start": "2023-02-10T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "219c28eeb08374c543f788f7ab2467c84fcbe4a1fa1164c91bcfa48c4108ed0b"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15499,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2023-10-18_2024-06-24_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2024-06-24T00:00:00Z",
+          "granularity": 86400,
+          "start": "2023-10-18T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "ec3bf69d129e9f55b27964bd634ca99a798ebc1d1356c3bae1bac4babc12095b"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 15579,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2024-06-24_2025-03-01_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2025-03-01T00:00:00Z",
+          "granularity": 86400,
+          "start": "2024-06-24T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "1cd3afe2429da9a421d779bda13e6525031886564097833e4da1325d0f169db3"
+    },
+    {
+      "accepted_rows": 250,
+      "bytes": 16117,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2025-03-01_2025-11-06_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2025-11-06T00:00:00Z",
+          "granularity": 86400,
+          "start": "2025-03-01T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 251,
+      "sha256": "65540df0c479d74f12357f56b8002f838a02585ee08a0aa01c124e411c5e2aa3"
+    },
+    {
+      "accepted_rows": 239,
+      "bytes": 14693,
+      "cache_relative_path": "coinbase/BTC-USD/86400/2025-11-06_2026-07-03_exclusive.json",
+      "request": {
+        "method": "GET",
+        "params": {
+          "end": "2026-07-03T00:00:00Z",
+          "granularity": 86400,
+          "start": "2025-11-06T00:00:00Z"
+        },
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles"
+      },
+      "returned_rows": 240,
+      "sha256": "68d9ec21c6a491eb0dc4e5663ab95d46fc98b1e36786fa1d773c9777b6bc7343"
+    }
+  ],
+  "requests_version": "2.34.2",
+  "required_end_inclusive": "2026-07-02T00:00:00Z",
+  "required_start_inclusive": "2015-08-01T00:00:00Z",
+  "schema_version": 1,
+  "source": "Coinbase Exchange official public product candles"
+}

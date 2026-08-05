@@ -1,0 +1,29 @@
+{
+  "coverage": {
+    "base_execution_count": 1207,
+    "daily_required_first": "2017-08-17",
+    "daily_required_last": "2026-06-30",
+    "evaluation_count": 1207,
+    "evaluation_first": "2021-09-07",
+    "evaluation_last": "2026-06-29",
+    "matched_stock_count": 2227,
+    "matched_stock_first": "2017-08-17",
+    "matched_stock_last": "2026-06-29",
+    "stress_execution_count": 1207
+  },
+  "package_versions": {
+    "numpy": "2.4.6",
+    "python": "3.13.14",
+    "scipy": "1.18.0"
+  },
+  "quality": {
+    "binance_daily_contiguous_unique_valid_ohlc": true,
+    "fred_unique_positive_effective_closes": true,
+    "no_fill_or_provider_substitution": true,
+    "official_binance_checksums_reverified": true,
+    "required_hourly_execution_bars_unique_valid_ohlc": true
+  },
+  "schema_version": 1,
+  "source_identity_digest": "d93ff4da3258f76c4dede3895ee4073060ba444a8105d9be928a6f5ffd0cb568",
+  "status": "PASS"
+}

@@ -1,0 +1,121 @@
+{
+  "allowed_fixes_after_external_open": "Only source retrieval, parsing, identity, serialization, validation or documentation fixes that preserve the sample, claim, field semantics and gates; record each fix in attempts.md.",
+  "baseline": "current Halpha Binance market-universe classifications",
+  "created_at_utc": "2026-07-26T16:55:20Z",
+  "falsifier": "Any fixed coverage gate fails, critical conflicts remain silently resolved, or automated security flags are treated as fraud findings.",
+  "feasibility_gates": {
+    "identity_mapping_coverage_min": 0.75,
+    "integrity_route_coverage_min": 0.8,
+    "project_kind_coverage_min": 0.75,
+    "project_substance_route_coverage_min": 0.6
+  },
+  "method": {
+    "known_exposure": [
+      "current Binance subtype distribution already inspected",
+      "current bStock taxonomy issue already inspected",
+      "public-source capability and limitation pages already inspected"
+    ],
+    "stratum_quotas": {
+      "AI": 8,
+      "CONSUMER_PAYMENT": 6,
+      "DEFI": 8,
+      "MEME": 10,
+      "NETWORK_INFRA": 8,
+      "NEW_EVENT": 4,
+      "UNTYPED": 4
+    },
+    "study_py_sha256": "72458771d626884e825680a08eb80980551b4186514308573dcb30fd4f79415d",
+    "tier_cycle": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "UNRATED"
+    ]
+  },
+  "not_claimed": [
+    "fraud or manipulation finding",
+    "asset quality score",
+    "predictability",
+    "strategy profitability",
+    "product eligibility"
+  ],
+  "primary_research_kind": "DESCRIPTIVE",
+  "question": "Can a deterministic 48-asset current Binance sample be mapped into bounded project-kind, project-substance, token-link and integrity routes with public evidence and proportionate manual review?",
+  "sample": {
+    "activity_group_counts": {
+      "A1": 13,
+      "A2": 13,
+      "A3": 11,
+      "A4": 11
+    },
+    "base_assets": [
+      "B",
+      "USELESS",
+      "MOODENG",
+      "1000000BOB",
+      "1000BONK",
+      "SPX",
+      "1MBABYDOGE",
+      "BRETT",
+      "DOGE",
+      "MEME",
+      "LA",
+      "AVAAI",
+      "ALCH",
+      "CLANKER",
+      "ALLO",
+      "SENT",
+      "GOAT",
+      "GRIFFAIN",
+      "ERA",
+      "TURTLE",
+      "COW",
+      "LQTY",
+      "SYN",
+      "CHIP",
+      "FOLKS",
+      "B2",
+      "HBAR",
+      "VIC",
+      "SIGN",
+      "BSV",
+      "SOL",
+      "BERA",
+      "EGLD",
+      "ZETA",
+      "ESPORTS",
+      "XEC",
+      "AGLD",
+      "MAVIA",
+      "LTC",
+      "YGG",
+      "XRP",
+      "EDGE",
+      "GENIUS",
+      "INX",
+      "GRAM",
+      "RAY",
+      "ADX",
+      "CTR"
+    ],
+    "path": "research/studies/descriptive/2026/crypto-project-substance-routing-pilot/sample.csv",
+    "rows": 48,
+    "sha256": "3e4488a7c32aa6823c78a5da77eb6a47ffce8f688998eede3a6a9e2549714a09",
+    "stratum_counts": {
+      "AI": 8,
+      "CONSUMER_PAYMENT": 6,
+      "DEFI": 8,
+      "MEME": 10,
+      "NETWORK_INFRA": 8,
+      "NEW_EVENT": 4,
+      "UNTYPED": 4
+    }
+  },
+  "strongest_claim": "fixed-sample discovery and research routing only",
+  "universe": {
+    "path": "research/market-universe/universe.csv",
+    "sha256": "1f24adfb64b7a52a170b730ee7517916b2da8ab45785779dee6be991762186cc",
+    "snapshot_id": "2026-07-21T064230Z"
+  }
+}

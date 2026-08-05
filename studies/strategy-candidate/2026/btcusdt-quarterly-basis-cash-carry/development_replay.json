@@ -1,0 +1,465 @@
+{
+  "checkpoint_sha256": "e1688e078a5a8930e8db781f242dc2ad23302080e973182ddb24312bd9056efe",
+  "content_digest": "7ae0a3154b63ca997ccf657f19901a3a6c033fff390a6f120ea1ac11dea8da90",
+  "data_quality": {
+    "contracts": [
+      {
+        "expected_bars": 179,
+        "first_missing_future": "2021-01-25T00:00:00Z",
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 28,
+        "missing_spot_bars": 0,
+        "status": "INELIGIBLE_SOURCE_START",
+        "symbol": "BTCUSDT_210326"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_210625"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_210924"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_211231"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_220325"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_220624"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_220930"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_221230"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_230331"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_230630"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_230929"
+      },
+      {
+        "expected_bars": 179,
+        "first_missing_future": null,
+        "first_missing_spot": null,
+        "future_zero_trade_bars": 0,
+        "missing_future_bars": 0,
+        "missing_spot_bars": 0,
+        "status": "PASS",
+        "symbol": "BTCUSDT_231229"
+      }
+    ],
+    "invalid_ohlc_rows": 0,
+    "manifest_missing_archives": 1,
+    "pre_excluded_source_start_contracts": [
+      "BTCUSDT_210326"
+    ],
+    "status": "PASS"
+  },
+  "episodes": [
+    {
+      "action_time": "2021-04-26T08:00:00Z",
+      "basis_shrank": true,
+      "delivery_time": "2021-06-25T08:00:00Z",
+      "delivery_year": 2021,
+      "entered": true,
+      "entry_8h_quote_volume": {
+        "future": 16663495.4703,
+        "spot": 1362748419.5331006
+      },
+      "entry_basis_on_capital": 0.018328064575232905,
+      "entry_time": "2021-04-26T08:00:00Z",
+      "exit_8h_quote_volume": {
+        "future": 41932978.069,
+        "spot": 1089076780.6906433
+      },
+      "exit_basis_on_exit_capital": 5.1133115936435785e-05,
+      "exit_time": "2021-06-24T08:00:00Z",
+      "future_entry": 54773.0,
+      "future_exit": 32857.1,
+      "holding_days": 59.0,
+      "initial_fully_funded_capital": 107574.37,
+      "maximum_adverse_future_move": 0.13689591587095817,
+      "maximum_future_high": 62271.2,
+      "planned_holding_days": 59.0,
+      "raw_convergence_return": 0.018296830369538736,
+      "scenarios": {
+        "base": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.009431076944881203,
+          "realized_return": 0.015896830369538737
+        },
+        "favorable": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.010231076944881201,
+          "realized_return": 0.016696830369538736
+        },
+        "stress": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.007831076944881202,
+          "realized_return": 0.014296830369538736
+        }
+      },
+      "signal_bar_open": "2021-04-26T00:00:00Z",
+      "signal_gross_convergence_return": 0.018004001715844674,
+      "signal_margin_over_threshold": 0.0075382482911871395,
+      "signal_threshold": 0.010465753424657534,
+      "spot_entry": 52801.37,
+      "spot_exit": 32853.74,
+      "symbol": "BTCUSDT_210625"
+    },
+    {
+      "best_signal": {
+        "action_time": "2021-09-06T16:00:00Z",
+        "planned_holding_days": 16.666666666666668,
+        "signal_bar_open": "2021-09-06T08:00:00Z",
+        "signal_gross_convergence_return": 0.005194806446591465,
+        "signal_margin_over_threshold": -0.0006316775716733759,
+        "signal_threshold": 0.005826484018264841
+      },
+      "delivery_time": "2021-09-24T08:00:00Z",
+      "delivery_year": 2021,
+      "entered": false,
+      "symbol": "BTCUSDT_210924"
+    },
+    {
+      "action_time": "2021-11-01T08:00:00Z",
+      "basis_shrank": true,
+      "delivery_time": "2021-12-31T08:00:00Z",
+      "delivery_year": 2021,
+      "entered": true,
+      "entry_8h_quote_volume": {
+        "future": 48303042.1402,
+        "spot": 911790824.7180864
+      },
+      "entry_basis_on_capital": 0.016295924322094833,
+      "entry_time": "2021-11-01T08:00:00Z",
+      "exit_8h_quote_volume": {
+        "future": 18259079.3013,
+        "spot": 497994410.5742084
+      },
+      "exit_basis_on_exit_capital": -5.864452805578741e-05,
+      "exit_time": "2021-12-30T08:00:00Z",
+      "future_entry": 64236.3,
+      "future_exit": 46975.2,
+      "holding_days": 59.0,
+      "initial_fully_funded_capital": 126412.59,
+      "maximum_adverse_future_move": 0.11238661006315742,
+      "maximum_future_high": 71455.6,
+      "planned_holding_days": 59.0,
+      "raw_convergence_return": 0.016339511752745547,
+      "scenarios": {
+        "base": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.007473758328088014,
+          "realized_return": 0.013939511752745548
+        },
+        "favorable": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.008273758328088012,
+          "realized_return": 0.014739511752745547
+        },
+        "stress": {
+          "active_time_hurdle": 0.006465753424657534,
+          "excess_return": 0.005873758328088013,
+          "realized_return": 0.012339511752745547
+        }
+      },
+      "signal_bar_open": "2021-11-01T00:00:00Z",
+      "signal_gross_convergence_return": 0.01616761554430965,
+      "signal_margin_over_threshold": 0.005701862119652115,
+      "signal_threshold": 0.010465753424657534,
+      "spot_entry": 62176.29,
+      "spot_exit": 46980.71,
+      "symbol": "BTCUSDT_211231"
+    },
+    {
+      "best_signal": {
+        "action_time": "2022-03-16T08:00:00Z",
+        "planned_holding_days": 8.0,
+        "signal_bar_open": "2022-03-16T00:00:00Z",
+        "signal_gross_convergence_return": 0.0007687171259825311,
+        "signal_margin_over_threshold": -0.004107995202784592,
+        "signal_threshold": 0.004876712328767123
+      },
+      "delivery_time": "2022-03-25T08:00:00Z",
+      "delivery_year": 2022,
+      "entered": false,
+      "symbol": "BTCUSDT_220325"
+    },
+    {
+      "best_signal": {
+        "action_time": "2022-06-07T00:00:00Z",
+        "planned_holding_days": 16.333333333333332,
+        "signal_bar_open": "2022-06-06T16:00:00Z",
+        "signal_gross_convergence_return": 0.0013337577590323557,
+        "signal_margin_over_threshold": -0.004456196578867188,
+        "signal_threshold": 0.005789954337899543
+      },
+      "delivery_time": "2022-06-24T08:00:00Z",
+      "delivery_year": 2022,
+      "entered": false,
+      "symbol": "BTCUSDT_220624"
+    },
+    {
+      "best_signal": {
+        "action_time": "2022-09-23T08:00:00Z",
+        "planned_holding_days": 6.0,
+        "signal_bar_open": "2022-09-23T00:00:00Z",
+        "signal_gross_convergence_return": -2.0028211166025196e-05,
+        "signal_margin_over_threshold": -0.004677562457741367,
+        "signal_threshold": 0.004657534246575342
+      },
+      "delivery_time": "2022-09-30T08:00:00Z",
+      "delivery_year": 2022,
+      "entered": false,
+      "symbol": "BTCUSDT_220930"
+    },
+    {
+      "best_signal": {
+        "action_time": "2022-12-22T00:00:00Z",
+        "planned_holding_days": 7.333333333333333,
+        "signal_bar_open": "2022-12-21T16:00:00Z",
+        "signal_gross_convergence_return": 0.0006898790321024858,
+        "signal_margin_over_threshold": -0.004113773935934044,
+        "signal_threshold": 0.00480365296803653
+      },
+      "delivery_time": "2022-12-30T08:00:00Z",
+      "delivery_year": 2022,
+      "entered": false,
+      "symbol": "BTCUSDT_221230"
+    },
+    {
+      "best_signal": {
+        "action_time": "2023-02-21T08:00:00Z",
+        "planned_holding_days": 37.0,
+        "signal_bar_open": "2023-02-21T00:00:00Z",
+        "signal_gross_convergence_return": 0.004764203287270382,
+        "signal_margin_over_threshold": -0.0032905912332775638,
+        "signal_threshold": 0.008054794520547946
+      },
+      "delivery_time": "2023-03-31T08:00:00Z",
+      "delivery_year": 2023,
+      "entered": false,
+      "symbol": "BTCUSDT_230331"
+    },
+    {
+      "best_signal": {
+        "action_time": "2023-06-23T08:00:00Z",
+        "planned_holding_days": 6.0,
+        "signal_bar_open": "2023-06-23T00:00:00Z",
+        "signal_gross_convergence_return": 0.0005644615602678775,
+        "signal_margin_over_threshold": -0.0040930726863074645,
+        "signal_threshold": 0.004657534246575342
+      },
+      "delivery_time": "2023-06-30T08:00:00Z",
+      "delivery_year": 2023,
+      "entered": false,
+      "symbol": "BTCUSDT_230630"
+    },
+    {
+      "best_signal": {
+        "action_time": "2023-08-05T16:00:00Z",
+        "planned_holding_days": 53.666666666666664,
+        "signal_bar_open": "2023-08-05T08:00:00Z",
+        "signal_gross_convergence_return": 0.006945044032922992,
+        "signal_margin_over_threshold": -0.002936234505889793,
+        "signal_threshold": 0.009881278538812785
+      },
+      "delivery_time": "2023-09-29T08:00:00Z",
+      "delivery_year": 2023,
+      "entered": false,
+      "symbol": "BTCUSDT_230929"
+    },
+    {
+      "best_signal": {
+        "action_time": "2023-11-16T00:00:00Z",
+        "planned_holding_days": 42.333333333333336,
+        "signal_bar_open": "2023-11-15T16:00:00Z",
+        "signal_gross_convergence_return": 0.0076877711230227625,
+        "signal_margin_over_threshold": -0.0009514982833699328,
+        "signal_threshold": 0.008639269406392695
+      },
+      "delivery_time": "2023-12-29T08:00:00Z",
+      "delivery_year": 2023,
+      "entered": false,
+      "symbol": "BTCUSDT_231229"
+    }
+  ],
+  "generated_at": "2026-07-22T23:31:15Z",
+  "manifest_content_identity": "f9d84d0fa9b22a90eecbcf9a9b4e39cfbfcd23693923e08c1f95e561731b3110",
+  "manifest_sha256": "f0f1a9ffce30f85d7d46e2e8056a3807eafc31abbe8ee184d95d73dc5f445abc",
+  "phase": "development",
+  "pre_result_lock_content_digest": "269002384e5c1553da81c1e0ec24fe2edaaa867b5bcf707ae2f8316757ee3057",
+  "product_effects": "NONE",
+  "rules": {
+    "actions": "completed 8h close signal; next 8h open entry; fixed pre-delivery 8h open exit",
+    "annual_capital_hurdle": 0.04,
+    "entry_threshold_cost": 0.004,
+    "exit_before_delivery_hours": 24,
+    "last_entry_days": 7,
+    "observation_start_days": 60,
+    "round_trip_costs_on_fully_funded_capital": {
+      "base": 0.0024,
+      "favorable": 0.0016,
+      "stress": 0.004
+    }
+  },
+  "scenarios": {
+    "base": {
+      "basis_shrink_rate": 1.0,
+      "best_contract_excess_return": 0.009431076944881203,
+      "by_delivery_year": {
+        "2021": {
+          "contracts": 2,
+          "excess_sum": 0.016904835272969217,
+          "return_compounded": 0.030057936176052014,
+          "return_sum": 0.029836342122284285
+        }
+      },
+      "delivery_year_positive_excess_concentration": 1.0,
+      "delivery_years_with_entries": 1,
+      "entered_contracts": 2,
+      "excess_nonnegative_hit_rate": 1.0,
+      "maximum_adverse_future_move": 0.13689591587095817,
+      "maximum_drawdown": -0.010362110211433628,
+      "minimum_entry_future_quote_volume_8h": 16663495.4703,
+      "minimum_exit_future_quote_volume_8h": 18259079.3013,
+      "single_contract_positive_excess_concentration": 0.5578922712107978,
+      "total_active_time_hurdle": 0.012931506849315069,
+      "total_excess_return_sum": 0.016904835272969217,
+      "total_return_compounded": 0.030057936176052014,
+      "total_return_sum": 0.029836342122284285,
+      "worst_contract_excess_return": 0.007473758328088014
+    },
+    "favorable": {
+      "basis_shrink_rate": 1.0,
+      "best_contract_excess_return": 0.010231076944881201,
+      "by_delivery_year": {
+        "2021": {
+          "contracts": 2,
+          "excess_sum": 0.018504835272969214,
+          "return_compounded": 0.031682445249749724,
+          "return_sum": 0.031436342122284286
+        }
+      },
+      "delivery_year_positive_excess_concentration": 1.0,
+      "delivery_years_with_entries": 1,
+      "entered_contracts": 2,
+      "excess_nonnegative_hit_rate": 1.0,
+      "maximum_adverse_future_move": 0.13689591587095817,
+      "maximum_drawdown": -0.010357982248084263,
+      "minimum_entry_future_quote_volume_8h": 16663495.4703,
+      "minimum_exit_future_quote_volume_8h": 18259079.3013,
+      "single_contract_positive_excess_concentration": 0.5528866803708414,
+      "total_active_time_hurdle": 0.012931506849315069,
+      "total_excess_return_sum": 0.018504835272969214,
+      "total_return_compounded": 0.031682445249749724,
+      "total_return_sum": 0.031436342122284286,
+      "worst_contract_excess_return": 0.008273758328088012
+    },
+    "stress": {
+      "basis_shrink_rate": 1.0,
+      "best_contract_excess_return": 0.007831076944881202,
+      "by_delivery_year": {
+        "2021": {
+          "contracts": 2,
+          "excess_sum": 0.013704835272969215,
+          "return_compounded": 0.026812758028656347,
+          "return_sum": 0.026636342122284284
+        }
+      },
+      "delivery_year_positive_excess_concentration": 1.0,
+      "delivery_years_with_entries": 1,
+      "entered_contracts": 2,
+      "excess_nonnegative_hit_rate": 1.0,
+      "maximum_adverse_future_move": 0.13689591587095817,
+      "maximum_drawdown": -0.010370376016702099,
+      "minimum_entry_future_quote_volume_8h": 16663495.4703,
+      "minimum_exit_future_quote_volume_8h": 18259079.3013,
+      "single_contract_positive_excess_concentration": 0.5714097826718761,
+      "total_active_time_hurdle": 0.012931506849315069,
+      "total_excess_return_sum": 0.013704835272969215,
+      "total_return_compounded": 0.026812758028656347,
+      "total_return_sum": 0.026636342122284284,
+      "worst_contract_excess_return": 0.005873758328088013
+    }
+  },
+  "schema_version": 1,
+  "study_sha256": "9b69a1dc04e18c8fbcc5da2bacd263d99f5277033df8697f9754ef8c0abcaf4e"
+}

@@ -1,0 +1,160 @@
+{
+  "study_id": "btc-multifactor-valuation-range",
+  "cache_version": "2026-07-23-v3",
+  "created_at_utc": "2026-07-22T17:17:46.483600+00:00",
+  "cutoff": "2026-07-21",
+  "raw_files": [
+    {
+      "filename": "coinmetrics-btc.json",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD%2CCapMVRVCur%2CCapMrktCurUSD%2CHashRate&frequency=1d&start_time=2010-07-18&end_time=2026-07-21&page_size=10000&paging_from=start",
+      "bytes": 1178046,
+      "sha256": "a3db438f73d903d22a4260be36b85da784e2d3a5f5122b62ea21199b870f874d",
+      "acquired_at_utc": "2026-07-22T17:10:04.544372+00:00"
+    },
+    {
+      "filename": "coinmetrics-stablecoins.json",
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=usdt%2Cusdc&metrics=CapMrktCurUSD&frequency=1d&start_time=2014-10-06&end_time=2026-07-21&page_size=10000&paging_from=start",
+      "bytes": 760890,
+      "sha256": "88122d622fb52ad7c29c32a5e521d976e632385c589c5ea5ae70b113cafc0287",
+      "acquired_at_utc": "2026-07-22T17:10:05.359036+00:00"
+    },
+    {
+      "filename": "coinmetrics-btc-catalog.json",
+      "url": "https://community-api.coinmetrics.io/v4/catalog-v2/asset-metrics?assets=btc&page_size=10000",
+      "bytes": 7182,
+      "sha256": "2c1209d797538986be3df8c7e677cae0c8de23a12bfa1194fc13cd828fa6e6cb",
+      "acquired_at_utc": "2026-07-22T17:10:06.061378+00:00"
+    },
+    {
+      "filename": "coinmetrics-stablecoin-catalog.json",
+      "url": "https://community-api.coinmetrics.io/v4/catalog-v2/asset-metrics?assets=usdt%2Cusdc&page_size=10000",
+      "bytes": 12424,
+      "sha256": "ccd5ae93f1769eb035792cbc2804fe2db9f3b237c4c16c60cc0c6631984988fc",
+      "acquired_at_utc": "2026-07-22T17:10:06.980707+00:00"
+    },
+    {
+      "filename": "frb-h15-daily.csv",
+      "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=a5efc8cebeae2f178010054da08cb1f1&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn",
+      "bytes": 221912,
+      "sha256": "9a4c9d846a5ae7615807e61f3e858219fb0ac5164959004e3f8521dc6834f2c4",
+      "acquired_at_utc": "2026-07-22T17:10:07.821669+00:00"
+    },
+    {
+      "filename": "frb-h10-daily.csv",
+      "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H10&series=122e3bcb627e8e53f1bf72a1a09cfb81&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package",
+      "bytes": 199518,
+      "sha256": "f339a09cd53a1b7eceec93b66741ae487b8b94b972fda3440f01cf2ef21a2171",
+      "acquired_at_utc": "2026-07-22T17:10:08.672547+00:00"
+    }
+  ],
+  "processed": {
+    "path": "${HALPHA_RESEARCH_DATA_ROOT}\\btc-multifactor-valuation-range\\2026-07-23-v3\\processed\\monthly_panel.csv",
+    "bytes": 78750,
+    "sha256": "a43791eedf72d800ea8a6c5b77e6d04b6fea9f7602bee000066bb09f379a1c90"
+  },
+  "audit": {
+    "coinmetrics_catalog": {
+      "btc": {
+        "PriceUSD": {
+          "min_time": "2010-07-18T00:00:00.000000000Z",
+          "max_time": "2026-07-21T00:00:00.000000000Z",
+          "community": true
+        },
+        "CapMVRVCur": {
+          "min_time": "2010-07-18T00:00:00.000000000Z",
+          "max_time": "2026-07-21T00:00:00.000000000Z",
+          "community": true
+        },
+        "CapMrktCurUSD": {
+          "min_time": "2010-07-18T00:00:00.000000000Z",
+          "max_time": "2026-07-21T00:00:00.000000000Z",
+          "community": true
+        },
+        "HashRate": {
+          "min_time": "2009-01-09T00:00:00.000000000Z",
+          "max_time": "2026-07-21T00:00:00.000000000Z",
+          "community": true
+        }
+      },
+      "stablecoins": {
+        "usdt": {
+          "CapMrktCurUSD": {
+            "min_time": "2014-10-06T00:00:00.000000000Z",
+            "max_time": "2026-07-21T00:00:00.000000000Z",
+            "community": true
+          }
+        },
+        "usdc": {
+          "CapMrktCurUSD": {
+            "min_time": "2018-09-28T00:00:00.000000000Z",
+            "max_time": "2026-07-21T00:00:00.000000000Z",
+            "community": true
+          }
+        }
+      }
+    },
+    "btc": {
+      "rows": 5848,
+      "min_date": "2010-07-18",
+      "max_date": "2026-07-21",
+      "missing_calendar_days": 0,
+      "duplicate_asset_days": 0,
+      "max_realized_price_identity_error": 2.220446049250313e-16
+    },
+    "federal_reserve_board": {
+      "RIFLGFCY10_XII_N.B": {
+        "rows": 6143,
+        "non_null": 5890,
+        "first_non_null": "2003-01-02",
+        "last_non_null": "2026-07-20",
+        "availability_lag_days": 1,
+        "maximum_age_days": 10
+      },
+      "JRXWTFB_N.B": {
+        "rows": 5360,
+        "non_null": 5149,
+        "first_non_null": "2006-01-02",
+        "last_non_null": "2026-07-17",
+        "availability_lag_days": 7,
+        "maximum_age_days": 14
+      }
+    },
+    "stablecoins": {
+      "source_rows": 7161,
+      "asset_rows": {
+        "usdt": 4307,
+        "usdc": 2854
+      },
+      "first_dates": {
+        "usdt": "2014-10-06",
+        "usdc": "2018-09-28"
+      },
+      "missing_after_asset_start_before_short_fill": {
+        "usdt": 0,
+        "usdc": 0
+      }
+    },
+    "monthly_panel": {
+      "rows": 193,
+      "min_origin": "2010-07-31",
+      "max_origin": "2026-07-21",
+      "month_end_rows": 192,
+      "cutoff_snapshot_rows": 1,
+      "core_complete_rows": 180,
+      "satellite_complete_rows": 130,
+      "complete_targets": {
+        "6m": 186,
+        "12m": 180,
+        "18m": 174
+      }
+    }
+  },
+  "environment": {
+    "python": "3.13.14",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "requests": "2.34.2"
+  },
+  "point_in_time_limit": "Coin Metrics and Federal Reserve Board DDP files are frozen current-vintage histories. The study applies conservative availability lags but cannot reconstruct historical vendor revisions; results are current-vintage sequential replay evidence, not a PIT archive."
+}

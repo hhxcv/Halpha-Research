@@ -1,0 +1,15 @@
+{
+  "artifact": "pre_result_review",
+  "candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2",
+  "canonical_digest": "3a57877689eba5f3b6f87d0ae7711d423b32688fdb3ea4e3c38a6eaae90a83e3",
+  "checkpoint_canonical_digest": "f2378d2818162159cb8ff662362edf973fb8a4dae46d614e26533abf6dc9d4d2",
+  "created_at_utc": "2026-07-24T03:54:47.199601Z",
+  "decision": "APPROVE_FETCH_AFTER_SEAL_VERIFICATION",
+  "market_data_used": false,
+  "outcomes_computed": false,
+  "reviewed_by": "core_btc_staking_protocol_audit",
+  "seal_canonical_digest": "545ecc3ed202e57fa05ce00eba2fead007342ccc4921bafa02fe51a7f9451d41",
+  "seal_sha256": "34a7d4103ba7680faf0665f82bfa38655726ece3856e90f44a9243327c33825f",
+  "semantic_digest": "6122a5cac93570b08303b9225bf3b1344727b1285c5f637356f1dffcc22c6107",
+  "source_contract_digest": "f85f0160404305d4039415c3d1af364690a9c284c814051bba0782b0b2ce7550"
+}

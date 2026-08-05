@@ -1,0 +1,118 @@
+{
+  "canonical_digest": "1650d19a5bdd723ae27757b0d52e1839bedde753373c9203c40b2d1fa65724e6",
+  "checkpoint_version": 1,
+  "claim_boundary": {
+    "does_not_support": [
+      "return_direction_or_alpha",
+      "cycle_top_or_bottom",
+      "valuation_range",
+      "variance_risk_premium_strategy",
+      "position_or_portfolio_rule",
+      "demo_or_live_trading",
+      "capital_or_order_action"
+    ],
+    "supports_at_most": "incremental_next_30d_realized_variance_prediction"
+  },
+  "data": {
+    "coinbase_request_envelope_end_after_last_accepted_bucket_hours": 1,
+    "dvol_currency": "BTC",
+    "dvol_first_hour": "2021-04-01T00:00:00Z",
+    "dvol_provider": "Deribit production public/get_volatility_index_data",
+    "dvol_resolution_seconds": 3600,
+    "external_cache": "${HALPHA_RESEARCH_DATA_ROOT}/btc-dvol-next-30d-realized-variance/2026-07-23-v1",
+    "fetch_not_before": "2026-07-22T00:05:00Z",
+    "hourly_availability_delay_minutes_after_bucket_end": 5,
+    "last_hour": "2026-07-21T23:00:00Z",
+    "missing_policy": "STOP_NO_FILL",
+    "price_first_hour_including_return_lag": "2021-03-31T23:00:00Z",
+    "price_granularity_seconds": 3600,
+    "price_product": "BTC-USD",
+    "price_provider": "Coinbase Exchange product candles",
+    "raw_reuse_requires_verified_acquisition_sidecar": true,
+    "vintage_semantics": "CURRENT_VINTAGE_SEQUENTIAL_REPLAY"
+  },
+  "evaluation": {
+    "auxiliary_metric": "LOG_MSE",
+    "bootstrap": {
+      "base_seed": 2718,
+      "block_length_weekly_origins": [
+        8,
+        13
+      ],
+      "repetitions": 5000,
+      "seed_rule": "base_seed_plus_block_length",
+      "type": "paired_noncircular_moving_block"
+    },
+    "chronological_eras": "numpy_array_split_three_equal_ordered_parts",
+    "delete_period": "each_complete_calendar_year_without_refit",
+    "primary_comparison": "HAR_RV_DVOL_vs_HAR_RV",
+    "primary_metric": "QLIKE"
+  },
+  "failure_policy": "ANY_GATE_FAILURE_IS_DOES_NOT_SUPPORT_STOP_WITH_NO_RESCUE_VARIATION",
+  "features": {
+    "annualization_days": 365,
+    "candidate_column": "2_times_log_raw_dvol_close_at_23_utc",
+    "daily_variance": "sum_24_hourly_log_returns_squared",
+    "dvol_unit_multiplier": "NONE_SCALE_ABSORBED_BY_INTERCEPT",
+    "har_columns": [
+      "log_rv_1d",
+      "log_rv_7d",
+      "log_rv_30d"
+    ]
+  },
+  "gate": {
+    "all_bootstrap_skill_q05_strictly_positive": true,
+    "all_chronological_third_skills_strictly_positive": true,
+    "candidate_beats_dvol_only_qlike": true,
+    "candidate_beats_log_history_qlike": true,
+    "log_mse_skill_strictly_positive": true,
+    "main_replay_canonical_digest_equal": true,
+    "min_complete_delete_years": 2,
+    "min_delete_year_skill": 0.0,
+    "min_origins_per_chronological_third": 45,
+    "min_paired_origins": 150,
+    "min_primary_qlike_skill": 0.05
+  },
+  "model": {
+    "evaluation_origins": "mondays_at_00_05_utc_with_complete_target",
+    "hyperparameter_search_count": 0,
+    "implementation": "numpy.linalg.lstsq_with_intercept",
+    "models": {
+      "DVOL_ONLY": [
+        "dvol_log_variance"
+      ],
+      "HAR_RV": [
+        "log_rv_1d",
+        "log_rv_7d",
+        "log_rv_30d"
+      ],
+      "HAR_RV_DVOL": [
+        "log_rv_1d",
+        "log_rv_7d",
+        "log_rv_30d",
+        "dvol_log_variance"
+      ],
+      "LOG_HISTORY": []
+    },
+    "scaling": "per_origin_training_median_and_iqr_fail_if_nonpositive",
+    "training_rows": "last_730_joint_complete_mature_consecutive_calendar_daily_rows",
+    "training_window_rows": 730,
+    "variance_back_transform": "direct_exp_no_smearing_no_clipping"
+  },
+  "opened_at": "2026-07-23T00:00:00+08:00",
+  "product_baseline": {
+    "git_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+    "product_effects": "NONE_UNTIL_OWNER_SELECTS_A_SEPARATE_RESULT"
+  },
+  "question": "At each Monday 00:05 UTC origin, does conservatively available Deribit BTC DVOL add at least 5% out-of-sample QLIKE skill to a fixed HAR-RV baseline for the 30 complete UTC days beginning on the next day?",
+  "question_id": "BTC_DVOL_INCREMENTAL_NEXT_30D_REALIZED_VARIANCE_V1",
+  "research_kind": "PREDICTIVE",
+  "target": {
+    "first_target_day_relative_to_monday_origin": 1,
+    "formula": "365_over_30_times_sum_raw_hourly_variance_over_feature_day_plus_2_through_plus_31",
+    "horizon_complete_utc_days": 30,
+    "last_target_day_relative_to_monday_origin": 30,
+    "model_target": "natural_log_annualized_variance",
+    "training_maturity_rule": "feature_date_plus_31_label_end_strictly_before_monday_origin_date"
+  }
+}

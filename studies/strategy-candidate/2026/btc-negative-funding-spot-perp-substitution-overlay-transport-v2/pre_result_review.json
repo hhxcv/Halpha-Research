@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "review_time_utc": "2026-07-23T19:53:40.2118467Z",
+  "reviewer_task": "local-review-task/negative_transport_v2_review",
+  "verdict": "PASS",
+  "seal_semantic_digest": "fb3bf52e1969aab0853c0e9d50733c86b9795f41fb68533f132396c944847dd2",
+  "seal_canonical_digest": "92965f6df925834f17ad0738a93aa60fb09cc1a841aa14870a9abb380066a2c2",
+  "seal_file_sha256": "7e6ce930418624d0fcd7b092c23c25c3c484a0bbd70ed3a582086f208a66fddc",
+  "checkpoint_sha256": "6df32b0cc80d72ebd7beaba933adc00cb71097cda7b0e8e0afe58f8367d055ce",
+  "checkpoint_canonical_digest": "0f75ee47bd8eb76d2b3e06be60004955de9c1930840f6e9c95b2d44c095ec82e",
+  "checkpoint_semantic_digest": "2c981adb54fd4ce60d8fdec89ed1ad37284d2bced4ac7cf6c81116efe0db4b4a",
+  "semantic_file_sha256": {
+    "README.md": "363453ff86acc9bf946e479c1f4dcfd3a88e44171ac4dc9404381161df1ae50b",
+    "preregistration.md": "21cf5690306ac666f9c0df8a4d02bdf04cb85b1a2e8dcca0a1dae2b015604faf",
+    "sources.md": "4d3d5a4bded9cf8659ea14b4b5ef6158af237a8339aa8db05448b758d3846c87",
+    "study.py": "5fe4a040219ce80d5599510d4db3cf80696aab26c711e5c3238f2444fb1d483b"
+  },
+  "outcome_access": false,
+  "market_data_access": false,
+  "commands_run": [
+    {
+      "command": "independent static comparison of the transport-v2 frozen files against the sealed parent specifications, checkpoint, study.py, pre-result review and result",
+      "result": "PASS",
+      "evidence": {
+        "differences_limited_to_candidate_status_transport_lineage_data_root_bounded_transport_retries_fixed_get_throttle_and_cli_description": true,
+        "period_source_binding_state_machine_ledger_cost_sample_gate_and_result_semantics_unchanged": true,
+        "expected_archives": 264,
+        "expected_zip_and_checksum_objects": 528,
+        "economic_gate_count": 10,
+        "persistent_404_or_transport_failure_cannot_be_silently_accepted": true,
+        "checksum_zip_csv_schema_binding_coverage_and_data_errors_are_outside_transport_retry_acceptance": true,
+        "new_atomic_root_requires_full_reacquisition_and_never_reuses_parent_or_failed_fragments": true
+      }
+    },
+    {
+      "command": "ruff check study.py",
+      "result": "PASS"
+    },
+    {
+      "command": "compile(study.py source, study.py, exec)",
+      "environment": "Python 3.13.14 with the existing research lock and bytecode writing disabled",
+      "result": "PASS"
+    },
+    {
+      "command": "python -B study.py self-check",
+      "environment": "Python 3.13.14 with the existing research lock",
+      "result": "PASS",
+      "evidence": {
+        "market_data_used": false,
+        "market_outcomes_computed": false,
+        "checkpoint_semantic_digest": "2c981adb54fd4ce60d8fdec89ed1ad37284d2bced4ac7cf6c81116efe0db4b4a",
+        "expected_archives": 264,
+        "expected_zip_and_checksum_objects": 528,
+        "expected_price_binding_digest": "e7b4e74e8fd41c44ef86f94811f696decfcc08468354aa503b9ed83d6a7187a1",
+        "state_machine_synthetic_cases": 4,
+        "economic_gate_count": 10
+      }
+    },
+    {
+      "command": "independently recompute semantic file SHA-256 values, checkpoint semantic digest and pre-seal semantic identity",
+      "environment": "PowerShell and SHA-256 without importing the study",
+      "result": "PASS",
+      "observed_semantic_digest": "fb3bf52e1969aab0853c0e9d50733c86b9795f41fb68533f132396c944847dd2"
+    },
+    {
+      "command": "execute study.py verify_seal() without invoking its command dispatcher",
+      "environment": "Python 3.13.14 with the existing research lock and bytecode writing disabled",
+      "result": "PASS",
+      "observed_semantic_digest": "fb3bf52e1969aab0853c0e9d50733c86b9795f41fb68533f132396c944847dd2",
+      "source_preflight_or_outcome_read_before_seal": false,
+      "pre_result_review_outside_semantic_digest": true
+    }
+  ],
+  "commands_not_run": [
+    "fetch",
+    "preflight",
+    "lock",
+    "analyze",
+    "replay",
+    "qualify"
+  ],
+  "blocking_findings": [],
+  "semantic_files_modified_by_review": [],
+  "review_artifact_in_semantic_digest": false
+}

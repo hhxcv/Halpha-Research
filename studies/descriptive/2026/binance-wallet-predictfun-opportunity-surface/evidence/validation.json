@@ -1,0 +1,29 @@
+{
+  "all_categories_nonempty": true,
+  "all_rows_have_market_id": true,
+  "all_rows_have_resolution_provider": true,
+  "category_counts": {
+    "crypto": 16,
+    "culture": 16,
+    "economy": 4,
+    "esports": 16,
+    "finance": 12,
+    "politics": 16,
+    "sports": 16
+  },
+  "files": {
+    "markets.csv": {
+      "bytes": 38519,
+      "sha256": "724b3445bd52de8ccd830a7979f2bdaeba07f834905c023fa03f97226ec8dd03"
+    },
+    "results.json": {
+      "bytes": 7092,
+      "sha256": "5105c88df6cd883107d3b39b2850455f09825505687c695182d80dd749e2926f"
+    },
+    "source_manifest.json": {
+      "bytes": 4489,
+      "sha256": "9dcc894d49e579a1697ee139a24ac3841f3a9a00aa639a00b8708bc12e259def"
+    }
+  },
+  "row_count": 96
+}

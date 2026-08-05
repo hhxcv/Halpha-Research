@@ -1,0 +1,24 @@
+{
+  "artifact_kind": "PRE_OUTCOME_SEAL",
+  "canonical_digest": "28d56fad7166812a2a9183007c18d5aaf8f5f6e09e4e46e7b2b999e1f50bd75b",
+  "checkpoint_canonical_digest": "2bf0661047a9e54bee06f1c99db311bcc905b93f3eb3a094aa1f419a6b593aeb",
+  "checkpoint_semantic_digest": "e4bb3a8f54b93531125351b0f69a490d414e8a3da2c2413e0404088d7e6805f7",
+  "checkpoint_sha256": "3f967a86b755162caf4fdf5b450f11d3d0e2c5dd20346e43f94a72a3c3496c2d",
+  "environment": {
+    "decimal_precision": "80",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "python_version": "3.11.9",
+    "random_generator": "random.Random_MT19937_getrandbits"
+  },
+  "sealed_at_utc": "2026-07-23T12:38:00Z",
+  "semantic_file_sha256": {
+    "README.md": "5eb43664476164c6c9ce38e5e01e40461423efaa956dceadc2405f557b2adc04",
+    "preregistration.md": "983d10b578ff3e20605724423b9f38286c10d582544e9a8271afb302b4bf2264",
+    "sources.md": "41a30af25e6e87ba3605483479a4e217952e844d43a454fa694c6503943d0fb6",
+    "study.py": "48a134188603b54834e642c2dee5ffc4d25780881dffc4c2bf11c9eabfa98b69"
+  },
+  "statement": "Checkpoint, design, code, event calendar, controls, costs, statistics and gates were sealed before any market GET.",
+  "study_sha256": "48a134188603b54834e642c2dee5ffc4d25780881dffc4c2bf11c9eabfa98b69"
+}

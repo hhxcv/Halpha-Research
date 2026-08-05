@@ -1,0 +1,73 @@
+{
+  "analysis_kind": "FROZEN_SOURCE_PREFLIGHT_ONLY",
+  "parameter_trials": 1,
+  "full_batch_history_opened": false,
+  "acquired_at_utc": "2026-07-24T02:52:30.769119+00:00",
+  "current_terms": {
+    "execution_base_fee_sats": 1,
+    "execution_fee_rate_ppm": 1000,
+    "next_batch_fee_rate_sat_per_kw": 253,
+    "lease_durations": {
+      "2016": true,
+      "4032": true,
+      "12096": true,
+      "52416": true
+    }
+  },
+  "current_2016_market": {
+    "ask_orders": 175,
+    "bid_orders": 40,
+    "ask_open_interest_units": 3432,
+    "bid_open_interest_units": 1183,
+    "ask_open_interest_sats": 343200000,
+    "bid_open_interest_sats": 118300000,
+    "rate_or_channel_type_fields_present": false
+  },
+  "latest_finalized_batch": {
+    "batch_id": "AzFs0COlgRjEDSAqs/R6R6XKJWdm8eg8/fepAaDvqqDa",
+    "batch_tx_id": "b0d39643d769d435d0dc88a6bef9cfe8eccfe08669eb46683be54aa68912cc04",
+    "created_at_utc": "2026-05-13T00:16:48.971154+00:00",
+    "staleness_days_at_acquisition": 72.108123,
+    "fee_rate_sat_per_kw": 253,
+    "matched_2016_orders": 1,
+    "matched_2016_sats": 170000000,
+    "clearing_price_rate": 1488,
+    "ask_channel_types": [
+      "ORDER_CHANNEL_TYPE_PEER_DEPENDENT"
+    ],
+    "bid_channel_types": [
+      "ORDER_CHANNEL_TYPE_PEER_DEPENDENT"
+    ]
+  },
+  "reference_fill_economics_using_current_terms_only": {
+    "notional_sats": 10000000,
+    "duration_blocks": 2016,
+    "premium_percent_requested": 0.3,
+    "rate_fixed_after_floor": 1488,
+    "premium_sats": 29998,
+    "execution_fee_sats": 10001,
+    "current_one_channel_batch_fee_sats": 164,
+    "current_direct_net_before_all_other_costs_sats": 19833,
+    "default_max_one_channel_batch_fee_sats": 16275,
+    "default_max_direct_net_before_all_other_costs_sats": 3722,
+    "excluded": [
+      "account open/modify/close",
+      "channel close or force-close",
+      "node, internet, hardware, power, and backup",
+      "idle time and failed batches",
+      "operational, security, peer, and recovery loss",
+      "routing fees"
+    ],
+    "interpretation": "CURRENT QUOTE SCALE ONLY; NOT HISTORICAL OR EXPECTED RETURN"
+  },
+  "source_gates": {
+    "official_public_json_reachable": true,
+    "latest_matched_batch_fields_available": true,
+    "historical_execution_fee_in_snapshot": false,
+    "historical_participant_chain_fee_in_snapshot": false,
+    "historical_account_and_close_costs_available": false,
+    "historical_unmatched_orders_available": false,
+    "historical_online_priority_and_failed_batches_available": false,
+    "hypothetical_ask_fill_replayable": false
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-23T00:00:00+08:00",
+  "research_type": "STRATEGY_CANDIDATE",
+  "candidate_family_id": "RESEARCH_BTCUSDT_SPOT_SP_DRC40_EWMA_94_97_CAP1_BAND10_2026",
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "question": "Does a Binance Spot execution transfer of the externally fixed S&P Bitcoin Dynamic Rebalancing Risk Control 40% parameters improve net compound return, Sharpe and Calmar versus a zero-cost equal-average-exposure BTC baseline across sequential time gates while materially reducing drawdown?",
+  "primary_claim": "The fixed DRC40 transfer adds timing value beyond lower average BTC exposure and deserves independent Demo validation as a risk-managed BTC beta, not as directional alpha.",
+  "external_rule": {
+    "name": "S&P Bitcoin Dynamic Rebalancing Risk Control 40% Index (CET Close) (USD)",
+    "current_parameter_document_date": "2026-07",
+    "listed_launch_date": "2022-02-04",
+    "risk_control_level": 0.40,
+    "maximum_leverage": 1.0,
+    "volatility_calculation": "two exponentially weighted estimates; use the maximum",
+    "short_decay": 0.94,
+    "long_decay": 0.97,
+    "lag_days": 1,
+    "minimum_absolute_allocation_change": 0.10,
+    "end_of_month_rebalancing": false
+  },
+  "binance_transfer": {
+    "instrument": "Binance Spot BTCUSDT",
+    "bar": "1d UTC official public-data kline",
+    "return": "completed close-to-close log return",
+    "initialization": "60 consecutive daily returns; in chronological order the newest squared return has exponent 0 and the oldest exponent 59 in normalized (1-lambda)*lambda^exponent weights",
+    "recursion": "the 60th return is used once in initialization; from the 61st return onward v_lambda_t=lambda*v_lambda_previous+(1-lambda)*log(close_t/close_previous)^2",
+    "annualized_risk": "sqrt(365*max(v_0.94,v_0.97))",
+    "theoretical_weight": "min(1,0.40/annualized_risk)",
+    "trade_rule": "close t forms w*_t and open t+1 executes without an extra lag; if absolute w*_t minus the most recent triggered theoretical target is strictly greater than 0.10, trade, otherwise retain BTC units and cash",
+    "first_and_last_action": "establish theoretical weight at phase first open and liquidate at phase end-exclusive open",
+    "capital": "unlevered BTC plus USDT cash; cash return fixed at zero",
+    "accounting": "explicit BTC quantity and USDT cash; weights drift between rebalances; costs equal open*abs(delta BTC)*scenario rate and the post-cost target notional is solved without cash overdraft"
+  },
+  "adaptations_not_exact_sp_replication": [
+    "Binance BTCUSDT close rather than the S&P Bitcoin Index CET close",
+    "all seven UTC calendar days and sqrt(365) rather than the S&P standard five-business-day calculation calendar",
+    "zero USDT cash yield rather than SOFR",
+    "explicit market-order costs and next-UTC-open execution"
+  ],
+  "costs_per_unit_turnover": {
+    "favorable": {"taker_fee": 0.0010, "adverse_execution": 0.0002, "total": 0.0012},
+    "base": {"taker_fee": 0.0010, "adverse_execution": 0.0005, "total": 0.0015},
+    "stress": {"taker_fee": 0.0010, "adverse_execution": 0.0010, "total": 0.0020}
+  },
+  "periods": {
+    "warmup": ["2017-08-17T00:00:00Z", "2018-01-01T00:00:00Z"],
+    "development": ["2018-01-01T00:00:00Z", "2022-02-04T00:00:00Z"],
+    "evaluation": ["2022-02-04T00:00:00Z", "2025-01-01T00:00:00Z"],
+    "confirmation": ["2025-01-01T00:00:00Z", "2026-07-01T00:00:00Z"]
+  },
+  "primary_baseline": "EQAVG_CONSTANT_EXPOSURE: arithmetic mean of the base-scenario candidate's post-action, pre-return actual BTC exposure; reset to that fixed exposure each day analytically as E_next=E*(1+w_bar*BTC open-to-open return), with no transaction cost",
+  "secondary_baseline": "1x BTCUSDT spot buy-and-hold with the same scenario cost at initial purchase and phase-end sale",
+  "minimum_eqavg_advantage": "in every phase total return must strictly exceed EQAVG; CAGR advantage >=1 percentage point, Sharpe advantage >=0.10 and Calmar advantage >=0.10; paired 30-day circular block-bootstrap probability of positive mean daily log-return difference must be >=80% in development/evaluation and >=70% in confirmation (2,000 draws, seed 20260723)",
+  "metric_definitions": "simple daily NAV returns; volatility and zero-risk-free Sharpe annualized by sqrt(365); Calmar=CAGR/abs(maximum drawdown); maximum drawdown includes initial and terminal costs; turnover=sum(open*abs(delta BTC)/pre-trade NAV), including initial and terminal trades, annualized by 365/actual days",
+  "segment_cost_attribution": "the phase-initial cost is included in the first open-to-open return and the terminal cost in the last; each return belongs to its interval start, so 2021-12-31 open to 2022-01-01 open belongs to 2021",
+  "development_gate": "data PASS; candidate base and stress total returns >0; stress CAGR >4% (researcher-set economic hurdle, not an S&P parameter); candidate meets the frozen minimum EQAVG advantages; base annualized volatility <=50%; base maximum drawdown >-40% and at least 15 percentage points shallower than 1x buy-and-hold; at least 3 of 2018/2019/2020/2021 base returns >0; annualized turnover <=6",
+  "evaluation_gate": "only after development authorization; data PASS; base and stress total returns >0; stress CAGR >4%; candidate meets the frozen minimum EQAVG advantages; base annualized volatility <=50%; base maximum drawdown >-35% and at least 15 percentage points shallower than 1x buy-and-hold; at least two of 2022 remainder/2023/2024 base returns >0 and worst >=-15%; annualized turnover <=6",
+  "confirmation_gate": "only after evaluation authorization; data PASS; base and stress total returns >=0; candidate meets the frozen minimum EQAVG advantages; base maximum drawdown >-25% and at least 10 percentage points shallower than 1x buy-and-hold; 2025 and 2026H1 base returns each >=-10% and at least one >0; annualized turnover <=6; combined evaluation plus confirmation stress CAGR >4%, calculated from two independently reset phase returns and retaining evaluation liquidation plus confirmation re-entry costs",
+  "conclusion_rule": "Each phase must independently replay to the same canonical result digest before its gate may authorize the next phase. SUPPORTS_WITHIN_SCOPE requires all three result/replay/gate bundles to be hash-bound and pass. A completed phase with an economic gate failure is DOES_NOT_SUPPORT for this fixed transfer. A source, identity-chain or replay defect that prevents evaluation is INSUFFICIENT_EVIDENCE.",
+  "boundary_archive_rule": "The official daily archive required for an end-exclusive open physically contains that whole UTC day's bar, which is also the next phase's first day. This one-day raw object is acknowledged as already exposed history; the analyzer parses only timestamp and open at the phase boundary, sets all other fields non-finite, and excludes them from quality, returns, signals and diagnostics.",
+  "diagnostics_not_eligible_for_selection": [
+    "daily target and actual exposure path",
+    "5% expected shortfall and up/down-market capture",
+    "year and worst-30-day contribution",
+    "current Spot notional and quantity filter snapshot",
+    "comparison narrative with the already exposed 10%/90-day/0.5x continuous-volatility baseline"
+  ],
+  "known_exposure": "BTC market history through 2026H1 and a different BTC Spot volatility-target baseline have already been viewed. This fixed S&P-parameter transfer has not been run before this checkpoint, but all phases are rule-level sequential evidence rather than untouched market data. The current July 2026 S&P parameter sheet lists a 2022 launch date but does not prove that every parameter was unchanged historically.",
+  "related_family_trials": 2,
+  "forbidden_after_checkpoint": [
+    "testing other risk targets, decay factors, initialization lengths, annualization bases, caps, allocation bands or execution frequencies",
+    "adding trend, valuation, funding, liquidity, macro or discretionary filters",
+    "crediting SOFR, USDT yield or maker rebates to qualify",
+    "reading evaluation before development authorization or confirmation before evaluation authorization",
+    "calling risk reduction alpha or requiring/claiming bull-run outperformance versus 1x BTC"
+  ],
+  "allowed_fixes_after_checkpoint": [
+    "download, checksum, timestamp, archive revision and data-quality defects",
+    "implementation defects that do not alter the frozen rule, periods, costs, baselines or gates",
+    "non-selective explanatory text and diagnostics"
+  ],
+  "framework": "Python standard-library deterministic ledger and statistics; no new third-party dependency",
+  "product_effects": "NONE; a passing result only authorizes proposing a separately approved Demo/paper validation"
+}

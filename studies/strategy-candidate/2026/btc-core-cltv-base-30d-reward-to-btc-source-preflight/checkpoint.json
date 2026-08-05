@@ -1,0 +1,96 @@
+{
+  "checkpoint_version": 1,
+  "fixed_at_local_date": "2026-07-24",
+  "timezone": "Asia/Shanghai",
+  "research_kind": "STRATEGY_CANDIDATE",
+  "question": "Can a fixed 0.1 BTC, 30-day, base-tier-only Core self-custodial CLTV staking rule be replayed from point-in-time sources through realized CORE rewards, all Bitcoin/Core/exchange costs, and conservative CORE-to-BTC conversion, producing a robust positive terminal-BTC increment versus same-initial-BTC self-custody B&H?",
+  "candidate_id": "BTC_CORE_CLTV_BASE_30D_REWARD_TO_BTC_V1",
+  "project_baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "implementation_identity": {
+    "core_genesis_contract_master": "fffcb020eed582daaf60796775eda857ab7705e7",
+    "core_genesis_contract_latest_public_tag": "v1.1.11",
+    "core_genesis_contract_docs_branch_1_1_12": "7d6e91fdd953f1d0a5626baed4e0fdb9276c4a6a",
+    "btc_staking_tool_main": "6fbd21b1b66c89dca313fc9683115b0031201a27",
+    "deployed_system_contract_code": "MUST_BIND_BY_BLOCK_BEFORE_OUTCOME"
+  },
+  "fixed_rule": {
+    "bitcoin_principal_sats": 10000000,
+    "stake_output": "P2WSH_CLTV_TO_SAME_OWNER_KEY",
+    "op_return_version": 1,
+    "core_chain_id": 1116,
+    "lock_duration_days": 30,
+    "renewal": "ONLY_AFTER_PREVIOUS_OUTPUT_REDEEMABLE_AND_REDEEMED",
+    "validator_rule": "MAX_PREVIOUS_COMPLETED_ROUND_ESTIMATED_BTC_REWARD_RATE_AMONG_ACTIVE",
+    "validator_tie_break": "LOWERCASE_OPERATOR_ADDRESS_ASC",
+    "dual_staking": false,
+    "core_principal_staked": 0,
+    "borrow": false,
+    "leverage": false,
+    "wrapped_btc": false,
+    "reward_asset": "CORE",
+    "reward_claim": "ONCE_PER_COMPLETED_LOCK_AFTER_LAST_ELIGIBLE_ROUND",
+    "reward_conversion": "BINANCE_COREUSDT_THEN_BTCUSDT_NEXT_COMPLETE_1H_CONSERVATIVE_SIDE",
+    "benchmark": "SAME_INITIAL_NATIVE_BTC_CONTINUOUSLY_SELF_CUSTODIED"
+  },
+  "sensitivity_only": {
+    "notional_sats": [
+      1000000,
+      100000000
+    ],
+    "may_change_signal_or_duration": false
+  },
+  "search_scope": {
+    "strategy_parameter_trials": 1,
+    "allowed_get_endpoints_before_second_checkpoint": [
+      "https://staking-api.coredao.org/staking/status/round",
+      "https://staking-api.coredao.org/staking/status/validators",
+      "https://staking-api.coredao.org/staking/summary/overall",
+      "https://staking-api.coredao.org/staking/summary/dualstaking_grade",
+      "https://api.binance.com/api/v3/exchangeInfo?symbol=COREUSDT",
+      "https://api.binance.com/api/v3/exchangeInfo?symbol=BTCUSDT"
+    ],
+    "allowed_core_rpc_url": "https://rpc.coredao.org",
+    "allowed_core_rpc_methods": [
+      "eth_chainId",
+      "eth_blockNumber",
+      "web3_clientVersion",
+      "eth_getCode"
+    ],
+    "allowed_core_rpc_block": "latest",
+    "historical_reward_and_price_outcomes": "PROHIBITED_UNTIL_SOURCE_GATES_1_TO_5_PASS",
+    "local_strategy_results": "PROHIBITED"
+  },
+  "method_identity": {
+    "script": "source_probe.py",
+    "sha256": "90234311c9ae658ba0dd64be68f089f61c4f7947de36c2f08623056d481700e3",
+    "python": "3.13.14",
+    "dependencies": "stdlib_only",
+    "revision_reason": "ALLOWED_HTTP_ERROR_BODY_AND_STATUS_PERSISTENCE_AFTER_ATTEMPT_1",
+    "previous_sha256": "5eff69a598d6d70d603732f1a9a3dcac3927f35dccfe61a1ee282eb296bf25c8",
+    "bounded_probe_attempt": 2
+  },
+  "previously_exposed": [
+    "Official 2024 Valour ETP marketing reference: 5.65% annualized yield",
+    "Official later dual-staking marketing references: 15%+ and 25-50x base yield",
+    "Official 2024 adoption aggregates: about 5,200 BTC and an annual peak around 8,200 BTC staked",
+    "Current rewards vary daily; current validator list and projected rate remain unopened"
+  ],
+  "source_gates": [
+    "Current official API, Core RPC, and selected Binance symbols are reachable with raw hashes",
+    "Deployed system-contract bytecode and every historical upgrade can be bound to source by block",
+    "BTC stake/redeem and Core relay, validator, commission, active/jail, and reward state are historically recoverable",
+    "The frozen validator rule can be replayed using only pre-decision point-in-time data",
+    "Per-staker realized CORE reward can be recomputed with exact versioned integer and rounding semantics",
+    "The fixed CORE-to-BTC execution path and all costs are point-in-time recoverable",
+    "Transaction construction, backup, and redemption are independently qualified without real funds"
+  ],
+  "forbidden_rescues": [
+    "Add CORE principal, dual staking, LST, restaking, borrowing, leverage, or wrapped BTC",
+    "Change notional, duration, validator rule, claim timing, or venue after outcomes",
+    "Use current API, ABI, commission, code, or fees to backfill history",
+    "Treat quoted APY, ETP yield, or current projection as realized terminal BTC",
+    "Ignore confirmation, relay, idle, gas, trading, slippage, withdrawal, or venue costs",
+    "Run a wallet, timelock, claim, transfer, deposit, exchange order, Demo, or real-fund action"
+  ],
+  "opening_rule": "Run source_probe.py once. The bounded probe may inspect current schemas, current system bytecode, and symbol metadata only; it must not query current reward_rate, historical rounds, historical logs, klines, prices, account data, or local strategy results."
+}

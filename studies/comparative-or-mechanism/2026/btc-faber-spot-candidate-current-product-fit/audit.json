@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-07-31",
+  "research_kind": "COMPARATIVE_OR_MECHANISM",
+  "question": "Can FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2 be faithfully expressed by the Halpha BTCUSDT-PERP one-shot direct-plan contract captured on 2026-07-31 without changing instrument, signal, holding state, costs or exit behavior?",
+  "product_contract_basis": "FROZEN_AT_AUDIT_DATE_NOT_CURRENT_PRODUCT_STATE",
+  "parent_candidate": {
+    "id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2",
+    "conclusion": "SUPPORTS_WITHIN_SCOPE",
+    "claim_limit": "exposed-history support for separately authorized Demo or paper forward validation consideration only",
+    "last_executed_target": {
+      "instant": "2026-06-01T00:01:00Z",
+      "signal_month": "2026-05",
+      "target": "CASH"
+    },
+    "current_signal_known": false
+  },
+  "conclusion": "DOES_NOT_SUPPORT",
+  "product_fit": false,
+  "demo_plan_eligible": false,
+  "mismatches": [
+    {
+      "dimension": "instrument",
+      "candidate": "Binance Spot BTCUSDT",
+      "product": "Binance USD-M BTCUSDT-PERP",
+      "compatible": false
+    },
+    {
+      "dimension": "cash_flows_and_risk",
+      "candidate": "unlevered 1x spot or zero-yield USDT; no funding",
+      "product": "perpetual margin contract with funding, basis and liquidation path",
+      "compatible": false
+    },
+    {
+      "dimension": "position_lifecycle",
+      "candidate": "persistent monthly 1x/0x target; unchanged target does not trade",
+      "product": "one activation owns one entry-to-exit cycle",
+      "compatible": false
+    },
+    {
+      "dimension": "exit",
+      "candidate": "exit only on a later completed-month target change",
+      "product": "automatic take-profit, profit-lock or time exit is mandatory",
+      "compatible": false
+    },
+    {
+      "dimension": "maximum_time_exit",
+      "candidate": "may remain long for multiple calendar months",
+      "product": "time exit is capped at 2592000 seconds (30 days)",
+      "compatible": false
+    },
+    {
+      "dimension": "current_signal",
+      "candidate": "last executed frozen target is cash at 2026-06-01; 2026-07-01 signal intentionally not executed",
+      "product": "no bound current Faber signal identity",
+      "compatible": false
+    }
+  ],
+  "rule_change_allowed": false,
+  "next_decision": "Either separately authorize and qualify a persistent Spot monthly target-position product, or wait for an independently qualified BTCUSDT-PERP one-shot candidate. Do not create a current-product Demo plan from this evidence.",
+  "product_effects": "NONE",
+  "evidence_identities": [
+    {
+      "name": "parent_result",
+      "path": "studies/strategy-candidate/2026/btc-faber-10m-monthly-long-cash-v2/evidence/result.md"
+    },
+    {
+      "name": "parent_preregistration",
+      "path": "studies/strategy-candidate/2026/btc-faber-10m-monthly-long-cash-v2/preregistration.md"
+    }
+  ],
+  "content_digest": "de167be7ebdf0fca060d807f8e3d83af2fd0a29ac5f8a33176f594505ae09474"
+}

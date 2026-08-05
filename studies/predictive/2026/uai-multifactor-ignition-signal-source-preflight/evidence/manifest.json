@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-07-30T05:38:29.783308Z",
+  "instrument": "UAIUSDT",
+  "token_contract_bsc": "0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
+  "event_evidence_status": "EXPOSED_DEVELOPMENT_CASE_RECONSTRUCTION",
+  "entries": [
+    {
+      "name": "binance_5m",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UAIUSDT&interval=5m&limit=1500",
+      "path": "evidence/raw/binance_5m.json",
+      "bytes": 198498,
+      "sha256": "492597e638f3f8d16afc5fa6a3be35d161c69fe321c1225eeeea6e9e6e664ca4"
+    },
+    {
+      "name": "binance_1h",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UAIUSDT&interval=1h&limit=1500",
+      "path": "evidence/raw/binance_1h.json",
+      "bytes": 207857,
+      "sha256": "5756afe59c9d81dfc214772f57ea3877353e5befc9befdfdff40b31256353ef1"
+    },
+    {
+      "name": "binance_4h",
+      "url": "https://fapi.binance.com/fapi/v1/klines?symbol=UAIUSDT&interval=4h&limit=1500",
+      "path": "evidence/raw/binance_4h.json",
+      "bytes": 213783,
+      "sha256": "65781bfef5b763213aeb9e948e74f5d0c80311521f4296d8800dcb3b3314f545"
+    },
+    {
+      "name": "binance_mark_5m",
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=UAIUSDT&interval=5m&limit=1500",
+      "path": "evidence/raw/binance_mark_5m.json",
+      "bytes": 159001,
+      "sha256": "d83a0eb7c2a446a6c421dd240f895fadeaffb94154066ac5b4caa57c7b7080d1"
+    },
+    {
+      "name": "binance_index_5m",
+      "url": "https://fapi.binance.com/fapi/v1/indexPriceKlines?pair=UAIUSDT&interval=5m&limit=1500",
+      "path": "evidence/raw/binance_index_5m.json",
+      "bytes": 159001,
+      "sha256": "01d936c52f01e74922769208bda185d44964e63c45642272db6377a567b91394"
+    },
+    {
+      "name": "binance_ticker",
+      "url": "https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=UAIUSDT",
+      "path": "evidence/raw/binance_ticker.json",
+      "bytes": 378,
+      "sha256": "25bc7ed2c7dddc3a3c5cdb2e4a1558a6cd33dc308966c85ca3e7abd7187738bb"
+    },
+    {
+      "name": "binance_premium",
+      "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=UAIUSDT",
+      "path": "evidence/raw/binance_premium.json",
+      "bytes": 219,
+      "sha256": "4c0269ab6ce8e0fb52bb545cdebb3a2a73a5821df082db352787f5a76b418970"
+    },
+    {
+      "name": "binance_oi_current",
+      "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=UAIUSDT",
+      "path": "evidence/raw/binance_oi_current.json",
+      "bytes": 67,
+      "sha256": "311a7038d2103d39f13f7da995fd8e17de0f1552ffe0115204b6828a6ac5a574"
+    },
+    {
+      "name": "binance_oi_hist",
+      "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=UAIUSDT&period=5m&limit=500",
+      "path": "evidence/raw/binance_oi_hist.json",
+      "bytes": 85668,
+      "sha256": "17fa00ea78ba35427f7ef33093f70e8d3c87a77adb8feaa46d14fb2a05218bec"
+    },
+    {
+      "name": "binance_long_short",
+      "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=UAIUSDT&period=5m&limit=500",
+      "path": "evidence/raw/binance_long_short.json",
+      "bytes": 60001,
+      "sha256": "da3ea479aafda67c154b4e905e134829cec5d7cb2dc2740932d1f757215cf503"
+    },
+    {
+      "name": "binance_taker_ratio",
+      "url": "https://fapi.binance.com/futures/data/takerlongshortRatio?symbol=UAIUSDT&period=5m&limit=500",
+      "path": "evidence/raw/binance_taker_ratio.json",
+      "bytes": 48869,
+      "sha256": "f41efaa83410458feb2ac4c543f01b084860e9d41672ed3f962db435e1d9d839"
+    },
+    {
+      "name": "binance_funding",
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=UAIUSDT&limit=1000",
+      "path": "evidence/raw/binance_funding.json",
+      "bytes": 61001,
+      "sha256": "4c41db70c1b5dafaa5a0c5b173d553cdee3afb2fbf55404c5416cba124693c9a"
+    },
+    {
+      "name": "bitget_spot_5m",
+      "url": "https://api.bitget.com/api/v2/spot/market/candles?symbol=UAIUSDT&granularity=5min&limit=1000",
+      "path": "evidence/raw/bitget_spot_5m.json",
+      "bytes": 95572,
+      "sha256": "ec7b62c992b642ce8c3902c81a618ecf6d1b039cea420352717234590a96c724"
+    },
+    {
+      "name": "bitget_perp_5m",
+      "url": "https://api.bitget.com/api/v2/mix/market/candles?symbol=UAIUSDT&productType=USDT-FUTURES&granularity=5m&limit=1000",
+      "path": "evidence/raw/bitget_perp_5m.json",
+      "bytes": 76109,
+      "sha256": "468a2cbf52fc575e1ee8bbbb5292cfdf979317c64ca09ef72d38f1b1203a4f37"
+    },
+    {
+      "name": "bitget_spot_ticker",
+      "url": "https://api.bitget.com/api/v2/spot/market/tickers?symbol=UAIUSDT",
+      "path": "evidence/raw/bitget_spot_ticker.json",
+      "bytes": 404,
+      "sha256": "0cfc7492a257ed2652ed99eb5027819a01ae957217b89bddf473719d892b4005"
+    },
+    {
+      "name": "bitget_perp_ticker",
+      "url": "https://api.bitget.com/api/v2/mix/market/ticker?symbol=UAIUSDT&productType=USDT-FUTURES",
+      "path": "evidence/raw/bitget_perp_ticker.json",
+      "bytes": 577,
+      "sha256": "aa0227523499dc5105df719c5b3abc7b442a45cc05788be7df5c3cbb19cb8735"
+    },
+    {
+      "name": "bitget_funding",
+      "url": "https://api.bitget.com/api/v2/mix/market/history-fund-rate?symbol=UAIUSDT&productType=USDT-FUTURES&pageSize=100",
+      "path": "evidence/raw/bitget_funding.json",
+      "bytes": 7569,
+      "sha256": "077d0d7c1a4eaad9dee61f18cfa1e8d2d8649c91ca785c03eba2075f306b3ab6"
+    },
+    {
+      "name": "bitget_oi_current",
+      "url": "https://api.bitget.com/api/v2/mix/market/open-interest?symbol=UAIUSDT&productType=USDT-FUTURES",
+      "path": "evidence/raw/bitget_oi_current.json",
+      "bytes": 150,
+      "sha256": "03fa5a96560aa1456082a763deab1a724f51409bfda25b5bb9873a58a907969b"
+    },
+    {
+      "name": "bitget_long_short",
+      "url": "https://api.bitget.com/api/v2/mix/market/account-long-short?symbol=UAIUSDT&productType=USDT-FUTURES&period=1h&limit=100",
+      "path": "evidence/raw/bitget_long_short.json",
+      "bytes": 3450,
+      "sha256": "ce5e828b2d32f3af1b217a0464129f0d4f939e166e6fe9eb85841da58ac535df"
+    },
+    {
+      "name": "dexscreener_pairs",
+      "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0x3e5d4f8aee0d9b3082d5f6da5d6e225d17ba9ea0",
+      "path": "evidence/raw/dexscreener_pairs.json",
+      "bytes": 1624,
+      "sha256": "438fb1a5dff2ce3b86b91cecff88e4035a50c83464c3d7963e7383e782908c8d"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "rpc_url": "https://bsc-dataseed.bnbchain.org",
+  "capture_method": "eth_newFilter + eth_getFilterLogs; transaction/receipt batch replay",
+  "from_block": {
+    "number": 56407313,
+    "hash": "0x1a99fe9244b1068e9ddfa3b8f9cc297b693fa34f75703927f9eeb7061159e493",
+    "timestamp": 1754303523
+  },
+  "to_block": {
+    "number": 56522503,
+    "hash": "0x45040ad8593f162a8891e0617ec2d4f1bd5133b0a54cde2c1aeda1fe3813b93c",
+    "timestamp": 1754389923
+  },
+  "all_myx_transfer_logs_to_recipient": 2435,
+  "all_myx_amount_to_recipient": "7284346.698010755687898112",
+  "published_wallet_unique_transactions": 2239,
+  "published_wallet_success_statuses": [
+    1
+  ],
+  "published_wallet_myx_amount": "6764952.432609381426829824",
+  "published_wallet_wbnb_to_pool": "5141.297166278529829264",
+  "execution_contracts": [
+    "0x8f3930b7594232805dd780dc3b02f02cbf44016a"
+  ],
+  "method_selectors": [
+    "0x4d6d5089"
+  ],
+  "myx_transfer_source_addresses": [
+    "0x6ec31af1bb9a72aacec12e4ded508861b05f4503"
+  ],
+  "wallet_aggregates": [
+    {
+      "wallet": "0x0e1b19fcb76165120ab6fa9bd8be9062849427f1",
+      "transactions": 423,
+      "myx": "1187535.103692852999092160",
+      "wbnb": "755.621662204083826075",
+      "min_block": 56407913,
+      "max_block": 56522192,
+      "min_nonce": 150132,
+      "max_nonce": 150920,
+      "nonce_gaps": 366
+    },
+    {
+      "wallet": "0x52d3d55a9c94282ddf08a0216dd890693ff5fc60",
+      "transactions": 471,
+      "myx": "1383329.919883820085825760",
+      "wbnb": "850.448199605671596870",
+      "min_block": 56407365,
+      "max_block": 56522192,
+      "min_nonce": 150093,
+      "max_nonce": 150934,
+      "nonce_gaps": 371
+    },
+    {
+      "wallet": "0x90b8328962ba55e406fbbd52fda484201f60431b",
+      "transactions": 301,
+      "myx": "931571.727778390022151104",
+      "wbnb": "902.256869610593702258",
+      "min_block": 56409633,
+      "max_block": 56521982,
+      "min_nonce": 165838,
+      "max_nonce": 166506,
+      "nonce_gaps": 368
+    },
+    {
+      "wallet": "0x9e6deda3ed0dd5bc2fcec855726560f4e5ef23cb",
+      "transactions": 302,
+      "myx": "990416.065772881211967904",
+      "wbnb": "893.938518136923952776",
+      "min_block": 56407641,
+      "max_block": 56521946,
+      "min_nonce": 167064,
+      "max_nonce": 167741,
+      "nonce_gaps": 376
+    },
+    {
+      "wallet": "0xcf7d3acab025eb35f958e29423624ca0cb7730c7",
+      "transactions": 425,
+      "myx": "1223556.101530641336097152",
+      "wbnb": "763.932247434144845813",
+      "min_block": 56407481,
+      "max_block": 56522143,
+      "min_nonce": 150147,
+      "max_nonce": 150922,
+      "nonce_gaps": 351
+    },
+    {
+      "wallet": "0xe5ada4ffebdffe51c44389d79d61739d11a0b858",
+      "transactions": 317,
+      "myx": "1048543.513950795771695744",
+      "wbnb": "975.099669287111905472",
+      "min_block": 56407649,
+      "max_block": 56521926,
+      "min_nonce": 164732,
+      "max_nonce": 165407,
+      "nonce_gaps": 359
+    }
+  ],
+  "sample_transaction_hashes": [
+    "0x000c8ce33c1fa30d66cd21ad0be5b6f579b17afc977f8b94af690aa408150e1b",
+    "0x002767fa8e6fad745ba1e39458fda644c1f6abd0309fed67b1e6c187687ccf74",
+    "0x002f04f1bf1358938c0b487dbb890bf3957e4456137e167c6aa2fedb69ffca1f",
+    "0x0095f49fa8af19550d0b41eb24d3518356b9b07253b4f0b601f01a97f1316318",
+    "0x00baf622293da2653b3d1d2f52d91eb5d08add4d36e244b71c31ddae79c5912a",
+    "0x00c3573b9ab6bfdc1e7fb2a52e5d5cc3cffbbd0815e62a2c87baabdb51e02132",
+    "0x00c8af3f0a6de7152eef0ac717b071568aef289d8afff8e0da2472b185d96bb1",
+    "0x00e072a537ee1b991d36b67b0e117d3507c6ada99eb4db9d2b788c33a5323586",
+    "0x00fcff478db53bfd76d19d1f0ccae6c49d5099589a60844d0147933f3eb96f5f",
+    "0x0168c892855144f192c627bf190646ac8fd13a60e6189935db99177ec7411f8f",
+    "0x01a05cc679d530c3ab1f6ed748d7cf1c82dcc494818a91ffc6200985c28cc580",
+    "0x01b8b2519ef1a374b26270f182853fca21cedb2d7a1b911b8be9d6a0f8ff6ba1"
+  ]
+}

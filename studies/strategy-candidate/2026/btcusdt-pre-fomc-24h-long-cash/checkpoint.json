@@ -1,0 +1,1493 @@
+{
+  "allowed_fixes_after_seal": [
+    "download transport, checksum, ZIP-member, timestamp-unit, parsing or source-identity defects without changing source, months, events, timing, costs, statistics or gates",
+    "implementation defects that provably do not alter instruments, events, controls, windows, costs, metrics, thresholds, periods or conclusion mapping"
+  ],
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "candidate_family_id": "RESEARCH_BTCUSDT_PRE_FOMC_T_MINUS_25_TO_1_LONG_USDT_2026",
+  "canonical_digest": "2bf0661047a9e54bee06f1c99db311bcc905b93f3eb3a094aa1f419a6b593aeb",
+  "costs_round_trip_all_in": {
+    "base": "0.0030",
+    "deduction": "subtract exactly once from each event gross simple return; never from non-traded controls",
+    "meaning": "combined two-sided fee, spread and slippage research proxy; not an account fee schedule",
+    "stress": "0.0050"
+  },
+  "created_at": "2026-07-23T00:00:00+08:00",
+  "data_contract": {
+    "archive_name_template": "BTCUSDT-1h-YYYY-MM.zip",
+    "archive_quality": "every exact ZIP and .CHECKSUM must exist, official SHA-256 must match, and ZIP must contain exactly the expected CSV member",
+    "archive_timestamp_quality": "every row timestamp must satisfy the frozen unit rule, belong to the archive UTC month and be strictly increasing and unique; gaps outside the 132 required windows do not by themselves fail the study",
+    "base_url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1h",
+    "checksum_name_template": "BTCUSDT-1h-YYYY-MM.zip.CHECKSUM",
+    "csv_member_template": "BTCUSDT-1h-YYYY-MM.csv",
+    "csv_rows": "no header; exactly 12 comma-separated fields per row; timestamp is field 0 and open is field 1; any header or field-count deviation fails",
+    "development_months": [
+      "2021-01",
+      "2021-02",
+      "2021-03",
+      "2021-04",
+      "2021-05",
+      "2021-06",
+      "2021-07",
+      "2021-08",
+      "2021-09",
+      "2021-10",
+      "2021-11",
+      "2021-12",
+      "2022-01",
+      "2022-02",
+      "2022-03",
+      "2022-04",
+      "2022-05",
+      "2022-06",
+      "2022-07",
+      "2022-08",
+      "2022-09",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02",
+      "2023-03",
+      "2023-04",
+      "2023-05",
+      "2023-06",
+      "2023-07",
+      "2023-08",
+      "2023-09",
+      "2023-10",
+      "2023-11",
+      "2023-12"
+    ],
+    "development_raw_directory": "evidence/development/raw",
+    "evaluation_months": [
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06",
+      "2024-07",
+      "2024-08",
+      "2024-09",
+      "2024-10",
+      "2024-11",
+      "2024-12",
+      "2025-01",
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ],
+    "evaluation_prohibition": "Before development authorization, do not GET, decompress, parse, checksum-verify or otherwise inspect evaluation market content.",
+    "evaluation_raw_directory": "evidence/evaluation/raw",
+    "identity_failure_conclusion": "CANNOT_DETERMINE",
+    "phase_isolation": "development and evaluation have separate raw directories, manifests, structural preflights, pre-result locks, results, replays and gate decisions",
+    "provider": "Binance official public-data",
+    "required_bars_per_window_inclusive": 25,
+    "required_windows_per_event": 3,
+    "sequence": [
+      "seal",
+      "fetch-development",
+      "preflight-development",
+      "lock-development",
+      "analyze-development",
+      "replay-development",
+      "qualify-development",
+      "fetch-evaluation only if development authorized",
+      "preflight-evaluation",
+      "lock-evaluation",
+      "analyze-evaluation",
+      "replay-evaluation",
+      "qualify-evaluation-and-combined"
+    ],
+    "timestamp_rules": {
+      "forbidden": "all other magnitudes, non-integers and non-UTC-hour boundaries",
+      "microseconds": "accept integer magnitude [1000000000000000, 10000000000000000) and require divisibility by 3600000000",
+      "milliseconds": "accept integer magnitude [1000000000000, 10000000000000) and require divisibility by 3600000"
+    },
+    "window_quality": "all 25 T-25h..T-1h opens must be present, unique, strictly increasing and positive; no interpolation, fill, event deletion or adjacent substitute"
+  },
+  "events": [
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-01-20T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-01-20T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-02-03T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-02-03T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20210127",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-01-27T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-01-27T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-03-10T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-03-10T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-03-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-03-24T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20210317",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-03-17T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-03-17T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-04-21T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-04-21T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-05-05T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-05-05T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20210428",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-04-28T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-04-28T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-06-09T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-06-09T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-06-23T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-06-23T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20210616",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-06-16T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-06-16T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-07-21T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-07-21T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-08-04T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-08-04T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20210728",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-07-28T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-07-28T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-09-15T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-09-15T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-09-29T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-09-29T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20210922",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-09-22T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-09-22T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-10-27T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-10-27T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-11-10T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-11-10T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20211103",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-11-03T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-11-03T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2021-12-08T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-12-08T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2021-12-22T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2021-12-22T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20211215",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+      "period_label": "2021",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2021-12-15T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2021-12-15T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-01-19T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-01-19T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-02-02T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-02-02T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20220126",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-01-26T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-01-26T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-03-09T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-03-09T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-03-23T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-03-23T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20220316",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-03-16T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-03-16T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-04-27T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-04-27T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-05-11T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-05-11T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20220504",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-05-04T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-05-04T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-06-08T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-06-08T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-06-22T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-06-22T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20220615",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-06-15T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-06-15T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-07-20T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-07-20T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-08-03T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-08-03T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20220727",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-07-27T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-07-27T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-09-14T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-09-14T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-09-28T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-09-28T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20220921",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-09-21T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-09-21T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-10-26T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-10-26T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-11-09T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-11-09T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20221102",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-11-02T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-11-02T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2022-12-07T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-12-07T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2022-12-21T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2022-12-21T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20221214",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+      "period_label": "2022",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2022-12-14T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2022-12-14T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-01-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-01-25T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-02-08T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-02-08T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20230201",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-02-01T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-02-01T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-03-15T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-03-15T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-03-29T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-03-29T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20230322",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-03-22T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-03-22T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-04-26T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-04-26T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-05-10T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-05-10T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20230503",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-05-03T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-05-03T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-06-07T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-06-07T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-06-21T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-06-21T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20230614",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-06-14T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-06-14T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-07-19T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-07-19T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-08-02T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-08-02T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20230726",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-07-26T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-07-26T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-09-13T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-09-13T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-09-27T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-09-27T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20230920",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-09-20T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-09-20T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-10-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-10-25T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-11-08T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-11-08T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20231101",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-11-01T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-11-01T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2023-12-06T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-12-06T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2023-12-20T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2023-12-20T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20231213",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+      "period_label": "2023",
+      "phase": "development",
+      "scheduled": true,
+      "statement_local_at": "2023-12-13T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2023-12-13T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-01-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-01-24T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-02-07T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-02-07T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20240131",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-01-31T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-01-31T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-03-13T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-03-13T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-03-27T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-03-27T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20240320",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-03-20T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-03-20T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-04-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-04-24T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-05-08T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-05-08T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20240501",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-05-01T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-05-01T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-06-05T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-06-05T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-06-19T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-06-19T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20240612",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-06-12T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-06-12T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-07-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-07-24T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-08-07T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-08-07T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20240731",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-07-31T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-07-31T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-09-11T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-09-11T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-09-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-09-25T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20240918",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-09-18T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-09-18T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-10-31T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-10-31T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-11-14T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-11-14T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20241107",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-11-07T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-11-07T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2024-12-11T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-12-11T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2024-12-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2024-12-25T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20241218",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+      "period_label": "2024",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2024-12-18T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2024-12-18T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-01-22T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-01-22T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-02-05T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-02-05T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20250129",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-01-29T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-01-29T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-03-12T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-03-12T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-03-26T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-03-26T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20250319",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-03-19T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-03-19T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-04-30T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-04-30T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-05-14T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-05-14T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20250507",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-05-07T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-05-07T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-06-11T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-06-11T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-06-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-06-25T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20250618",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-06-18T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-06-18T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-07-23T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-07-23T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-08-06T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-08-06T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20250730",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-07-30T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-07-30T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-09-10T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-09-10T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-09-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-09-24T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20250917",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-09-17T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-09-17T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-10-22T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-10-22T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-11-05T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-11-05T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20251029",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-10-29T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-10-29T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2025-12-03T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-12-03T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2025-12-17T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2025-12-17T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20251210",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+      "period_label": "2025",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2025-12-10T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2025-12-10T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2026-01-21T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-01-21T19:00:00Z",
+          "utc_offset": "-05:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2026-02-04T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-02-04T19:00:00Z",
+          "utc_offset": "-05:00"
+        }
+      ],
+      "event_id": "FOMC_20260128",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "period_label": "2026H1",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2026-01-28T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2026-01-28T19:00:00Z",
+      "statement_utc_offset": "-05:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2026-03-11T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-03-11T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2026-03-25T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-03-25T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20260318",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "period_label": "2026H1",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2026-03-18T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2026-03-18T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2026-04-22T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-04-22T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2026-05-06T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-05-06T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20260429",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "period_label": "2026H1",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2026-04-29T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2026-04-29T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    },
+    {
+      "controls": [
+        {
+          "kind": "minus_7_local_calendar_days",
+          "local_at": "2026-06-10T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-06-10T18:00:00Z",
+          "utc_offset": "-04:00"
+        },
+        {
+          "kind": "plus_7_local_calendar_days",
+          "local_at": "2026-06-24T14:00:00",
+          "timezone": "America/New_York",
+          "utc": "2026-06-24T18:00:00Z",
+          "utc_offset": "-04:00"
+        }
+      ],
+      "event_id": "FOMC_20260617",
+      "official_statement_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "period_label": "2026H1",
+      "phase": "evaluation",
+      "scheduled": true,
+      "statement_local_at": "2026-06-17T14:00:00",
+      "statement_timezone": "America/New_York",
+      "statement_utc": "2026-06-17T18:00:00Z",
+      "statement_utc_offset": "-04:00"
+    }
+  ],
+  "external_anchor_boundary": "Pyo and Lee (2020) used CryptoCompare daily returns and a prior-calendar-day dummy. T-25h through T-1h on Binance is a pre-outcome Halpha operationalization, not an exact replication. Yang and Wang (2026) support scheduled post-statement absolute-return and volume risk plus matched-week controls, not pre-statement directional profit.",
+  "forbidden_after_seal": [
+    "alternative event windows, entry or exit hours",
+    "event-subtype, policy, market-regime or predictor filters",
+    "alternative venues, instruments, cost tiers or controls",
+    "reading evaluation before development authorization",
+    "threshold, statistic, PRNG, seed, draw-count, period or gate relaxation",
+    "generic diagnostics or result-driven explanation before the primary gate decision"
+  ],
+  "framework": "Python standard library only; Decimal calculations; deterministic staged acquisition, parsing, event simulation, sign-flip evaluation and independent replay; no new third-party dependency or test file",
+  "gates": {
+    "combined_consistency": {
+      "base_positive_event_fraction_min_inclusive": "0.55",
+      "full_year_labels": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "interpretation": "consistency gate reusing both phases, not an independent confirmation sample",
+      "mean_base_matched_excess_min_inclusive": "0.0020",
+      "nonnegative_full_years_min": 4,
+      "positive_set_must_be_nonempty": true,
+      "positive_stress_contribution_max_inclusive": "0.35",
+      "required_events": 44,
+      "required_windows": 132,
+      "sign_flip_p_max_inclusive": "0.10",
+      "stress_compounded_return_min_exclusive": "0",
+      "stress_exit_equity_mdd_min_inclusive": "-0.15"
+    },
+    "conclusion_mapping": {
+      "economic_failure": "DOES_NOT_SUPPORT and stop; no later phase or rescue.",
+      "identity_or_completeness_failure": "CANNOT_DETERMINE and stop; never impute or drop an event.",
+      "supports": "SUPPORTS_WITHIN_SCOPE only if development, evaluation, combined consistency, source identity and independent replay all pass unchanged."
+    },
+    "development": {
+      "base_positive_event_fraction_min_inclusive": "0.55",
+      "mean_base_matched_excess_min_inclusive": "0.0020",
+      "nonnegative_periods_min": 2,
+      "period_labels": [
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "positive_set_must_be_nonempty": true,
+      "positive_stress_contribution_max_inclusive": "0.35",
+      "required_events": 24,
+      "required_windows": 72,
+      "sign_flip_p_max_inclusive": "0.10",
+      "stress_compounded_return_min_exclusive": "0",
+      "stress_exit_equity_mdd_min_inclusive": "-0.15"
+    },
+    "evaluation": {
+      "base_positive_event_fraction_min_inclusive": "0.55",
+      "mean_base_matched_excess_min_inclusive": "0.0020",
+      "nonnegative_periods_min": 2,
+      "period_labels": [
+        "2024",
+        "2025",
+        "2026H1"
+      ],
+      "positive_set_must_be_nonempty": true,
+      "positive_stress_contribution_max_inclusive": "0.35",
+      "required_events": 20,
+      "required_windows": 60,
+      "sign_flip_p_max_inclusive": "0.10",
+      "stress_compounded_return_min_exclusive": "0",
+      "stress_exit_equity_mdd_min_inclusive": "-0.15"
+    },
+    "rationale": {
+      "concentration": "35% limits dependence on one positive event.",
+      "drawdown": "-15% limits an exit-marked small event sleeve; it is not intrahold risk.",
+      "hit_rate": "55% requires breadth beyond a small minority of events.",
+      "mean_excess": "20bp retains a minimum abnormal margin after the 30bp all-in event cost and matched-week BTC drift.",
+      "p_value": "10% is an exploratory small-sample screen, not 5% confirmatory proof."
+    }
+  },
+  "instrument": {
+    "active_asset": "BTC",
+    "bar": "official Binance public-data monthly 1h UTC kline",
+    "inactive_asset": "USDT",
+    "inactive_return_assumption": "0",
+    "market": "Spot",
+    "symbol": "BTCUSDT",
+    "unmodeled_risks": [
+      "USDT depeg",
+      "Binance custody or freeze",
+      "deposit and withdrawal",
+      "tax",
+      "opportunity cost"
+    ],
+    "venue": "Binance"
+  },
+  "known_exposure": "BTC history through 2026H1 and these events have been viewed in external and other Halpha research. Exact event-window returns are locally unread before this freeze, but evaluation is only a sequential locally unread queue. Genuine independent evidence begins after sealed_at_utc.",
+  "post_gate_diagnostics": {
+    "allowed_once": [
+      "20bp all-in event-cost sensitivity",
+      "event gross return and the two matched control gross returns",
+      "event and declared-period positive contribution detail"
+    ],
+    "cannot_change_candidate_or_gate": true,
+    "forbidden": [
+      "last pre-statement hour",
+      "statement hour or post-statement return",
+      "policy direction, SEP, press conference, chair, weekday, trend, volatility or bull-bear labels",
+      "any unspecified diagnostic"
+    ],
+    "ordering": "only after the applicable gate decision is durably written and bound to result and replay digests",
+    "permanently_exposed": true
+  },
+  "primary_claim": "The externally inspired but Halpha-operationalized pre-statement window clears fixed statistical, cost, breadth, exit-equity drawdown and concentration gates in sequential locally unread cohorts and therefore merits separately authorized paper/Demo forward execution validation only as a small event sleeve.",
+  "product_effects": "NONE; no product runtime, Demo, database, credential, account, capital or order effects",
+  "question": "Does a fixed Binance Spot BTCUSDT position held only from 25 hours to 1 hour before each scheduled FOMC statement produce positive New-York-local matched-week excess return after 30bp base and 50bp stress round-trip all-in cost proxies in both 2021-2023 and 2024-2026H1?",
+  "randomization": {
+    "draws": 200000,
+    "exceedance": "randomized mean >= observed mean, ties included",
+    "input": "fixed per-event d_i vector",
+    "name": "conditional paired sign-flip",
+    "null_interpretation": "conditional sign-exchangeability / approximate symmetry around zero; not random assignment of event dates",
+    "p_gate": "0.10",
+    "p_value": "(1 + exceedances) / (1 + draws)",
+    "precision": "compute gates from unrounded Decimal values; persist canonical decimal strings only after decisions",
+    "prng": "Python standard-library random.Random MT19937 using getrandbits(1)",
+    "python_identity": "record exact implementation and major.minor.micro version in each pre-result lock",
+    "reset": "new Random(seed) instance separately for development, evaluation and combined",
+    "seed": 20260723,
+    "sign_stream_identity": "record SHA-256 of the complete packed sign bit stream for each vector length in pre-result lock before outcome calculation",
+    "signs": "each d_i independently multiplied by -1 or +1 with probability 0.5; zero remains zero",
+    "statistic": "unrounded arithmetic mean(d_i)"
+  },
+  "replay_contract": {
+    "comparison_fields": [
+      "source identities",
+      "all event rows",
+      "all unrounded canonical metric strings",
+      "every gate boolean",
+      "overall conclusion"
+    ],
+    "independence": "separate CSV parsing and event-return implementation from main path; same frozen source bytes and PRNG contract",
+    "tolerance": "exact canonical equality; no numeric tolerance because Decimal arithmetic and canonical strings are required"
+  },
+  "research_type": "STRATEGY_CANDIDATE",
+  "return_contract": {
+    "base_event_net": "event_gross - 0.0030",
+    "drawdown": "maximum drawdown of the event-exit equity sequence including initial equity 1 as the first high-water mark; no intrahold marking",
+    "gross": "open(T-1h) / open(T-25h) - 1",
+    "matched_control_gross": "arithmetic mean of the minus-7-local-day and plus-7-local-day control gross returns",
+    "paired_difference": "d_i = base_event_net_i - matched_control_gross_i",
+    "period_return": "compound stress event net returns within each declared period label in ascending event order",
+    "phase_equity": "start at 1 and compound (1 + event_net_i) in ascending statement_utc order; equity changes only at event exits",
+    "positive_concentration": "maximum positive contribution divided by sum of positive contributions; empty positive set fails and one positive event equals 1",
+    "positive_contribution": "unscaled simple stress event net return strictly greater than zero",
+    "stress_event_net": "event_gross - 0.0050"
+  },
+  "schema_version": 2,
+  "seal_contract": {
+    "requirement": "seal must reject any raw, manifest, preflight, lock, result, replay, gate, diagnostic or result-note artifact; then record sealed_at_utc, checkpoint canonical digest, exact checkpoint SHA-256, semantic file SHA-256 values, code identity and environment identity before any market GET",
+    "semantic_files": [
+      "README.md",
+      "sources.md",
+      "preregistration.md",
+      "study.py"
+    ],
+    "sidecar": "seal.json"
+  },
+  "sealed_at_utc": "2026-07-23T12:38:00Z",
+  "signal_and_execution": {
+    "control_usage": "gross-return comparison only; controls are not traded",
+    "controls": "For each event, move -7 and +7 days on the America/New_York local calendar while retaining 14:00, then resolve each UTC offset; UTC +/-168h is forbidden.",
+    "entry": "hourly kline open at T-25h",
+    "event_time": "official scheduled FOMC statement at 14:00 America/New_York, explicitly mapped per event",
+    "execution_proxy": "The 1h kline open is the first-trade price proxy for the hour and is not a guaranteed executable market-order price.",
+    "exit": "hourly kline open at T-1h",
+    "holding_hours": 24,
+    "position": "100% BTC spot during event windows; 100% USDT otherwise; no leverage, shorting, pyramiding or overlapping event positions",
+    "release_buffer_hours": 1
+  },
+  "status": "SEALED_BEFORE_OUTCOME_READ"
+}

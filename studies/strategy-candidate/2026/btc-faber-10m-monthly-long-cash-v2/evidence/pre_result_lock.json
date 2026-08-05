@@ -1,0 +1,51 @@
+{
+  "artifact": "pre_result_lock",
+  "candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V2",
+  "canonical_digest": "71b6b2e375f2c795e4536849ff84256412eb08b3a0d10f8dd3f5a949405fedf1",
+  "configuration": {
+    "checkpoint_canonical_digest": "f2378d2818162159cb8ff662362edf973fb8a4dae46d614e26533abf6dc9d4d2",
+    "costs": {
+      "base": "0.0015",
+      "stress": "0.0030"
+    },
+    "periods": {
+      "context_1": [
+        "2018-07-01T00:01:00Z",
+        "2021-07-01T00:01:00Z"
+      ],
+      "context_2": [
+        "2021-07-01T00:01:00Z",
+        "2024-07-01T00:01:00Z"
+      ],
+      "context_3": [
+        "2024-07-01T00:01:00Z",
+        "2026-07-01T00:01:00Z"
+      ],
+      "full": [
+        "2018-07-01T00:01:00Z",
+        "2026-07-01T00:01:00Z"
+      ]
+    },
+    "reporting_quantum": "1E-18",
+    "sample_sufficiency": {
+      "context_1": 1,
+      "context_2": 1,
+      "context_3": 1,
+      "full": 4
+    },
+    "semantic_digest": "6122a5cac93570b08303b9225bf3b1344727b1285c5f637356f1dffcc22c6107",
+    "source_contract_digest": "f85f0160404305d4039415c3d1af364690a9c284c814051bba0782b0b2ce7550"
+  },
+  "configuration_digest": "47b98ee72e967ced16426baa3022d28760bb39725ffeb8b4246302cbde96f317",
+  "created_at_utc": "2026-07-24T04:02:04.104347Z",
+  "market_data_used_for_integrity_only": true,
+  "outcomes_computed": false,
+  "pre_result_review_digest": "3a57877689eba5f3b6f87d0ae7711d423b32688fdb3ea4e3c38a6eaae90a83e3",
+  "preflight_digest": "6ffe872adbfde32e8421ebafe608086b44b5d9af6d746c393045b678982b22b8",
+  "seal_canonical_digest": "545ecc3ed202e57fa05ce00eba2fead007342ccc4921bafa02fe51a7f9451d41",
+  "semantic_digest": "6122a5cac93570b08303b9225bf3b1344727b1285c5f637356f1dffcc22c6107",
+  "signals_computed": false,
+  "source_binding_digest": "c5684b484a8815b77c696428d860c040450a78894e47f43c3f0b91fa74693863",
+  "source_identity": "41fa0e2f390f90ad32058258ec9f51f2c691a4c424756b7517361742ddcaff58",
+  "source_manifest_digest": "ce52b8d7b77f2e6f40d59d128117d0085cf95a4d0f67e465992ed1320a5fce36"
+}

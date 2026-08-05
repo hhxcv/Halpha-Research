@@ -1,0 +1,16 @@
+{
+  "checkpoint_content_digest": "ecd91340a8ee4f245093c7562b0dceceaca7b3fc7ecd9f74090d4c7700fcbcbd",
+  "checkpoint_sha256": "534cf8259946fbd0a02c5cdcd98a09573ef31a7e2121662130ee7dd17fd0fd19",
+  "content_digest": "3609d50142c296c7a62f8a64332694a6fa7f7e78fafbeb47f3a7a2f7f9f6ea15",
+  "generated_at_utc": "2026-07-23T00:59:44Z",
+  "manifest_content_digest": "38bbe46a23f9d772f4018722bce8da815641599829165a5c0a9a6b58fd99e97f",
+  "manifest_sha256": "bf90d6b0cfc22b98581ab9eb416a0c836cb2c84bfe00270057a74d9891e502eb",
+  "phase": "development",
+  "preflight_content_digest": "259af116ddfd46c785ed48c921e4532430e49eb98477763c8a7790bdac1b1ccb",
+  "preflight_sha256": "719ffb26431fb173cdbfb6472da5910af11442ba24d1878e1b09200e5765ef29",
+  "prior_phase_bundle": null,
+  "rule_state": "FROZEN_BEFORE_TARGET_RETURN_COMPUTATION",
+  "schema_version": 1,
+  "source_identity_digest": "8ffed9f77c56f887bf4ff62b3cc956eb2335dfc8a09f8414e1b62e644954ecb0",
+  "study_sha256": "8506e62b1d4a92247b0af276236b31c514b301f42ec83c1a3ad3b62f71c26cd6"
+}

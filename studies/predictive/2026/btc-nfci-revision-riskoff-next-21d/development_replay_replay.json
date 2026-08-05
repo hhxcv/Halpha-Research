@@ -1,0 +1,179 @@
+{
+  "bootstrap_beta_x": {
+    "block_rows": 4,
+    "distribution_digest": "fb68498030217441de0713f8e1def64480f8d868482076c5a2c559586e3fa7be",
+    "draws": 5000,
+    "maximum": 0.09919316640837456,
+    "mean": 0.019262695785051007,
+    "method": "joint circular moving-block bootstrap of complete rows separately within fixed eras",
+    "minimum": -0.07292530187134855,
+    "percentile_5": -0.018658380141506014,
+    "percentile_50": 0.019450736029814533,
+    "percentile_95": 0.056141892280160983,
+    "seed": 20260723,
+    "standard_deviation": 0.0228020189941265
+  },
+  "checkpoint_content_digest": "d6a3277719b70a16038ca937672c2f584c14fe8754ef52288e7594b46366c856",
+  "checkpoint_sha256": "85601746fc29d0bc0ab03db6df4ea9a05dedcdbdda09b23350d5910f69fa733d",
+  "claim_scope": "historical predictive association screen; not causal, executable PnL, Demo, or live authorization",
+  "content_digest": "194244112e61d7285948c7acaf924cdfdc76527d1273d871116310b02b1ed81b",
+  "diagnostic_log_return_model_non_decision": {
+    "coefficients": {
+      "btc_mom21": 0.025292670297416872,
+      "const": -0.13887355768626203,
+      "current_level": -0.10488029703439146,
+      "log_vix": 0.03143313365826092,
+      "vix_delta5": -0.09235722850921857,
+      "x": 0.025177258285370513
+    },
+    "nobs": 144,
+    "outcome": "log_R21",
+    "pvalues_hac3": {
+      "btc_mom21": 0.7958791183663074,
+      "const": 0.5907180767012872,
+      "current_level": 0.3900868056289176,
+      "log_vix": 0.6955246218571218,
+      "vix_delta5": 0.39820935272473823,
+      "x": 0.27920325235973786
+    },
+    "rank": 6,
+    "rsquared": 0.0189645256194505,
+    "standard_errors_hac3": {
+      "btc_mom21": 0.09777441581740376,
+      "const": 0.25822733171775086,
+      "current_level": 0.1220304643086291,
+      "log_vix": 0.08031588237839557,
+      "vix_delta5": 0.10932132080537861,
+      "x": 0.023266800335599472
+    },
+    "t_hac3": {
+      "btc_mom21": 0.258683931639659,
+      "const": -0.53779573510853,
+      "current_level": -0.859459952304509,
+      "log_vix": 0.39136883923118326,
+      "vix_delta5": -0.8448235699021539,
+      "x": 1.0821109014653782
+    }
+  },
+  "evidence_design": "SEQUENTIAL_REPLAY_NOT_UNTOUCHED_HOLDOUT",
+  "generated_at_utc": "2026-07-23T03:26:56Z",
+  "manifest_content_digest": "17df06c6e02e3969410197796c1e48112eb0cd7be5639e0ce7f81529edd922e1",
+  "manifest_sha256": "58f38db485849457d622b863e6dd7aded164dd089caf84f5deb8c19cb138985b",
+  "observations_digest": "a105ca0123b2016f85295addddbba39cfcc4427d4d592dd496c7f4cc5fbf56de",
+  "phase": "development_replay",
+  "pre_result_lock_content_digest": "5016f2c8c356b934bcb166a0ba50b8261eab419da4aa899c00c2ccb90ca6d8d9",
+  "pre_result_lock_sha256": "94495157d9f546bfde040d121bcdf654d22e28159a7113787358ca37aeb595f7",
+  "predictor_id": "RESEARCH_BTC_NFCI_REALTIME_REVISION_NEXT21D_2026",
+  "preflight_content_digest": "dbe01c1c75767e065844049b87dfe6f5a7a7c50de721aae8a0e0bce39d9ab59b",
+  "preflight_sha256": "3830536da7f036997a9b55e2e62de4b33b20d566304350e5cb51f06d8db1e295",
+  "primary_simple_return_model": {
+    "coefficients": {
+      "btc_mom21": -0.002234456749399082,
+      "const": -0.2186577040879718,
+      "current_level": -0.13889019853957474,
+      "log_vix": 0.057488247979975954,
+      "vix_delta5": -0.10339906259008663,
+      "x": 0.02126227175054119
+    },
+    "nobs": 144,
+    "outcome": "R21",
+    "pvalues_hac3": {
+      "btc_mom21": 0.9836629484007368,
+      "const": 0.4471680058056594,
+      "current_level": 0.2924476667480369,
+      "log_vix": 0.5140004790865326,
+      "vix_delta5": 0.38688809673957913,
+      "x": 0.3428236189685906
+    },
+    "rank": 6,
+    "rsquared": 0.023515822046862866,
+    "standard_errors_hac3": {
+      "btc_mom21": 0.10912091129474882,
+      "const": 0.287652680732575,
+      "current_level": 0.13192868150849724,
+      "log_vix": 0.08808822499203092,
+      "vix_delta5": 0.11949855500174184,
+      "x": 0.02241434846643713
+    },
+    "t_hac3": {
+      "btc_mom21": -0.02047688864477628,
+      "const": -0.7601448508357672,
+      "current_level": -1.0527672751025645,
+      "log_vix": 0.6526212553968109,
+      "vix_delta5": -0.8652745850238898,
+      "x": 0.9486009277663797
+    }
+  },
+  "prior_phase_bundle": null,
+  "product_effects": "NONE",
+  "research_kind": "PREDICTIVE",
+  "robustness": {
+    "each_fixed_era": {
+      "2021": {
+        "beta_x": 0.017433368105583828,
+        "nobs": 49,
+        "reason": null,
+        "status": "COMPLETE"
+      },
+      "2022_to_etf": {
+        "beta_x": 0.019775575469860286,
+        "nobs": 95,
+        "reason": null,
+        "status": "COMPLETE"
+      }
+    },
+    "leave_one_action_year_out": {
+      "2021": {
+        "beta_x": 0.019775575469860286,
+        "nobs": 95,
+        "reason": null,
+        "status": "COMPLETE"
+      },
+      "2022": {
+        "beta_x": -0.004576261721074527,
+        "nobs": 95,
+        "reason": null,
+        "status": "COMPLETE"
+      },
+      "2023": {
+        "beta_x": 0.01633670279970388,
+        "nobs": 98,
+        "reason": null,
+        "status": "COMPLETE"
+      }
+    },
+    "max_abs_revision_dependency_block": {
+      "beta_x": 0.026178469004828148,
+      "nobs": 140,
+      "pivotal_action": "2022-07-21",
+      "pivotal_release": "2022-07-20",
+      "reason": null,
+      "removed_rows": 4,
+      "selection_rule": "earliest row tied for maximum absolute raw revision; remove overlapping half-open target intervals",
+      "status": "COMPLETE"
+    }
+  },
+  "sample": {
+    "eligible_rows": 144,
+    "era_counts": {
+      "2021": 49,
+      "2022_to_etf": 95
+    },
+    "exclusions": {
+      "baseline": 1,
+      "invalid_T": 0,
+      "invalid_release_weekday": 0,
+      "listed_vintage_gap": 1,
+      "missing_adjacent_revision": 0,
+      "missing_btc_control": 0,
+      "phase_or_era_boundary": 2,
+      "technical_change": 6,
+      "vix_unavailable": 0
+    },
+    "first_action": "2021-01-07",
+    "last_action": "2023-12-21"
+  },
+  "schema_version": 1,
+  "source_identity_digest": "fb43c1eddf081491112ec1e7dad7d81401e6eb6945ec583fcc46c46936c86dd0",
+  "study_sha256": "6854afc90e652a6557b94cd0757ed1e67e456c76bf8388299213a68bd940c23a"
+}

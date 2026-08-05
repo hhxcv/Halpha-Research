@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "opened_at": "2026-07-24T00:00:00+08:00",
+  "research_kind": "PREDICTIVE",
+  "question_id": "BTC_DVOL_INCREMENTAL_NEXT_30D_REALIZED_VARIANCE_BINANCE_TRANSFER_V1",
+  "question": "At each Monday 00:05 UTC origin, does conservatively available Deribit BTC DVOL add at least 5% out-of-sample QLIKE skill to a fixed HAR-RV baseline for the 30 complete UTC days beginning on the next day when realized variance is built from checksum-pinned Binance Spot BTCUSDT hourly closes?",
+  "source_transfer_only": {
+    "parent_question_id": "BTC_DVOL_INCREMENTAL_NEXT_30D_REALIZED_VARIANCE_V1",
+    "parent_stop_reason": "COINBASE_HOURLY_GRID_MISSING_13_ROWS_BEFORE_ANY_NUMERIC_OUTCOME",
+    "changed_field": "price_provider_only",
+    "unchanged": [
+      "dvol_source_and_bytes",
+      "hourly_return_and_variance_formula",
+      "origin_clock",
+      "target_horizon",
+      "training_window",
+      "models_and_scaling",
+      "losses",
+      "bootstrap",
+      "chronological_thirds",
+      "delete_year_check",
+      "all_prediction_gates"
+    ]
+  },
+  "data": {
+    "dvol_provider": "BOUND_PARENT_DERIBIT_RAW_PAGES",
+    "dvol_first_hour": "2021-04-01T00:00:00Z",
+    "dvol_last_hour": "2026-07-21T23:00:00Z",
+    "dvol_resolution_seconds": 3600,
+    "price_provider": "Binance official public-data Spot BTCUSDT archives",
+    "price_symbol": "BTCUSDT",
+    "price_interval": "1h",
+    "price_first_hour_including_return_lag": "2021-03-31T23:00:00Z",
+    "price_last_hour": "2026-07-21T23:00:00Z",
+    "monthly_archives": "2021-03_through_2026-06_inclusive",
+    "daily_archives": "2026-07-01_through_2026-07-21_inclusive",
+    "expected_archive_count": 85,
+    "missing_policy": "STOP_NO_FILL_NO_SOURCE_SUBSTITUTION",
+    "vintage_semantics": "CURRENT_VINTAGE_SEQUENTIAL_SOURCE_TRANSFER",
+    "external_cache": "${HALPHA_RESEARCH_DATA_ROOT}/btc-dvol-next-30d-realized-variance-binance-source-transfer/2026-07-24-v1"
+  },
+  "availability": {
+    "dvol_hour_label_available_minutes_after_bucket_end": 5,
+    "price_hour_label_available_minutes_after_bucket_end": 5,
+    "origin": "MONDAY_00_05_UTC",
+    "feature_day": "PRECEDING_SUNDAY",
+    "training_label_maturity": "FEATURE_DATE_PLUS_31_STRICTLY_BEFORE_ORIGIN_DATE"
+  },
+  "features": {
+    "daily_variance": "sum_24_hourly_log_returns_squared",
+    "annualization_days": 365,
+    "har_columns": [
+      "log_rv_1d",
+      "log_rv_7d",
+      "log_rv_30d"
+    ],
+    "candidate_column": "2_times_log_raw_dvol_close_at_23_utc",
+    "dvol_unit_multiplier": "NONE_SCALE_ABSORBED_BY_INTERCEPT"
+  },
+  "target": {
+    "formula": "365_over_30_times_sum_raw_hourly_variance_over_feature_day_plus_2_through_plus_31",
+    "horizon_complete_utc_days": 30,
+    "first_target_day_relative_to_monday_origin": 1,
+    "last_target_day_relative_to_monday_origin": 30,
+    "model_target": "natural_log_annualized_variance"
+  },
+  "model": {
+    "evaluation_origins": "mondays_at_00_05_utc_with_complete_target",
+    "training_rows": 730,
+    "models": {
+      "LOG_HISTORY": [],
+      "DVOL_ONLY": [
+        "dvol_log_variance"
+      ],
+      "HAR_RV": [
+        "log_rv_1d",
+        "log_rv_7d",
+        "log_rv_30d"
+      ],
+      "HAR_RV_DVOL": [
+        "log_rv_1d",
+        "log_rv_7d",
+        "log_rv_30d",
+        "dvol_log_variance"
+      ]
+    },
+    "implementation": "bound_parent_numpy_linalg_lstsq_with_intercept",
+    "scaling": "per_origin_training_median_and_iqr_fail_if_nonpositive",
+    "variance_back_transform": "direct_exp_no_smearing_no_clipping",
+    "hyperparameter_search_count": 0
+  },
+  "evaluation": {
+    "primary_metric": "QLIKE",
+    "auxiliary_metric": "LOG_MSE",
+    "primary_comparison": "HAR_RV_DVOL_vs_HAR_RV",
+    "chronological_eras": "numpy_array_split_three_equal_ordered_parts",
+    "bootstrap": {
+      "type": "paired_noncircular_moving_block",
+      "block_length_weekly_origins": [
+        8,
+        13
+      ],
+      "repetitions": 5000,
+      "base_seed": 2718,
+      "seed_rule": "base_seed_plus_block_length"
+    },
+    "delete_period": "each_complete_calendar_year_without_refit"
+  },
+  "gate": {
+    "min_paired_origins": 150,
+    "min_origins_per_chronological_third": 45,
+    "min_primary_qlike_skill": 0.05,
+    "log_mse_skill_strictly_positive": true,
+    "candidate_beats_dvol_only_qlike": true,
+    "candidate_beats_log_history_qlike": true,
+    "all_chronological_third_skills_strictly_positive": true,
+    "all_bootstrap_skill_q05_strictly_positive": true,
+    "min_complete_delete_years": 2,
+    "min_delete_year_skill": 0.0,
+    "main_replay_core_digest_equal": true
+  },
+  "bound_parent": {
+    "study_sha256": "4269fc7cb26341ca43bef65946585c782550eb9208da50a153b3e4965e1f6ac1",
+    "checkpoint_sha256": "8b2d07be64b544c0c8aaded8440f1fbbe304fddc11dfd59bd523f7d571028c9b",
+    "checkpoint_canonical_digest": "1650d19a5bdd723ae27757b0d52e1839bedde753373c9203c40b2d1fa65724e6",
+    "manifest_sha256": "6e06c07b04150db5ad1583e07400071d115ab9b286335d3ac3d09a4ffbb602ab",
+    "manifest_canonical_digest": "46e9de2dc16d9434bf9d8729b59060ef4ad7274df15903fbf5e4c5196aff35db",
+    "preflight_sha256": "65281dba1f4d908405afebfb62dfaabf72c6adaa46c89d7282c5d83ca40c01bb",
+    "preflight_canonical_digest": "219381bfbee7a42a1fec81c673f37ff3966ff5cc7803c9f8e684a2521763ca5e"
+  },
+  "known_exposure": "BTC history and the parent source structure have been viewed, but no parent hourly returns, realized variance targets, forecasts, losses or model results were computed. This is current-vintage sequential source transfer, not untouched OOS.",
+  "failure_policy": "ANY_GATE_FAILURE_IS_DOES_NOT_SUPPORT_STOP_WITH_NO_RESCUE_VARIATION",
+  "claim_boundary": {
+    "supports_at_most": "incremental_next_30d_realized_variance_prediction_on_binance_source_transfer",
+    "does_not_support": [
+      "return_direction_or_alpha",
+      "cycle_top_or_bottom",
+      "valuation_range",
+      "variance_risk_premium_strategy",
+      "position_or_portfolio_rule",
+      "demo_or_live_trading",
+      "capital_or_order_action"
+    ]
+  },
+  "product_baseline": {
+    "git_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+    "product_effects": "NONE"
+  }
+}

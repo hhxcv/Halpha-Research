@@ -1,0 +1,81 @@
+{
+  "candidate_id": "BTC_CORE_CLTV_BASE_30D_OKX_REWARD_TO_BTC_V1",
+  "candidate_increment": 0,
+  "decision": "PASS_TO_G2_OFFICIAL_SCHEMA_REVIEW",
+  "gate": "G1_CURRENT_INSTRUMENTS_ONLY",
+  "historical_outcomes_opened": false,
+  "instruments": {
+    "BTC-USDT": {
+      "all_checks_pass": true,
+      "checks": {
+        "api_code_zero": true,
+        "base_matches": true,
+        "exactly_one_row": true,
+        "instrument_id_matches": true,
+        "listing_time_present": true,
+        "live": true,
+        "positive_lot": true,
+        "positive_minimum": true,
+        "positive_tick": true,
+        "quote_usdt": true,
+        "spot": true
+      },
+      "fields": {
+        "baseCcy": "BTC",
+        "instId": "BTC-USDT",
+        "instType": "SPOT",
+        "listTime": "1611907686000",
+        "listTimeUtc": "2021-01-29T08:08:06+00:00",
+        "lotSz": "0.00000001",
+        "minSz": "0.00001",
+        "quoteCcy": "USDT",
+        "state": "live",
+        "tickSz": "0.1"
+      },
+      "filename": "okx-btc-usdt-instrument.json",
+      "sha256": "322fbe759fa034eaab5102bc8491f245ee14d965b49415f0966e75e0f1b57268"
+    },
+    "CORE-USDT": {
+      "all_checks_pass": true,
+      "checks": {
+        "api_code_zero": true,
+        "base_matches": true,
+        "exactly_one_row": true,
+        "instrument_id_matches": true,
+        "listing_time_present": true,
+        "live": true,
+        "positive_lot": true,
+        "positive_minimum": true,
+        "positive_tick": true,
+        "quote_usdt": true,
+        "spot": true
+      },
+      "fields": {
+        "baseCcy": "CORE",
+        "instId": "CORE-USDT",
+        "instType": "SPOT",
+        "listTime": "1675836683000",
+        "listTimeUtc": "2023-02-08T06:11:23+00:00",
+        "lotSz": "0.01",
+        "minSz": "10",
+        "quoteCcy": "USDT",
+        "state": "live",
+        "tickSz": "0.00001"
+      },
+      "filename": "okx-core-usdt-instrument.json",
+      "sha256": "a3f903d84bed8efb665ae48e22a34ecbbd57ac890e263995ceb16f36c57b8284"
+    }
+  },
+  "interpretation_limit": "Current live metadata does not establish historical listing, liquidity, fees, deposit/withdrawal availability, or returns.",
+  "manifest_checks": {
+    "account_or_auth_closed": true,
+    "all_http_200": true,
+    "current_instruments_only": true,
+    "historical_price_closed": true,
+    "historical_reward_closed": true,
+    "ticker_or_book_closed": true,
+    "two_entries": true,
+    "wallet_or_fund_closed": true
+  },
+  "manifest_sha256": "c7739de26c560c55585441ccff9606b9ce4393d4910e6b67312c84dc7aa501e5"
+}

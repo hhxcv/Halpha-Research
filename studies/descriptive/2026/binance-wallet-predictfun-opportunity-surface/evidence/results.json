@@ -1,0 +1,236 @@
+{
+  "acquired_at_utc": "2026-07-27T06:32:32Z",
+  "by_category": {
+    "crypto": {
+      "cards_below_10000_usd_total_volume": 8,
+      "cards_below_1000_usd_total_volume": 6,
+      "cards_with_active_rewards": 16,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 10802.76,
+      "neg_risk_cards": 1,
+      "p25_card_volume_usd": 91.44,
+      "p75_card_volume_usd": 657389.11,
+      "past_end_unresolved_surface_cards": 0,
+      "resolution_providers": {
+        "CHAINLINK": 6,
+        "THREE_PO": 10
+      },
+      "submarkets": 40,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.906854,
+      "top_card_volume_share": 0.415898,
+      "total_24h_volume_usd": 665945.56,
+      "total_volume_usd": 27667931.15,
+      "visible_cards": 16,
+      "yield_bearing_cards": 4,
+      "zero_volume_cards": 0
+    },
+    "culture": {
+      "cards_below_10000_usd_total_volume": 14,
+      "cards_below_1000_usd_total_volume": 13,
+      "cards_with_active_rewards": 16,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 194.45,
+      "neg_risk_cards": 13,
+      "p25_card_volume_usd": 20.06,
+      "p75_card_volume_usd": 356.7,
+      "past_end_unresolved_surface_cards": 0,
+      "resolution_providers": {
+        "PREDICT_DOT_FUN": 2,
+        "THREE_PO": 14
+      },
+      "submarkets": 153,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.999952,
+      "top_card_volume_share": 0.914374,
+      "total_24h_volume_usd": 12114.69,
+      "total_volume_usd": 37030870.96,
+      "visible_cards": 16,
+      "yield_bearing_cards": 3,
+      "zero_volume_cards": 2
+    },
+    "economy": {
+      "cards_below_10000_usd_total_volume": 0,
+      "cards_below_1000_usd_total_volume": 0,
+      "cards_with_active_rewards": 4,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 3600923.76,
+      "neg_risk_cards": 2,
+      "p25_card_volume_usd": 1157631.41,
+      "p75_card_volume_usd": 6706056.07,
+      "past_end_unresolved_surface_cards": 0,
+      "resolution_providers": {
+        "PREDICT_DOT_FUN": 2,
+        "THREE_PO": 2
+      },
+      "submarkets": 39,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.966243,
+      "top_card_volume_share": 0.543873,
+      "total_24h_volume_usd": 193111.37,
+      "total_volume_usd": 17051054.9,
+      "visible_cards": 4,
+      "yield_bearing_cards": 4,
+      "zero_volume_cards": 0
+    },
+    "esports": {
+      "cards_below_10000_usd_total_volume": 7,
+      "cards_below_1000_usd_total_volume": 2,
+      "cards_with_active_rewards": 9,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 12249.15,
+      "neg_risk_cards": 1,
+      "p25_card_volume_usd": 5024.31,
+      "p75_card_volume_usd": 31961.5,
+      "past_end_unresolved_surface_cards": 7,
+      "resolution_providers": {
+        "THREE_PO": 16
+      },
+      "submarkets": 20,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.51195,
+      "top_card_volume_share": 0.197974,
+      "total_24h_volume_usd": 116960.06,
+      "total_volume_usd": 338311.74,
+      "visible_cards": 16,
+      "yield_bearing_cards": 2,
+      "zero_volume_cards": 0
+    },
+    "finance": {
+      "cards_below_10000_usd_total_volume": 1,
+      "cards_below_1000_usd_total_volume": 1,
+      "cards_with_active_rewards": 11,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 395581.66,
+      "neg_risk_cards": 2,
+      "p25_card_volume_usd": 115782.14,
+      "p75_card_volume_usd": 1737659.86,
+      "past_end_unresolved_surface_cards": 0,
+      "resolution_providers": {
+        "PREDICT_DOT_FUN": 1,
+        "THREE_PO": 11
+      },
+      "submarkets": 64,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.748681,
+      "top_card_volume_share": 0.283685,
+      "total_24h_volume_usd": 1287545.86,
+      "total_volume_usd": 13364538.5,
+      "visible_cards": 12,
+      "yield_bearing_cards": 12,
+      "zero_volume_cards": 1
+    },
+    "politics": {
+      "cards_below_10000_usd_total_volume": 5,
+      "cards_below_1000_usd_total_volume": 4,
+      "cards_with_active_rewards": 16,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 73253.86,
+      "neg_risk_cards": 11,
+      "p25_card_volume_usd": 2484.98,
+      "p75_card_volume_usd": 367910.43,
+      "past_end_unresolved_surface_cards": 0,
+      "resolution_providers": {
+        "PREDICT_DOT_FUN": 3,
+        "THREE_PO": 13
+      },
+      "submarkets": 279,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.935675,
+      "top_card_volume_share": 0.394619,
+      "total_24h_volume_usd": 96225.04,
+      "total_volume_usd": 23500191.51,
+      "visible_cards": 16,
+      "yield_bearing_cards": 16,
+      "zero_volume_cards": 1
+    },
+    "sports": {
+      "cards_below_10000_usd_total_volume": 12,
+      "cards_below_1000_usd_total_volume": 9,
+      "cards_with_active_rewards": 11,
+      "maker_fee_bps_values": [
+        0
+      ],
+      "median_card_volume_usd": 709.65,
+      "neg_risk_cards": 0,
+      "p25_card_volume_usd": 466.49,
+      "p75_card_volume_usd": 5834.31,
+      "past_end_unresolved_surface_cards": 5,
+      "resolution_providers": {
+        "THREE_PO": 16
+      },
+      "submarkets": 12,
+      "taker_fee_bps_values": [
+        200
+      ],
+      "top_3_card_volume_share": 0.747794,
+      "top_card_volume_share": 0.314651,
+      "total_24h_volume_usd": 8699.63,
+      "total_volume_usd": 94590.21,
+      "visible_cards": 16,
+      "yield_bearing_cards": 15,
+      "zero_volume_cards": 0
+    }
+  },
+  "limitations": [
+    "Only the server-rendered first category result set was captured.",
+    "Displayed cumulative volume is not order-book depth and may be influenced by points, rebates, or repeated turnover.",
+    "No authenticated mainnet API key was used, so executable bid/ask spread, depth, fills, and full historical timeseries were not measured.",
+    "No resolved-outcome history or predictive model was tested.",
+    "Current category labels are presentation metadata; a market can appear in more than one category."
+  ],
+  "overall": {
+    "cards_with_active_rewards": 83,
+    "cross_category_duplicate_listings": 1,
+    "duplicate_market_ids": [
+      "how-many-fed-rate-cuts-in-2026"
+    ],
+    "past_end_unresolved_surface_cards": 12,
+    "resolution_providers": {
+      "CHAINLINK": 6,
+      "PREDICT_DOT_FUN": 8,
+      "THREE_PO": 82
+    },
+    "submarkets": 607,
+    "surface_listings": 96,
+    "unique_market_ids": 95
+  },
+  "scope": {
+    "binance_role": "Third-party access layer; no Binance account used",
+    "categories": [
+      "sports",
+      "politics",
+      "crypto",
+      "esports",
+      "finance",
+      "economy",
+      "culture"
+    ],
+    "price_field_warning": "chancePercentage is a displayed probability proxy, not an executable bid or ask",
+    "surface": "Public Predict.fun category pages"
+  }
+}

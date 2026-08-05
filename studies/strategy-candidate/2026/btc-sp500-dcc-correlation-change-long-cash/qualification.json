@@ -1,0 +1,28 @@
+{
+  "canonical_digest": "51e8eff65d4ae228844fc1f49d03d6fe695f47c75683cc207fa5038503ddee00",
+  "conclusion": "DOES_NOT_SUPPORT",
+  "failed_gates": [
+    "base_terminal_strictly_above_bh",
+    "stress_terminal_strictly_above_bh",
+    "stress_terminal_strictly_above_one",
+    "stress_relative_to_bh_min_inclusive",
+    "base_mdd_improvement_min_inclusive",
+    "stress_mdd_improvement_min_inclusive",
+    "early_stress_relative_to_bh_strictly_positive",
+    "late_stress_relative_to_bh_strictly_positive"
+  ],
+  "gates": {
+    "base_mdd_improvement_min_inclusive": false,
+    "base_terminal_strictly_above_bh": false,
+    "early_stress_relative_to_bh_strictly_positive": false,
+    "late_stress_relative_to_bh_strictly_positive": false,
+    "source_data_optimizer_replay": true,
+    "stress_mdd_improvement_min_inclusive": false,
+    "stress_relative_to_bh_min_inclusive": false,
+    "stress_terminal_strictly_above_bh": false,
+    "stress_terminal_strictly_above_one": false
+  },
+  "schema_version": 1,
+  "scope": "historical post-publication pressure replay only; PASS would permit proposing separately authorized Demo/paper forward validation, never product or account action",
+  "status": "FAIL"
+}

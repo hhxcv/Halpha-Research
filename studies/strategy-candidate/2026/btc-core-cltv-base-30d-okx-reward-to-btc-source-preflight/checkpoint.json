@@ -1,0 +1,108 @@
+{
+  "checkpoint_version": 1,
+  "fixed_at_local_date": "2026-07-24",
+  "timezone": "Asia/Shanghai",
+  "research_kind": "STRATEGY_CANDIDATE",
+  "question": "Can a fixed 0.1 BTC, 30-day, base-tier-only Core self-custodial CLTV staking rule be causally replayed through realized CORE rewards, all Bitcoin/Core/venue costs, and a frozen conservative OKX CORE-USDT to BTC-USDT conversion, producing a robust positive terminal-BTC increment versus same-initial-BTC self-custody B&H?",
+  "candidate_id": "BTC_CORE_CLTV_BASE_30D_OKX_REWARD_TO_BTC_V1",
+  "project_baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "predecessor_candidate": {
+    "candidate_id": "BTC_CORE_CLTV_BASE_30D_REWARD_TO_BTC_V1",
+    "conclusion": "NO_GO_FIXED_CONVERSION_PATH_DOES_NOT_EXIST",
+    "modification_allowed": false
+  },
+  "implementation_identity": {
+    "core_genesis_contract_master": "fffcb020eed582daaf60796775eda857ab7705e7",
+    "core_genesis_contract_latest_public_tag": "v1.1.11",
+    "core_genesis_contract_docs_branch_1_1_12": "7d6e91fdd953f1d0a5626baed4e0fdb9276c4a6a",
+    "btc_staking_tool_main": "6fbd21b1b66c89dca313fc9683115b0031201a27",
+    "deployed_system_contract_code": "MUST_BIND_BY_BLOCK_BEFORE_OUTCOME"
+  },
+  "fixed_rule": {
+    "bitcoin_principal_sats": 10000000,
+    "stake_output": "P2WSH_CLTV_TO_SAME_OWNER_KEY",
+    "op_return_version": 1,
+    "core_chain_id": 1116,
+    "lock_duration_days": 30,
+    "renewal": "ONLY_AFTER_PREVIOUS_OUTPUT_REDEEMABLE_AND_REDEEMED",
+    "validator_rule": "MAX_PREVIOUS_COMPLETED_ROUND_ESTIMATED_BTC_REWARD_RATE_AMONG_ACTIVE",
+    "validator_tie_break": "LOWERCASE_OPERATOR_ADDRESS_ASC",
+    "dual_staking": false,
+    "core_principal_staked": 0,
+    "borrow": false,
+    "leverage": false,
+    "wrapped_btc": false,
+    "reward_asset": "CORE",
+    "reward_claim": "ONCE_PER_COMPLETED_LOCK_AFTER_LAST_ELIGIBLE_ROUND",
+    "conversion_venue": "OKX",
+    "conversion_path": "CORE-USDT_THEN_BTC-USDT",
+    "conversion_time": "FIRST_COMPLETE_1H_BAR_STARTING_AT_LEAST_24H_AFTER_CLAIM_ELIGIBILITY",
+    "conversion_price": "CORE-USDT_LOW_THEN_BTC-USDT_HIGH",
+    "taker_fee_bps_per_leg": 10,
+    "slippage_bps_per_leg": 10,
+    "missing_bar_wait_limit_hours": 168,
+    "hourly_quote_volume_capacity_fraction": 0.001,
+    "terminal_btc_withdrawal_count": 1,
+    "terminal_btc_withdrawal_fee_floor_sats": 50000,
+    "benchmark": "SAME_INITIAL_NATIVE_BTC_CONTINUOUSLY_SELF_CUSTODIED"
+  },
+  "sensitivity_only": {
+    "notional_sats": [
+      1000000,
+      10000000,
+      100000000
+    ],
+    "double_fee_and_slippage": true,
+    "double_terminal_withdrawal_fee": true,
+    "may_change_signal_duration_validator_or_venue": false
+  },
+  "current_probe_scope": {
+    "gate": "G1_CURRENT_INSTRUMENTS_ONLY",
+    "strategy_parameter_trials": 1,
+    "allowed_get_endpoints": [
+      "https://www.okx.com/api/v5/public/instruments?instType=SPOT&instId=CORE-USDT",
+      "https://www.okx.com/api/v5/public/instruments?instType=SPOT&instId=BTC-USDT"
+    ],
+    "allowed_http_methods": [
+      "GET"
+    ],
+    "historical_reward_and_price_outcomes": "PROHIBITED",
+    "ticker_order_book_trades_candles": "PROHIBITED",
+    "account_auth_fee_currency_deposit_withdrawal_order": "PROHIBITED",
+    "local_strategy_results": "PROHIBITED"
+  },
+  "method_identity": {
+    "script": "source_probe.py",
+    "sha256": "6b79722c16f99ddba099bbdd14ca63c4806c9d5d335aa1d08f8fdca0713406e1",
+    "python": "3.13.14",
+    "dependencies": "stdlib_only",
+    "bounded_probe_attempt": 1
+  },
+  "previously_exposed": [
+    "The predecessor Binance conversion path failed before historical outcomes",
+    "Current Core API schemas and current aggregate/validator facts from the predecessor source probe",
+    "Official marketing references including 5.65%, 15%+, and 25-50x base under differing products or tiers",
+    "Protocol audit concerns about full redeem-script validation, deployed-bytecode mapping, independent recovery, and historical reward replay",
+    "A read-only prior-art lead that OKX may list CORE-USDT and BTC-USDT, without opening instrument responses or prices"
+  ],
+  "ordered_source_gates": [
+    "G1 current OKX instrument metadata",
+    "G2 official OKX endpoint semantics and public cost-source availability",
+    "G3 versioned Core system-contract bytecode to official source binding",
+    "G4 bounded archive code and event reconstruction",
+    "G5 point-in-time validator choice reconstruction",
+    "G6 tiny boundary samples without strategy return calculation",
+    "G7 frozen full-history acquisition",
+    "G8 one frozen outcome replay and preregistered robustness checks",
+    "G9 offline full-script verification and Bitcoin Testnet4 recovery qualification"
+  ],
+  "forbidden_rescues": [
+    "Add CORE principal, dual staking, LST, restaking, borrowing, leverage, or wrapped BTC",
+    "Change notional, duration, validator rule, claim timing, wait limit, or venue after outcomes",
+    "Use current API, ABI, commission, code, fees, or instrument status to backfill history",
+    "Treat quoted APY, ETP yield, projected rate, or unconverted CORE as terminal BTC",
+    "Ignore confirmation, relay, idle, gas, trading, slippage, withdrawal, liquidity, or venue costs",
+    "Run a wallet, timelock, claim, transfer, deposit, withdrawal, exchange order, Demo, or real-fund action"
+  ],
+  "opening_rule": "Run source_probe.py once. It may request only the two current OKX public instrument endpoints and persist their raw JSON plus a manifest. No ticker, book, trade, candle, account, fee, currency, reward, price, wallet, fund, or local strategy outcome may be opened."
+}

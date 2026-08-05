@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "sealed_at_utc": "2026-07-23T15:15:45.907143Z",
+  "semantic_digest": "9c52dd45f240413c79961b867a561992701c71e329049c534f96166bfa9686d3",
+  "semantic_files": {
+    "README.md": "1dc31d4282cb7b1548769cd8e20da06aa6243c8a0532541a3c88bb23255efc7d",
+    "checkpoint.json": "3b07185ba6d38d37d65337e55251c86aab35c940404173bb76185a83d773fd2e",
+    "preregistration.md": "c01f9734b1b5ea6d377896346b94768c368c27f7441ce2cdab89883acecc942f",
+    "sources.md": "5e8bf04b1d9a961627154f24a3ae04c9a62af97ae40e4c2f0de1528c1a169a3a",
+    "study.py": "a56bc768e0a7101cc6756f7fbd3f15676db96e4e87e1273136bada8c7cfaf5d7"
+  },
+  "status": "SEALED_BEFORE_MARKET_SIGNAL_OR_RETURN_REPLAY"
+}

@@ -1,0 +1,37 @@
+{
+  "checkpoint_content_digest": "3a7384410151bb3f637aaf4ef1fe81c7133279276ab4e6eadc17ed9c58f35657",
+  "checkpoint_sha256": "be854932c92f10c059dbf41ed02a7ded1743d66b4b4acae92822520317dfb254",
+  "content_digest": "662b13852f9e84078ce16e653985b47eae5a34adb9a5c56392482a3e21182537",
+  "generated_at": "2026-07-23T04:03:02Z",
+  "manifest_content_digest": "e38f6ecbb2009d30b63eb441666be2efba6b0f7aff3f893750b6027ea13810fd",
+  "manifest_sha256": "512bd55d9eb5a25310ad2889878097fc3fc0cc0bf539e96910630b4f8b1d4d8b",
+  "product_effects": "NONE",
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "quality": {
+    "action_months": 106,
+    "checks": {
+      "all_targets_finite_and_bounded": true,
+      "burn_in_raw_months_available": true,
+      "complete_partial_moment_months": true,
+      "exact_action_grid": true,
+      "exact_daily_grid": true,
+      "momentum_average_exposure_match_feasible": false,
+      "momentum_comparator_complete": true,
+      "period_boundaries_available": true,
+      "source_identity_bound": true
+    },
+    "contains_price_or_return_summary": false,
+    "daily_rows": 3989,
+    "failed_checks": [
+      "momentum_average_exposure_match_feasible"
+    ],
+    "first_action": "2017-09-02T00:00:00Z",
+    "last_target_action": "2026-06-02T00:00:00Z",
+    "partial_moment_months": 131,
+    "raw_managed_months": 130,
+    "status": "FAIL"
+  },
+  "requests_version": "2.34.2",
+  "schema_version": 1,
+  "study_sha256": "275e70159c1db57509e2dc2c0f4e22aa7969f2a88dfdb7c9e9980a9eb473205f"
+}

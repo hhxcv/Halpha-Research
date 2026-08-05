@@ -1,0 +1,104 @@
+{
+  "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+  "entries": [
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 68,
+      "content_type": "application/json",
+      "filename": "staking-round.json",
+      "http_status": 200,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "fbf18de79cb5dc7c14c2892f7b60520caccab94bd7870804326d2bd00b9e80d8",
+      "url": "https://staking-api.coredao.org/staking/status/round"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 34402,
+      "content_type": "application/json",
+      "filename": "validators.json",
+      "http_status": 200,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "64c623b9baa49ef46ceb217a54c1d4f7a562a9435b4bd35b7640d86c58414684",
+      "url": "https://staking-api.coredao.org/staking/status/validators"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 267,
+      "content_type": "application/json",
+      "filename": "overall-staking.json",
+      "http_status": 200,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "afdccd2f04eaaeb2eac9633f051539b9f2546578e4d50c3bc7dd85103faf64f9",
+      "url": "https://staking-api.coredao.org/staking/summary/overall"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 221,
+      "content_type": "application/json",
+      "filename": "dual-staking-grade.json",
+      "http_status": 200,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "aed87b571bded4a8edda0170de51e752475ac12338f281de04790d15b3ad4f9f",
+      "url": "https://staking-api.coredao.org/staking/summary/dualstaking_grade"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 38,
+      "content_type": "application/json;charset=UTF-8",
+      "filename": "binance-coreusdt-symbol.json",
+      "http_status": 400,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "882fbec4a8b18dbba2b41cf9b2c93512b35d0a28c3a4961892d2419946857b9b",
+      "url": "https://api.binance.com/api/v3/exchangeInfo?symbol=COREUSDT"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 5333,
+      "content_type": "application/json;charset=UTF-8",
+      "filename": "binance-btcusdt-symbol.json",
+      "http_status": 200,
+      "method": "GET",
+      "request_body_sha256": null,
+      "sha256": "79b569a04607cb6f05e2bd4b50737390ef27f5fd037a4a99636040be3c8c6400",
+      "url": "https://api.binance.com/api/v3/exchangeInfo?symbol=BTCUSDT"
+    },
+    {
+      "acquired_at_utc": "2026-07-24T03:19:34.644917+00:00",
+      "bytes": 259524,
+      "content_type": "application/json",
+      "filename": "core-rpc-latest-code.json",
+      "http_status": 200,
+      "method": "POST",
+      "request_body_sha256": "c540f9b292b07572fbfb8afe085c033a158be7d4378829f8099295ec51d24cf9",
+      "sha256": "6fe4aa63cf88361d23790220d40e166d1c276af3900ceb5faa6737b29eb66bd4",
+      "url": "https://rpc.coredao.org"
+    }
+  ],
+  "full_history_opened": false,
+  "price_history_opened": false,
+  "probe": "CORE_BTC_STAKING_BOUNDED_CURRENT_SOURCE_PREFLIGHT",
+  "reward_rate_queried": false,
+  "rpc_methods": [
+    "eth_blockNumber",
+    "eth_chainId",
+    "eth_getCode",
+    "web3_clientVersion"
+  ],
+  "system_contracts": {
+    "bitcoin_agent": "0x0000000000000000000000000000000000001013",
+    "bitcoin_stake": "0x0000000000000000000000000000000000001014",
+    "btc_light_client": "0x0000000000000000000000000000000000001003",
+    "candidate_hub": "0x0000000000000000000000000000000000001005",
+    "gov_hub": "0x0000000000000000000000000000000000001006",
+    "stake_hub": "0x0000000000000000000000000000000000001010",
+    "validator_set": "0x0000000000000000000000000000000000001000"
+  },
+  "timeout_seconds": 30,
+  "user_agent": "Halpha-Research/1.0 core-btc-source-preflight",
+  "wallet_or_account_action": false
+}

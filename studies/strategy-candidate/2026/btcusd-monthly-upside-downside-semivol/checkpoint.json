@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-23T00:00:00+08:00",
+  "research_type": "STRATEGY_CANDIDATE_RULE_REPLICATION",
+  "candidate_family_id": "RESEARCH_BTCUSD_MONTHLY_UPSIDE_VOL_OVER_DOWNSIDE_VAR_CAP1_REALTIME_2026",
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "question": "Does the externally fixed monthly upside-volatility/downside-variance BTC long/cash rule add net timing value beyond 1x BTC, equal-average-exposure BTC, volatility-matched BTC and exposure-matched 60/90/180-day momentum when scaling is real-time and execution is delayed?",
+  "external_sources": {
+    "btc_note_sha256": "0205bb1b2436e22287cb4e14ff7c169fe1ca6958d4ec8e5dbf50e6d8e6539155",
+    "semivol_parent_2023_sha256": "51bdc52de08eef310cd8a7216f47ef13748e1e0ac35799583390dbafb9f36f52",
+    "ssrn_abstract_id": 4891824
+  },
+  "data": {
+    "provider": "Coinbase Exchange public REST",
+    "endpoint": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+    "product": "BTC-USD",
+    "granularity_seconds": 86400,
+    "required_start_inclusive": "2015-08-01T00:00:00Z",
+    "required_end_inclusive": "2026-07-02T00:00:00Z",
+    "price_field": "open",
+    "query_max_days": 250,
+    "missing_policy": "fail; no interpolation or forward fill"
+  },
+  "rule": {
+    "daily_return": "simple open[d+1]/open[d]-1 assigned to interval-start UTC calendar month",
+    "downside_variance": "mean(min(0,r_d)^2) within month",
+    "upside_variance": "mean(max(0,r_d)^2) within month",
+    "raw_multiplier": "sqrt(upside_variance_previous_month)/downside_variance_previous_month",
+    "reference_month_return": "first UTC open next month / first UTC open current month - 1",
+    "raw_managed_reference_return": "previous-month raw_multiplier * reference_month_return",
+    "realtime_scalar": "sqrt(sum past min(0,reference_return)^2 / sum past min(0,raw_managed_reference_return)^2)",
+    "burn_in_raw_months": 24,
+    "burn_in_period": ["2015-09", "2017-08"],
+    "target": "min(1,realtime_scalar*previous-month raw_multiplier)",
+    "maximum_weight": 1.0,
+    "minimum_weight": 0.0,
+    "decision": "first UTC daily open of month",
+    "action": "second UTC daily open of month; one-day delay",
+    "rebalance": "monthly to target with explicit BTC and cash ledger",
+    "cash_return": 0.0,
+    "liquidation": "2026-07-02T00:00:00Z"
+  },
+  "costs_per_unit_turnover": {
+    "favorable": 0.0020,
+    "base": 0.0060,
+    "stress": 0.0100
+  },
+  "periods": {
+    "full": ["2017-09-02T00:00:00Z", "2026-07-02T00:00:00Z"],
+    "early_cycle": ["2017-09-02T00:00:00Z", "2021-01-02T00:00:00Z"],
+    "cross_cycle": ["2021-01-02T00:00:00Z", "2024-01-02T00:00:00Z"],
+    "later_cycle": ["2024-01-02T00:00:00Z", "2026-07-02T00:00:00Z"]
+  },
+  "baselines": {
+    "primary": "same-cost 1x BTC buy-and-hold",
+    "equal_average_exposure": "zero-cost daily constant mix at candidate base ledger full-period mean pre-return BTC exposure",
+    "volatility_matched": "zero-cost daily constant mix at min(1,candidate base daily volatility / BTC daily volatility)",
+    "momentum": "base-cost monthly equal vote of positive 60/90/180-day returns; one transform fitted by deterministic bisection to candidate base ledger full-period mean pre-return BTC exposure: proportional shrink toward cash when lower, affine shrink toward 1x BTC when higher; bounded [0,1]; favorable/stress reuse targets"
+  },
+  "bootstrap": {
+    "daily_method": "paired circular block bootstrap on daily log-return differences",
+    "daily_block_days": 30,
+    "daily_draws": 2000,
+    "monthly_bnh_method": "paired circular block bootstrap on monthly candidate-minus-B&H log returns",
+    "monthly_block_months": 12,
+    "monthly_draws": 5000,
+    "seed": 20260723
+  },
+  "gate": {
+    "full_base_and_stress_total_return_strictly_above_same_cost_bnh": true,
+    "full_stress_relative_terminal_wealth_min": 1.10,
+    "monthly_bnh_bootstrap_one_sided_90pct_lower_bound_strictly_above": 0.0,
+    "full_base_minus_bnh_cagr_min": 0.02,
+    "full_base_minus_bnh_sharpe_min": 0.10,
+    "full_base_minus_bnh_sortino_min": 0.15,
+    "full_base_minus_bnh_max_drawdown_min": 0.10,
+    "full_base_max_drawdown_strictly_above": -0.50,
+    "full_base_minus_eqavg_cagr_min": 0.01,
+    "full_base_minus_eqavg_sharpe_min": 0.10,
+    "full_base_minus_eqavg_calmar_min": 0.10,
+    "full_base_minus_eqavg_bootstrap_probability_min": 0.80,
+    "full_base_minus_volmatch_sharpe_min": 0.10,
+    "full_base_minus_volmatch_calmar_min": 0.10,
+    "full_base_minus_momentum_cagr_min": 0.01,
+    "full_base_minus_momentum_sharpe_min": 0.05,
+    "full_base_minus_momentum_bootstrap_probability_min": 0.70,
+    "positive_eras_min": 2,
+    "eras_beating_bnh_min": 2,
+    "each_era_total_return_min": -0.15,
+    "each_era_minus_bnh_total_return_min": -0.20,
+    "each_era_max_drawdown_strictly_above": -0.45,
+    "delete_each_complete_year_relative_terminal_wealth_strictly_above": 1.0,
+    "best_three_month_relative_log_wealth_share_max": 0.50,
+    "annualized_turnover_max": 4.0
+  },
+  "forbidden_after_checkpoint": [
+    "changing cap, burn-in, scalar, semivariance definition, return convention or execution lag",
+    "changing costs, sample boundaries, baselines, thresholds, bootstrap settings or momentum windows",
+    "running 50% or 200% cap neighbors or adding trend, macro, valuation, funding or discretionary filters",
+    "calling any historical slice untouched or treating diagnostics as selection evidence"
+  ],
+  "allowed_fixes_after_checkpoint": [
+    "source download, schema, timestamp, content-identity and data-quality defects",
+    "implementation defects that preserve every frozen semantic above",
+    "non-selective explanatory text and diagnostics"
+  ],
+  "framework": "Python standard library plus already-available requests 2.34.2 for official source retrieval",
+  "product_effects": "NONE",
+  "real_account_authorized": false,
+  "content_digest": "8bf89c090dc5a2c4c00ceb77f2f9568f0138e55dd7849019fd00d2e33a6721e8"
+}

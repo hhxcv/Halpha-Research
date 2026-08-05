@@ -1,0 +1,207 @@
+{
+  "checkpoint_version": 3,
+  "fixed_at": "2026-07-23T00:00:00+08:00",
+  "amended_before_any_model_result": "Replaced intermittently unavailable FRED graph downloads with the same underlying daily Federal Reserve Board H.15/H.10 series; separated reference and availability dates, isolated the partial cutoff snapshot, bound cache provenance, and fully specified baselines, model selection, post-processing and robustness rules. No target summaries or model results had been viewed.",
+  "research_type": "PREDICTIVE",
+  "question": "At each complete month end, can release-lagged current-vintage BTC valuation, price-state, network-security and market-based macro information improve calibrated 6/12/18 month future low/high price-range quantiles over expanding historical baselines in a chronological sequential replay?",
+  "decision_value": "Decide whether a separate strategy-candidate study of exposure as a function of distance to a dynamic BTC range is warranted.",
+  "opening_product_context": {
+    "git_base": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+    "current_strategy": "ONE_SHOT_DONCHIAN_ATR_BREAKOUT",
+    "strategy_version": "1.0.1",
+    "parameter_schema_version": "1.3.0",
+    "product_effect": "NONE_UNTIL_OWNER_SELECTS_RESULT"
+  },
+  "explicit_non_claims": [
+    "intrinsic or fair value",
+    "exact bull-market top or bear-market bottom",
+    "order of hitting the low and high",
+    "tradability or cost-after-profitability",
+    "outperformance versus buy-and-hold",
+    "Demo, product, capital or real-account authorization"
+  ],
+  "cutoff": "2026-07-21",
+  "frequency": "UTC daily inputs; complete calendar-month-end reference dates plus one separately marked cutoff snapshot; forecast availability is the following UTC date",
+  "horizon_months": [6, 12, 18],
+  "quantiles": [0.1, 0.25, 0.5, 0.75, 0.9],
+  "targets": {
+    "low": "min(0, min log(P_future/P_origin) over (origin, origin+H])",
+    "high": "max(0, max log(P_future/P_origin) over (origin, origin+H])"
+  },
+  "availability": {
+    "coinmetrics": "beginning-of-interval daily record represents the full UTC day and is usable no earlier than the following UTC date",
+    "federal_reserve_h15_daily": "daily observation usable no earlier than the following UTC date, with a maximum carried age of 10 days",
+    "federal_reserve_h10_daily": "daily observation usable no earlier than seven calendar days later",
+    "reference_and_target": "reference_date is the completed observation date; forecast_available_date is reference_date + 1 day; target starts with the next complete daily interval and excludes the reference date",
+    "training_label": "label_end must be strictly earlier than the new reference_date; label_available_date is label_end + 1 day",
+    "minimum_mature_training_origins": 60
+  },
+  "data_sources": [
+    {
+      "source": "Coin Metrics Community API v4",
+      "assets": ["btc"],
+      "metrics": ["PriceUSD", "CapMVRVCur", "CapMrktCurUSD", "HashRate"],
+      "start": "2010-07-18",
+      "end": "2026-07-21"
+    },
+    {
+      "source": "Federal Reserve Board Data Download Program",
+      "series": ["RIFLGFCY10_XII_N.B", "JRXWTFB_N.B"],
+      "release_packages": ["H.15 daily inflation-indexed constant maturities", "H.10 daily indexes"],
+      "end": "2026-07-21"
+    },
+    {
+      "source": "Coin Metrics Community API v4",
+      "assets": ["usdt", "usdc"],
+      "metrics": ["CapMrktCurUSD"],
+      "role": "recent-history satellite only"
+    }
+  ],
+  "core_features": [
+    "log_mvrv",
+    "realized_price_growth_365d",
+    "price_momentum_365d",
+    "realized_volatility_90d",
+    "hashrate_growth_365d",
+    "real_yield_change_90d",
+    "broad_usd_change_90d"
+  ],
+  "satellite_features": ["stablecoin_cap_growth_365d"],
+  "models": {
+    "baselines": ["M0_EMPIRICAL", "B_VOL_SCALED", "B_REALIZED_ANCHOR"],
+    "linear": ["M1_LINEAR_V", "M1_LINEAR_CORE"],
+    "nonlinear": ["M2_GBR_CORE"],
+    "primary_candidate": "M3_EQUAL_ENSEMBLE",
+    "satellite": "S1_LINEAR_LIQUIDITY"
+  },
+  "baseline_formulas": {
+    "quantile_interpolation": "numpy linear method",
+    "M0_EMPIRICAL": "quantile of mature training target log-extremes",
+    "B_VOL_SCALED": "quantile of training target divided by origin annualized 90d realized volatility times sqrt(H/12), multiplied by current origin volatility times sqrt(H/12)",
+    "B_REALIZED_ANCHOR": "quantile of log(future extreme price / origin realized price), shifted by log(current realized price / current origin price)"
+  },
+  "search": {
+    "linear_alpha": [0.0, 0.01, 0.05],
+    "gbr_max_depth": [1, 2],
+    "gbr_common": {
+      "n_estimators": 60,
+      "learning_rate": 0.03,
+      "min_samples_leaf": 12,
+      "subsample": 1.0,
+      "random_state": 1729
+    },
+    "total_hyperparameter_variants": 5,
+    "selection_endpoint": "development pooled WIS across all horizons and both targets",
+    "selection_constraint": "M1_LINEAR_CORE alone selects one global alpha; M2_GBR_CORE alone selects one global depth; every horizon, target and quantile shares the selection",
+    "tie_breaks": "within numerical tolerance 1e-12 choose the larger linear alpha and shallower GBR depth",
+    "diagnostics": "M1_LINEAR_V uses the selected core alpha and does not select hyperparameters"
+  },
+  "prediction_processing": {
+    "scored_output": "post-processed prediction",
+    "ensemble_order": "M3 averages the raw same-quantile predictions from M0, selected M1_LINEAR_CORE and selected M2_GBR_CORE, then applies the common processing once",
+    "order": [
+      "record raw quantile crossing and support violations",
+      "sort each model's five predicted quantiles in ascending quantile order",
+      "project low predictions with min(value, 0) and high predictions with max(value, 0)"
+    ],
+    "horizon_nesting": "report violations only; do not repair them"
+  },
+  "comparison_samples": {
+    "core_gate": "all models and M0 use the same core-feature-complete training and scoring origins for each horizon",
+    "minimum_training_rule": "60 mature core-feature-complete origins for every model including baselines",
+    "satellite": "not part of development selection or gate; only if core passes and later era is opened, compare S1 and frozen core on identical satellite-complete origins descriptively",
+    "cutoff_snapshot": "never scored; prospective forecast only after model freeze"
+  },
+  "time_segments": {
+    "development_end": "2021-12-31",
+    "fixed_development_subperiods": ["2017-01-01/2019-12-31", "2020-01-01/2021-12-31"],
+    "later_era_evaluation_start": "2022-01-01",
+    "evaluation_status": "historically exposed sequential replay, not untouched confirmation"
+  },
+  "primary_metric": "equal-cell pooled WIS skill versus M0_EMPIRICAL",
+  "secondary_metrics": [
+    "pinball loss by quantile",
+    "50 and 80 percent marginal coverage and width",
+    "joint future-path envelope coverage",
+    "raw quantile crossing rate",
+    "horizon nesting violation rate",
+    "non-overlapping phase skill",
+    "moving-block bootstrap probability of positive skill",
+    "leave-one-calendar-year-out skill"
+  ],
+  "development_gate": {
+    "pooled_wis_skill_min": 0.05,
+    "low_direction_skill_strictly_positive": true,
+    "high_direction_skill_strictly_positive": true,
+    "worst_horizon_target_skill_min": -0.05,
+    "mean_absolute_coverage_error_max": 0.1,
+    "coverage_error_aggregation": "mean absolute deviation from nominal across target x horizon x {50%,80%} cells",
+    "block_bootstrap_probability_positive_min": 0.8,
+    "both_fixed_subperiods_positive": true,
+    "worst_leave_one_year_out_skill_min": -0.05
+  },
+  "bootstrap": {
+    "method": "moving block over monthly forecast origins",
+    "block_length_months": 18,
+    "boundary": "non-circular contiguous blocks sampled with replacement and truncated to original length",
+    "resamples": 5000,
+    "random_seed": 1729
+  },
+  "robustness_definitions": {
+    "leave_one_calendar_year_out": "delete scored origins in one calendar year and recompute metrics from already generated walk-forward predictions; do not retrain",
+    "non_overlapping_phases": "for each horizon H report every (calendar year * 12 + calendar month) modulo H phase with at least three observations",
+    "subperiods": "score only origins falling inside the fixed date interval; training remains expanding and chronological"
+  },
+  "data_identity_policy": {
+    "cache_version": "2026-07-23-v3",
+    "reuse": "filename, canonical URL and SHA-256 must match the Git-external source manifest",
+    "durability": "raw DDP snapshots are required evidence because the Federal Reserve has announced retirement of the package interface; a future redownload is not presumed identical"
+  },
+  "input_identity": {
+    "processed_panel_sha256": "a43791eedf72d800ea8a6c5b77e6d04b6fea9f7602bee000066bb09f379a1c90",
+    "data_manifest_sha256": "6bb7f5ebca4290153b1766a9c25090157ef9b5f32cd365f0232cdefa7d9a4c9e",
+    "source_manifest_sha256": "2cdd23b899ff2e9c8917a300a1a3cbe205e6e228a977f55dc874416d5fd72310",
+    "raw_files_sha256": {
+      "coinmetrics-btc-catalog.json": "2c1209d797538986be3df8c7e677cae0c8de23a12bfa1194fc13cd828fa6e6cb",
+      "coinmetrics-btc.json": "a3db438f73d903d22a4260be36b85da784e2d3a5f5122b62ea21199b870f874d",
+      "coinmetrics-stablecoin-catalog.json": "ccd5ae93f1769eb035792cbc2804fe2db9f3b237c4c16c60cc0c6631984988fc",
+      "coinmetrics-stablecoins.json": "88122d622fb52ad7c29c32a5e521d976e632385c589c5ea5ae70b113cafc0287",
+      "frb-h10-daily.csv": "f339a09cd53a1b7eceec93b66741ae487b8b94b972fda3440f01cf2ef21a2171",
+      "frb-h15-daily.csv": "9a4c9d846a5ae7615807e61f3e858219fb0ac5164959004e3f8521dc6834f2c4"
+    }
+  },
+  "method_identity": {
+    "prepare_data_py_sha256": "c603ff616354581833c3bc68e041ab713607c76d5c91b31016acb9afde3c9421",
+    "study_py_sha256": "14ad21dfa11a9023d9d65f8e28808fffbd760cb569f844cbf7eac67743b42d5f"
+  },
+  "later_era_gate": {
+    "required_only_after_development_pass": true,
+    "pooled_wis_skill_strictly_positive": true,
+    "low_and_high_direction_skill_non_negative": true,
+    "worst_horizon_target_skill_min": -0.05,
+    "mean_absolute_coverage_error_max": 0.1,
+    "worst_leave_one_score_year_out_skill_min": -0.05
+  },
+  "prospective_output_rule": "Generate the cutoff-snapshot price range only if both development and later-era gates pass; otherwise do not publish an unqualified current range.",
+  "conclusion_rule": {
+    "development_failed": "DOES_NOT_SUPPORT regardless of the diagnostic later-era rejection check",
+    "development_passed_but_later_not_run": "INSUFFICIENT_EVIDENCE",
+    "development_passed_and_later_failed": "DOES_NOT_SUPPORT",
+    "development_and_later_passed": "SUPPORTS_WITHIN_SCOPE"
+  },
+  "allowed_post_checkpoint_fixes": [
+    "source or network retry that does not change source identity or field definitions",
+    "parsing, type, timezone, pagination, hash, missing-value or deterministic calculation bug",
+    "runtime compatibility fix that leaves targets, features, model family, search set, metric and gates unchanged",
+    "test or validation assertion that does not expose or optimize economic results"
+  ],
+  "changes_requiring_new_question_or_new_checkpoint": [
+    "new feature, model family, horizon, quantile, target or outcome-dependent transformation",
+    "new hyperparameter value or model selected separately by target/horizon/quantile",
+    "weaker gate after viewing results",
+    "strategy return, position sizing, cost or buy-and-hold optimization",
+    "calling the later-era replay untouched confirmation"
+  ],
+  "unsealing_rule": "Run development first and freeze selected hyperparameters. If development passes, open the 2022+ later-era evaluation. If development fails, still run exactly one frozen 2022+ confirmation-of-rejection check because the post-2022 institutional and macro regime is decision-relevant; that check may diagnose heterogeneity or strengthen rejection but can never rescue the gate, authorize a strategy study, or trigger new feature/model search. Preserve all opened evidence.",
+  "known_exposure": "The project has already inspected the broad 2010-2026 BTC history in prior studies. Exact forecasts from this frozen method are unseen, but no historical interval is claimed to be psychologically untouched. True independent confirmation requires future data after model freeze."
+}

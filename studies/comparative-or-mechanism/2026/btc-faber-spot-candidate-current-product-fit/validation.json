@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "audit_content_digest_valid": true,
+  "evidence_files_checked": 2,
+  "mismatch_count": 6,
+  "all_dimensions_incompatible": true,
+  "demo_plan_eligible": false,
+  "product_effects": "NONE",
+  "content_digest": "8d7a75aef97588966c27f760d63aeb39041e984bd3bfcdad1986c90c8197da3b"
+}

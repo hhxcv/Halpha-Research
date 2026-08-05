@@ -1,0 +1,134 @@
+{
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "benchmark": {
+    "cash_yield": "0",
+    "definition": "same-period same-execution-price same-cost unlevered 1x BTCUSDT spot buy-and-hold",
+    "initial_action": "buy BTC at period start 00:01Z open and pay the scenario one-way cost",
+    "terminal_action": "sell BTC to USDT at period end 00:01Z open and pay the same scenario one-way cost"
+  },
+  "candidate_id": "FABER_10M_BTCUSDT_SPOT_LONG_CASH_NEXT_1M_V1",
+  "conclusions": {
+    "all_gates_pass": "SUPPORTS_WITHIN_SCOPE",
+    "all_gates_pass_claim_limit": "exposed-history support for this one price-trend-family candidate to enter separately authorized Demo or paper forward validation only",
+    "economic_gate_failure": "DOES_NOT_SUPPORT",
+    "replay_or_source_identity_failure": "CANNOT_DETERMINE",
+    "sample_sufficiency_failure": "INSUFFICIENT_EVIDENCE"
+  },
+  "costs_one_way": {
+    "base": "0.0015",
+    "stress": "0.0030"
+  },
+  "created_at": "2026-07-24T00:00:00+08:00",
+  "data_contract": {
+    "archive_member": "each ZIP must contain exactly the CSV with the ZIP basename and no other member",
+    "base_url": "https://data.binance.vision/data",
+    "checksum_count": 203,
+    "checksum_rule": "every ZIP is paired with the same-path .CHECKSUM; both bytes are retained and the archive SHA-256 must equal the official value",
+    "failure": "missing, duplicate, extra, checksum-invalid, CRC-invalid, schema-invalid, time-invalid, price-invalid or source-mismatched data stops without interpolation, alternate source or adjacent-minute substitution",
+    "first_day_1m": {
+      "archive_count": 97,
+      "coverage": "2018-07-01 through 2026-07-01 inclusive, one daily archive for each calendar month's first UTC day",
+      "object": "spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-YYYY-MM-01.zip",
+      "use": "validate the complete 1440-row UTC minute grid; consume row 0 low as the pre-action 00:00:00-00:00:59 risk point, row 1 open as the 00:01:00Z execution price, and min(low) over rows 1..1439 as the post-action first-day risk point"
+    },
+    "monthly_1d": {
+      "archive_count": 106,
+      "coverage": "2017-09 through 2026-06 inclusive",
+      "object": "spot/monthly/klines/BTCUSDT/1d/BTCUSDT-1d-YYYY-MM.zip",
+      "use": "last complete UTC day close forms monthly signals; complete daily low and close rows form the fixed drawdown path"
+    },
+    "source_identity": "canonical digest of the exact expected object set and the sorted path, URL, size and current-byte SHA-256 of every retained ZIP and CHECKSUM, bound to the semantic seal",
+    "timestamp_units": "accept only exact epoch milliseconds or microseconds per row, require open/close units to agree and normalize to UTC without truncation",
+    "zip_count": 203
+  },
+  "economic_gates": {
+    "action_times_base_stress_identical_all_periods": true,
+    "context_stress_positive_count_min_inclusive": 2,
+    "context_stress_worst_relative_min_inclusive": "-0.10",
+    "full_base_mdd_not_worse_than_bh": true,
+    "full_base_terminal_strictly_above_bh": true,
+    "full_stress_mdd_not_worse_than_bh": true,
+    "full_stress_relative_min_inclusive": "0.10",
+    "full_stress_terminal_strictly_above_bh": true
+  },
+  "equity_and_mdd": {
+    "daily_path_order": "initial 1; on each calendar-month first day append minute-0 low only when BTC was held before 00:01, then the 00:01 pre-action mark and any post-cost mark, then append the rows-1..1439 post-action low only when BTC is held after 00:01 and finally the daily close; non-first days use full daily low then close; terminal appends minute-0 low when BTC was held, then 00:01 pre-sale and post-sale marks",
+    "execution_day_low": "the first UTC day is split at the fixed 00:01 action: minute-0 low belongs only to pre-action BTC and rows-1..1439 low belongs only to post-action BTC; period-start B&H excludes minute-0, interior B&H days use full daily low, and period-end B&H includes minute-0 before sale",
+    "mdd": "min_t(equity_t / running_max_t(equity) - 1) <= 0; strategy_mdd >= benchmark_mdd means not worse",
+    "reporting_quantum": "0.000000000000000001",
+    "scope": "fixed minute-split first-day plus daily-low/daily-close proxy, not tick-level realized maximum drawdown"
+  },
+  "forbidden_after_seal": [
+    "change the 10-month inclusive SMA, strict comparison, equality-to-cash rule, warmup or monthly cadence",
+    "change UTC, signal month, 00:01 execution minute, action ordering, periods, reset semantics or terminal liquidation",
+    "change 1x/0x exposure, USDT zero yield, costs, benchmark, MDD path, sample sufficiency or economic gates",
+    "run 200-day, MOP 12-month, 3-to-12-month, threshold, buffer, cash-yield, alternate-cost or alternate-source variants",
+    "fill, interpolate, resample, choose an adjacent minute or substitute a venue after outcome access",
+    "claim untouched out-of-sample evidence, a new alpha family, Demo authorization, product selection, capital use or trading permission"
+  ],
+  "historical_exposure": {
+    "broad_btc_history_previously_exposed": true,
+    "claim_limit": "the full and context intervals are exposed historical evidence, never untouched confirmation",
+    "exact_candidate_outcome_before_checkpoint": "NOT_COMPUTED",
+    "mechanism_family_prior_results_exposed": true
+  },
+  "market_data_used": false,
+  "mechanism_family_id": "BTC_PRICE_TREND_LONG_CASH_2026",
+  "outcomes_computed": false,
+  "periods": {
+    "boundary": "half-open [start,end); each period resets wealth to 1 USDT and state to cash, applies the already-closed 10-month signal at start 00:01Z, ignores a new signal at end and liquidates to USDT at end",
+    "context_1": [
+      "2018-07-01T00:01:00Z",
+      "2021-07-01T00:01:00Z"
+    ],
+    "context_2": [
+      "2021-07-01T00:01:00Z",
+      "2024-07-01T00:01:00Z"
+    ],
+    "context_3": [
+      "2024-07-01T00:01:00Z",
+      "2026-07-01T00:01:00Z"
+    ],
+    "full": [
+      "2018-07-01T00:01:00Z",
+      "2026-07-01T00:01:00Z"
+    ]
+  },
+  "product_effects": "NONE",
+  "question": "Does the single pre-Bitcoin Faber 10-month UTC-month trend rule, implemented as 1x Binance Spot BTCUSDT or zero-yield USDT at the next month's fixed 00:01Z open, beat same-period same-cost 1x BTC buy-and-hold under all frozen sufficiency, cost, drawdown and context gates?",
+  "research_type": "STRATEGY_CANDIDATE",
+  "review_gate": {
+    "independent_root_review_required_before_seal": true,
+    "pre_result_review": "after root seals, the same independent reviewer verifies the current seal and records a study-local pre_result_review.json bound to that seal; fetch requires this credential",
+    "seal_location": "study-local seal.json created only after the independent static review message",
+    "semantic_digest_exclusions": "seal.json, pre_result_review.json and evidence/ are post-draft artifacts and are not inputs to the five-file semantic digest",
+    "status_change": "the tracked checkpoint remains immutable; seal records current hashes without changing any of the five semantic files"
+  },
+  "replay_independence": {
+    "forbidden_primary_calls": "replay must not call primary parser/source scan, signal ledger, period/action/risk accessors, maximum drawdown, equity-path digest, scenario result, economic gates or primary core",
+    "independent_layers": "raw ZIP/CSV, epoch ms/us, Decimal/schema/grid, source scan, monthly close/SMA/action ledger, period/action/risk access, wealth simulation, maximum drawdown, equity-path digest, scenario result, economic gates and complete core conclusion",
+    "self_check": "embedded synthetic checks audit replay critical functions with both co_names and AST direct-call inspection and compare MDD, relative return, gate inputs, gate outputs, equity-path digests and final core exactly",
+    "shared_only": "canonical JSON and Decimal formatting, frozen constants and dataclasses, and seal/review/manifest/checksum identity validation"
+  },
+  "rule": {
+    "cash_target": "0x BTC and 100% USDT",
+    "equality": "cash",
+    "long_target": "1x fully funded BTC spot",
+    "monthly_close": "close of the final complete UTC daily bar in calendar month m",
+    "next_actionable_time": "next calendar month at 00:01:00Z using that official 1m kline open",
+    "signal": "target 1 when C_m > mean(C_m through C_m-9), else target 0",
+    "signal_availability": "only after calendar month m is fully closed",
+    "warmup": "10 consecutive complete valid UTC months; fewer means cash and no evaluable period"
+  },
+  "sample_sufficiency": {
+    "context_1_target_switches_min": 1,
+    "context_2_target_switches_min": 1,
+    "context_3_target_switches_min": 1,
+    "failure": "INSUFFICIENT_EVIDENCE before any economic metric or gate is calculated",
+    "full_target_switches_min": 4,
+    "switch_definition": "a scheduled 00:01 target change from the period's current 0/1 target, including an initial cash-to-BTC change after reset but excluding forced terminal liquidation"
+  },
+  "schema_version": 1,
+  "status": "DRAFT_AWAITING_ROOT_INDEPENDENT_REVIEW_BEFORE_SEAL",
+  "trial_count": 1
+}

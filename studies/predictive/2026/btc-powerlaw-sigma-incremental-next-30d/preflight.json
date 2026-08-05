@@ -1,0 +1,83 @@
+{
+  "canonical_digest": "2c657d2ad3786536508bd745cdb0a5cfec9dce7e8df113501d072c84146ecd95",
+  "checkpoint_canonical_digest": "1fb92ca0b791eca8230e3a5e3bde43533468b378f5737b8a556f6071e7892a57",
+  "checkpoint_sha256": "ceb9efafb44099beaab0a1ad811c0d9e1cd6ca0a6b7fa12817ab5a5f1cd7fb4f",
+  "feature_availability": {
+    "log_age_0": {
+      "finite_rows": 5848,
+      "first_finite_date": "2010-07-18"
+    },
+    "log_price_level": {
+      "finite_rows": 5848,
+      "first_finite_date": "2010-07-18"
+    },
+    "momentum_365": {
+      "finite_rows": 5483,
+      "first_finite_date": "2011-07-18"
+    },
+    "rv_90": {
+      "finite_rows": 5758,
+      "first_finite_date": "2010-10-16"
+    },
+    "sigma_0": {
+      "finite_rows": 5119,
+      "first_finite_date": "2012-07-16"
+    },
+    "sigma_minus_365": {
+      "finite_rows": 5119,
+      "first_finite_date": "2012-07-16"
+    },
+    "sigma_plus_365": {
+      "finite_rows": 5119,
+      "first_finite_date": "2012-07-16"
+    }
+  },
+  "generated_at_utc": "2026-07-23T04:57:04Z",
+  "manifest_canonical_digest": "a0f45feaec4563c30d482f9664e41a30428e1003481e59bdc155d5747670119c",
+  "manifest_sha256": "93eca231fc329935068860b15358e10b60b4467d53bcec2cac59eeef3330d134",
+  "origin_structure": {
+    "all_selected_training_windows_are_consecutive_calendar_days": true,
+    "eligible_origins": 118,
+    "first_eligible_origin": "2016-08-31",
+    "joint_complete_month_ends_with_mature_target": 167,
+    "last_eligible_origin": "2026-05-31",
+    "maximum_available_mature_training_rows": 5037,
+    "minimum_available_mature_training_rows": 1477,
+    "month_end_candidates": 192
+  },
+  "product_effects": "NONE",
+  "prohibited_outcomes_in_preflight": [
+    "prices",
+    "returns",
+    "model_coefficients",
+    "predictions",
+    "losses",
+    "skills"
+  ],
+  "quality_checks": {
+    "all_training_windows_consecutive_calendar_days": true,
+    "cutoff_present": true,
+    "daily_grid_contiguous": true,
+    "minimum_origin_count_structurally_possible": true,
+    "no_duplicate_dates": true,
+    "positive_finite_prices": true,
+    "single_page_response": true,
+    "source_manifest_valid": true,
+    "utc_midnight_timestamps": true
+  },
+  "quality_status": "PASS",
+  "schema_version": 1,
+  "source_identity_digest": "d35189017f6adb7b88b3040ff87e2c42f242310772a9d8c272c47844e5c8034e",
+  "source_structure": {
+    "all_prices_positive_finite": true,
+    "all_timestamps_utc_midnight": true,
+    "daily_grid_gaps": 0,
+    "duplicates": 0,
+    "first_date": "2010-07-18",
+    "last_date": "2026-07-21",
+    "next_page_url": null,
+    "raw_timestamp_digest": "b05286e0d651a69c5600faddf60987b573ed0db4722ed10a8c3dd3f846d180c3",
+    "rows": 5848
+  },
+  "study_sha256": "cf4f3e3383f4b5c6db58a4f28161f874ec3a5bf98278993428fa66daeaa54e63"
+}

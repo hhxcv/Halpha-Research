@@ -1,0 +1,33 @@
+{
+  "canonical_digest": "a40587e7d80d7309a9b2efd0db6e8166ad3e73891e0819658c47b5f560ab812d",
+  "checkpoint_canonical_digest": "1fb92ca0b791eca8230e3a5e3bde43533468b378f5737b8a556f6071e7892a57",
+  "checkpoint_sha256": "ceb9efafb44099beaab0a1ad811c0d9e1cd6ca0a6b7fa12817ab5a5f1cd7fb4f",
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "python": "3.11.9",
+    "scikit_learn": "1.9.0",
+    "scipy": "1.17.1"
+  },
+  "frozen_document_sha256": {
+    "README.md": "51e75aa21afd33ebd4e5237359c093e24ff1f2559402bd3e956802206f9da029",
+    "preregistration.md": "d9cde49f2342d717733020d0168d3cb5289a2e30e13c40cbb8fb74697f9548ab",
+    "sources.md": "8acffa599f3aac535c179e1e14e7c21226482a13b8b809ec0109490b48ee6e17"
+  },
+  "generated_at_utc": "2026-07-23T04:57:22Z",
+  "manifest_canonical_digest": "a0f45feaec4563c30d482f9664e41a30428e1003481e59bdc155d5747670119c",
+  "manifest_sha256": "93eca231fc329935068860b15358e10b60b4467d53bcec2cac59eeef3330d134",
+  "preflight_canonical_digest": "2c657d2ad3786536508bd745cdb0a5cfec9dce7e8df113501d072c84146ecd95",
+  "preflight_sha256": "46aa24184ab0674867fb1f34eee8a5a6d20f66280fbae4046b4ab0ca3edf852d",
+  "product_effects": "NONE",
+  "requirements_sha256": "a3ca6a16eda85ef9f9fea11f12cb6ff83195fa93095004832d5b974a49368ed1",
+  "result_files_absent": {
+    "development": true,
+    "gate": true,
+    "replay": true
+  },
+  "rule_state": "FROZEN_BEFORE_TARGET_RETURN_COMPUTATION",
+  "schema_version": 1,
+  "source_identity_digest": "d35189017f6adb7b88b3040ff87e2c42f242310772a9d8c272c47844e5c8034e",
+  "study_sha256": "cf4f3e3383f4b5c6db58a4f28161f874ec3a5bf98278993428fa66daeaa54e63"
+}

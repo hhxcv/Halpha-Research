@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-23T00:00:00+08:00",
+  "research_type": "STRATEGY_CANDIDATE",
+  "candidate_family_id": "RESEARCH_BTCUSDT_USDM_QUARTERLY_BASIS_CARRY_2026",
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "question": "Can a fixed, same-venue, fully-funded long BTCUSDT spot / short current-quarter USD-M delivery-futures position entered only when observable convergence premium covers stress costs and a 4% annual capital hurdle remain positive across sequential contract cohorts with bounded margin and liquidity risk?",
+  "primary_claim": "A single economically fixed quarterly-basis convergence rule has positive stress net return after an active-time 4% capital hurdle in development, evaluation and confirmation, with broad contract-level convergence and no dominant episode, and therefore deserves independent Demo/paper execution validation.",
+  "mechanism": "Dated futures converge toward spot near delivery; leveraged directional demand and constrained arbitrage capital can sustain a positive basis before expiry.",
+  "instruments": {
+    "long_leg": "Binance Spot BTCUSDT",
+    "short_leg": "Binance USD-M linear BTCUSDT_YYMMDD current-quarter delivery future",
+    "venue": "Binance",
+    "settlement_dependency": "NONE; both legs close 24 hours before the published delivery timestamp"
+  },
+  "signal_and_execution": {
+    "bar": "8h UTC Binance public-data kline",
+    "information": "completed-bar spot and future closes plus contract delivery timestamp",
+    "observation_window": "from 60 days before delivery through the last signal whose next 8h open is at least 7 days before delivery",
+    "gross_convergence_return_on_capital": "(future_close - spot_close) / (future_close + spot_close)",
+    "entry_threshold": "stress round-trip cost on fully-funded capital + 4% * planned holding days / 365",
+    "entry": "first threshold crossing per contract; equal-BTC legs at the next 8h open",
+    "exit": "both legs at the 8h open exactly 24 hours before delivery",
+    "position": "one BTC spot long and one BTC future short, equal BTC quantity, no rebalance, no pyramiding",
+    "capital": "spot entry notional plus separate future collateral equal to future entry notional; no collateral yield or leverage reuse",
+    "funding": "none for delivery futures",
+    "contract_selection": "the contract is treated as current-quarter only inside the fixed 60-day window; one eligible contract at a time"
+  },
+  "costs_round_trip_on_fully_funded_capital": {
+    "favorable": 0.0016,
+    "base": 0.0024,
+    "stress": 0.0040
+  },
+  "annual_capital_hurdle": 0.04,
+  "periods_by_delivery": {
+    "development": ["2021-03-26T08:00:00Z", "2023-12-29T08:00:00Z"],
+    "evaluation": ["2024-03-29T08:00:00Z", "2025-12-26T08:00:00Z"],
+    "confirmation": ["2026-03-27T08:00:00Z", "2026-06-26T08:00:00Z"]
+  },
+  "development_gate": "data PASS; >=4 entered contracts across >=2 delivery years; aggregate base and stress realized return >0; aggregate stress return after active-time 4% hurdle >0; >=75% of entered contracts have stress excess return >=0; worst contract stress excess return >=-0.50%; aggregate stress max drawdown >=-2%; entry-to-exit basis shrinks for >=80% of entered contracts; no delivery year or single contract contributes >70% of total positive stress excess; maximum futures-high adverse move from entry <50%",
+  "evaluation_gate": "only after development authorization; data PASS; >=2 entered contracts; aggregate base and stress realized return >0; aggregate stress excess >0; >=75% contract stress excess hit rate; worst >=-0.50%; stress max drawdown >=-2%; basis shrink rate >=80%; 2024 and 2025 stress excess each >=0; concentration and <50% adverse-move gates unchanged",
+  "confirmation_gate": "only after evaluation authorization; both 2026H1 contracts must have evaluable entries; both contract stress excess returns >=0; aggregate confirmation base and stress returns and stress excess >0; combined evaluation plus confirmation stress excess >0; all data, concentration, convergence and margin gates remain satisfied",
+  "conclusion_rule": "SUPPORTS_WITHIN_SCOPE only if all sequential gates and an independent replay pass. Adequate activity with a failed economic gate is DOES_NOT_SUPPORT. Failure to generate the predeclared minimum number of entries is INSUFFICIENT_EVIDENCE and does not authorize lowering the threshold.",
+  "diagnostics_not_eligible_for_selection": [
+    "entry and exit 8h quote volume and trade count",
+    "residual basis at exit",
+    "contract-level and delivery-year contributions",
+    "favorable and base costs",
+    "one-bar-later entry and 48-hour-before-delivery exit",
+    "public-archive revision and missing-bar sensitivity",
+    "comparison with the existing continuous BTC spot/perpetual carry result"
+  ],
+  "known_exposure": "BTC spot history through 2026H1 has been viewed in earlier Halpha studies, but the historical USD-M dated-contract price series and this fixed convergence rule have not been read before this checkpoint. These are new mechanism/data inputs but not untouched BTC market history. Genuine independent market evidence begins only after the freeze date.",
+  "allowed_fixes_after_checkpoint": [
+    "download, checksum, archive listing, parsing, delivery-time, timestamp and data-quality defects",
+    "implementation defects that do not alter instruments, window, threshold, timing, sizing, costs, periods or gates",
+    "explanatory text and non-selective diagnostics"
+  ],
+  "forbidden_after_checkpoint": [
+    "searching alternative entry thresholds, windows, bars, exit offsets or capital assumptions",
+    "adding funding, trend, volatility, macro, MVRV or discretionary filters",
+    "reading evaluation before development authorization or confirmation before evaluation authorization",
+    "using maker rebates, collateral yield, leverage reuse or assumed settlement convergence to qualify",
+    "treating absent trades as zero-return proof of support"
+  ],
+  "external_anchors": [
+    "BIS Working Paper 1087, Crypto carry",
+    "Gornall, Rinaldi and Xiao, Perpetual Futures and Basis Risk",
+    "Binance official public-data archives and USD-M contract-type definitions"
+  ],
+  "framework": "Python standard library deterministic event simulation; no new third-party dependency",
+  "pre_result_data_revision": "After the rule freeze and before any return was calculated, the official archive check found no BTCUSDT_210326 2021-01 monthly object. That contract lacks the first seven days of the fixed 60-day first-cross window and is pre-excluded as INELIGIBLE_SOURCE_START. The window, threshold, costs, gates and remaining 11 development contracts are unchanged; development data PASS requires every other contract to be complete.",
+  "product_effects": "NONE; a passing result only authorizes proposing an independently authorized Demo/paper validation"
+}

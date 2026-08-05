@@ -1,0 +1,25 @@
+{
+  "bound_parent_canonical_digest": {
+    "checkpoint.json": "1650d19a5bdd723ae27757b0d52e1839bedde753373c9203c40b2d1fa65724e6",
+    "preflight.json": "219381bfbee7a42a1fec81c673f37ff3966ff5cc7803c9f8e684a2521763ca5e",
+    "source_manifest.json": "46e9de2dc16d9434bf9d8729b59060ef4ad7274df15903fbf5e4c5196aff35db"
+  },
+  "bound_parent_sha256": {
+    "checkpoint.json": "8b2d07be64b544c0c8aaded8440f1fbbe304fddc11dfd59bd523f7d571028c9b",
+    "preflight.json": "65281dba1f4d908405afebfb62dfaabf72c6adaa46c89d7282c5d83ca40c01bb",
+    "source_manifest.json": "6e06c07b04150db5ad1583e07400071d115ab9b286335d3ac3d09a4ffbb602ab",
+    "study.py": "4269fc7cb26341ca43bef65946585c782550eb9208da50a153b3e4965e1f6ac1"
+  },
+  "canonical_digest": "7ed0cb05850ccf529a3e2beaf7e55176e0be47b194592d6ce1b1bc9639fc8e4a",
+  "expected_archive_key_digest": "41b4d1d142d3e29b2f81ab3c135f62fb753901a0a819169cde86f34067cde55b",
+  "generated_at_utc": "2026-07-23T22:45:02Z",
+  "question_id": "BTC_DVOL_INCREMENTAL_NEXT_30D_REALIZED_VARIANCE_BINANCE_TRANSFER_V1",
+  "schema_version": 1,
+  "semantic_file_sha256": {
+    "README.md": "d3ab1531275890ae8b8fe08b56f61b1793f28637404e065146ece3c3268edb50",
+    "checkpoint.json": "4ae0ba1bddc2252884715cff52c2d5bd0344aedac670bd2fd3b4186fc21030d0",
+    "sources.md": "612bad40ae688bdcfe503b66769105527368c59af8ad95339365c8a2965f28ee",
+    "study.py": "ed485518c6b808de1b7b431c4f97bed0a1c268b12b2ac583f0c76692416454df"
+  },
+  "state": "SEALED_BEFORE_BINANCE_PRICE_BYTES"
+}

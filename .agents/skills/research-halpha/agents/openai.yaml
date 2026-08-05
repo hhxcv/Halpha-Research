@@ -1,0 +1,4 @@
+interface:
+  display_name: "Halpha Strategy Research"
+  short_description: "Run decision-focused standalone trading research"
+  default_prompt: "Use $research-halpha to select and run the smallest falsifiable study that can improve a current trading decision."

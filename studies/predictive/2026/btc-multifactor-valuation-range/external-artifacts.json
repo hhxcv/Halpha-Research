@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "data_root_env": "HALPHA_RESEARCH_DATA_ROOT",
+  "migration_receipt": {
+    "relative_path": "migration-receipts/2026-07-25-current-btc-research-v1.json",
+    "sha256": "3d374144b104ea68a50936d28aa870f0cde6f134707f2d322ab7e222d51c8602"
+  },
+  "artifacts": [
+    {
+      "kind": "derived",
+      "original_path": "evidence/development-predictions.csv",
+      "relative_path": "derived/btc-multifactor-valuation-range/development-predictions.csv",
+      "bytes": 1205356,
+      "sha256": "4255dec7741ca5e025e1263fc195d5358947ec6c309d12b1c349861be9174c62"
+    },
+    {
+      "kind": "derived",
+      "original_path": "evidence/later-predictions.csv",
+      "relative_path": "derived/btc-multifactor-valuation-range/later-predictions.csv",
+      "bytes": 711164,
+      "sha256": "4f5d3f5b4ca6d7e96dc24413f436df09187d8df7fe83034fb513ce6b46b220a7"
+    }
+  ]
+}

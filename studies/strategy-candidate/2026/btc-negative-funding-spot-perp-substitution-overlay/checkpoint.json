@@ -1,0 +1,161 @@
+{
+  "baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "benchmark": "same-start same-cost 1x Binance Spot BTCUSDT buy-and-hold with hourly spot-open marks and no terminal sale",
+  "candidate_id": "BTC_NEGATIVE_FUNDING_SPOT_PERP_SUBSTITUTION_2026",
+  "canonical_digest": "32a1a65457bb761c79adfdc4fffde4caa6df64bb150efbcd20850711202f7abf",
+  "conclusions": {
+    "all_pass": "SUPPORTS_WITHIN_EXPOSED_HISTORY_FOR_SEPARATELY_AUTHORIZED_DEMO_OR_PAPER_FORWARD_VALIDATION_ONLY",
+    "economic_failure": "DOES_NOT_SUPPORT",
+    "source_recompute_solvency_or_sample_sufficiency_failure": "INSUFFICIENT_EVIDENCE"
+  },
+  "costs_per_order": {
+    "base": 0.0016,
+    "stress": 0.0026
+  },
+  "created_at": "2026-07-24T00:00:00+08:00",
+  "economic_gate_count": 10,
+  "economic_gates": {
+    "development_stress_relative_strictly_positive": true,
+    "evaluation_stress_relative_strictly_positive": true,
+    "full_base_hourly_mdd_not_worse": true,
+    "full_base_strictly_above_bh": true,
+    "full_stress_episode_increment_median_strictly_positive": true,
+    "full_stress_hourly_mdd_not_worse": true,
+    "full_stress_positive_episode_fraction_min_inclusive": 0.5,
+    "full_stress_relative_min_inclusive": 0.05,
+    "full_stress_strictly_above_bh": true,
+    "recent_base_relative_nonnegative": true
+  },
+  "episode": {
+    "counterfactual_cost": "none",
+    "increment": "(ending_spot_quantity * exit_spot_open) / (entry_pre_action_spot_quantity * exit_spot_open) - 1",
+    "median": "sorted odd middle or arithmetic mean of the two middle values",
+    "positive_fraction": "strictly positive increments divided by all closed episodes including terminal",
+    "terminal": "forced conversion closes exactly one episode"
+  },
+  "equity_path": [
+    "initial capital 1",
+    "post-initial-spot-cost equity",
+    "every exact-hour post-funding/post-action equity",
+    "post-terminal-conversion equity"
+  ],
+  "exposure": {
+    "cash_yield": 0,
+    "maximum_target_leverage": 1,
+    "perp": "long-only target mark notional = 1.0 * post-trade equity",
+    "spot": "all post-cost equity in BTC spot"
+  },
+  "forbidden_after_seal": [
+    "change funding sign, consecutive count, one-hour delay, event order, pending semantics, boundaries or counter reset",
+    "add a funding magnitude threshold or select a favorable threshold from prior carry studies",
+    "change 1x long-only exposure, ledger equations, costs, cash yield, terminal spot conversion, equity path or solvency buffer",
+    "change source-object binding, timestamp unit handling, funding interval rules, periods, benchmark, sufficiency preconditions or gates",
+    "add price, basis, trend, volatility, macro, valuation, on-chain, open-interest or discretionary filters",
+    "substitute venue or source after outcome access",
+    "run Demo, product, account, capital or order action"
+  ],
+  "funding": "-quantity * mark_open * archived_last_funding_rate",
+  "historical_exposure": {
+    "broad_input_history_previously_exposed": true,
+    "claim_limit": "Any pass is exposed-history support for separately authorized forward validation, not historical blindness.",
+    "exact_overlay_outcome_before_checkpoint": "NOT_COMPUTED"
+  },
+  "hourly_low": "entry hour is included when PERP remains open; exit hour is excluded; funding enters wallet before the low check",
+  "initial_spot_root": {
+    "post_cost_equity": "q0*S_start = 1/(1+c)",
+    "strategy_and_benchmark": "q0 = 1 / (S_start*(1+c)) for every full/context scenario"
+  },
+  "ledger": {
+    "entry_cash_after_spot_sale": "C0 = q_spot * S * (1-c)",
+    "entry_equations": "E = C0 - c*q*F + q*(M-F) and q*M = E",
+    "entry_unique_positive_root": "q = C0 / (F*(1+c))",
+    "exit_cash": "C1 = E_mark + q*(F_exit-M_exit) - c*q*F_exit",
+    "exit_spot_quantity": "q_spot_new = C1 / (S_exit*(1+c))",
+    "perp_mark_equity": "E_mark = W + q*(M_current-F_entry); funding updates W only",
+    "perp_wallet_anchor": "W = C0 - c*q*F_entry",
+    "validity": "all numeric values are finite; S/F/M/mark_low, quantities, notionals, wallet, equity and post-action cash/balances are strictly positive; cost is nonnegative; rate, funding cashflow, basis and PnL may be signed but must satisfy their frozen equations; actions must be feasible; otherwise INSUFFICIENT_EVIDENCE"
+  },
+  "maximum_drawdown": "min_t(equity_t/running_max_t(equity)-1) <= 0 over initial 1, post-initial-cost equity, every exact-hour post-event/action equity and post-terminal-conversion equity; strategy_mdd >= bh_mdd means not worse",
+  "mechanism_family_id": "BTC_NEGATIVE_FUNDING_SUBSTITUTION_CARRY_2026",
+  "periods": {
+    "boundary": "each context resets capital, state and counters; start and end funding events are excluded; end is terminal mark and at most one forced spot conversion",
+    "development_context": [
+      "2021-01-01T01:00:00Z",
+      "2024-01-01T01:00:00Z"
+    ],
+    "evaluation_context": [
+      "2024-01-01T01:00:00Z",
+      "2026-01-01T01:00:00Z"
+    ],
+    "full": [
+      "2021-01-01T01:00:00Z",
+      "2026-06-30T17:00:00Z"
+    ],
+    "recent_context": [
+      "2026-01-01T01:00:00Z",
+      "2026-06-30T17:00:00Z"
+    ]
+  },
+  "product_effects": "NONE",
+  "question": "Can a threshold-free two-negative-in/two-nonnegative-out switch between 1x BTC spot and 1x long BTCUSDT perpetual add stable net value over continuous spot buy-and-hold after four-leg costs, funding, basis, hourly risk and forced terminal return to spot?",
+  "research_type": "STRATEGY_CANDIDATE",
+  "sample_sufficiency_preconditions": {
+    "evaluation_closed_episodes_min": 2,
+    "failure": "INSUFFICIENT_EVIDENCE before economic-gate interpretation",
+    "full_closed_episodes_min": 10,
+    "recent_closed_episodes_min": 1
+  },
+  "schema_version": 1,
+  "sealed_at_utc": "2026-07-23T19:18:09Z",
+  "solvency_gate": {
+    "claim_boundary": "fixed research buffer, not historical exchange liquidation replication",
+    "equity_strictly_positive": true,
+    "minimum_equity_to_long_notional_at_hourly_mark_low": 0.75
+  },
+  "source_contract": {
+    "archive_member": "only the CSV with the ZIP basename may be consumed",
+    "checksum": "every ZIP requires its same-path .CHECKSUM",
+    "checksum_count": 264,
+    "coverage": "first post-start event is no farther than its interval and end minus last pre-end event is less than its interval",
+    "failure": "missing, duplicate, non-exact, source-mismatched, checksum-invalid, interval-invalid or unexplained-gap data is INSUFFICIENT_EVIDENCE; no fill, resample or source substitution",
+    "fetch_manifest": "canonical sorted entries of path, url, size and current-byte SHA-256 for every ZIP and CHECKSUM",
+    "funding_header": "calc_time,funding_interval_hours,last_funding_rate",
+    "funding_interval": "finite integer hours in (0,24]; adjacent gap equals the previous or current declared interval; no silent fixed-8h assumption",
+    "funding_visibility": "rate becomes usable only at calc_time",
+    "kline": "exact UTC-hour 1h row; finite positive OHLC; low <= open,close <= high; every consumed key uniquely binds its frozen object",
+    "months": "2021-01..2026-06",
+    "objects": {
+      "contract_monthly": "futures/um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-YYYY-MM.zip for 2021-01..2026-06",
+      "funding_monthly": "futures/um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-YYYY-MM.zip for 2021-01..2026-06",
+      "mark_monthly": "futures/um/monthly/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-YYYY-MM.zip for 2021-01..2026-06",
+      "spot_monthly": "spot/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-YYYY-MM.zip for 2021-01..2026-06"
+    },
+    "preseal_source_revision": "2026-07-01 daily funding ZIP and CHECKSUM returned 404 in an outcome-free sibling fetch; before this study was sealed or had any market outcome, terminal was frozen to the reachable monthly boundary; no other rule or gate changed",
+    "root": "https://data.binance.vision/data",
+    "source_identity": "digest of the canonical fetch manifest, bound to the current semantic digest and recomputed from current bytes by preflight, analyze, replay and qualify",
+    "terminal": "2026-06-30T17:00:00Z, one hour after the final 2026-06-30T16:00:00Z monthly funding settlement",
+    "terminal_monthly_consumption": "the 2026-06 monthly objects must provide terminal spot/contract/mark keys and the final pre-terminal 16:00Z funding event",
+    "timestamp_units": "recognize milliseconds or microseconds by digit count; no period-wide unit assumption",
+    "zip_count": 264
+  },
+  "state_machine": {
+    "enter_perp": "after second consecutive settled rate < 0, act at next exact UTC hour",
+    "event_order": [
+      "mark old PERP state at the exact-hour mark open",
+      "settle same-hour funding and update counters on the pre-action state",
+      "unconditionally execute an older pending action scheduled for this hour",
+      "discard any same-hour trigger formed in the old state when an older pending action executes",
+      "otherwise schedule a newly confirmed action for the next exact UTC hour",
+      "reset counters after transition, check risk, then record hourly equity"
+    ],
+    "exit_perp": "after second consecutive settled rate >= 0, act at next exact UTC hour",
+    "funding_boundary": "consume only period_start < calc_time < period_end; a trigger at T can only schedule T+1h",
+    "initial": "SPOT",
+    "pending_action": "at most one; later funding cannot cancel or retime it",
+    "period_start": "SPOT with both sign counters reset to zero; pre-period funding is ignored",
+    "reset_counts_after_transition": true,
+    "scenario_action_times": "base and stress must be identical",
+    "terminal_perp": "new PERP entry at period_end is forbidden; a pending exit at period_end merges with one forced close-and-buy-spot; later pending actions are ignored; no double exit"
+  },
+  "status": "SEALED_BEFORE_SOURCE_PREFLIGHT_OR_OUTCOME_READ"
+}

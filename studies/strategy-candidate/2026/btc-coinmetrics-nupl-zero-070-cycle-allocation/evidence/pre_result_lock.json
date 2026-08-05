@@ -1,0 +1,20 @@
+{
+  "artifact": "pre_result_lock",
+  "canonical_digest": "bd8f9b7ee097e93e78392726de03583cfc4789add23e2cc03cf6178a3bd21ef8",
+  "checkpoint_digest": "444b319d3397729f74cca45ca9ba5886f2b076a7a377dc8c556aa84671663eba",
+  "configuration_digest": "903e6445529b140a6996714b8492be4acacc409ca58523e0eba2957df73adfc2",
+  "environment": {
+    "decimal_precision": "80",
+    "decimal_rounding": "ROUND_HALF_EVEN",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python_executable_name": "python.exe",
+    "python_implementation": "CPython",
+    "python_version": "3.11.9"
+  },
+  "locked_at_utc": "2026-07-23T13:54:53Z",
+  "manifest_digest": "77a39f7a44bb1e7a0e79ecfa28c63581f4aca83a155ead49792c33a36a59e246",
+  "preflight_digest": "45a90bbb68293ff6138e2d6ceebb759b394fd04f9ba9bb47a65ff1466a185b74",
+  "result_artifacts_absent_before_lock": true,
+  "seal_digest": "ef0c4da3e8fb6eeae3f57cefcb73ea4c2b4945eafda545ae3ce84510bf0fe9e5",
+  "study_py_sha256": "d4203353e9bf574bfc35d8fb823609f3916c38914312c9ee61c5142ea062cb04"
+}

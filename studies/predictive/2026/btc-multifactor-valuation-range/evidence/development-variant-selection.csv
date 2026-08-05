@@ -1,0 +1,6 @@
+variant_family,parameter,model,pooled_wis,pooled_skill_vs_m0,selected
+linear_alpha,0.0,M1_LINEAR_CORE__alpha=0,0.5988463638992632,-0.5050073119652274,False
+linear_alpha,0.01,M1_LINEAR_CORE__alpha=0.01,0.5372979595399534,-0.3702948361536631,False
+linear_alpha,0.05,M1_LINEAR_CORE__alpha=0.05,0.45554886056975236,-0.20372405027295956,True
+gbr_depth,1.0,M2_GBR_CORE__depth=1,0.4304312655709987,-0.1492989437980825,True
+gbr_depth,2.0,M2_GBR_CORE__depth=2,0.4623809732881356,-0.20473829701830792,False

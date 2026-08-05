@@ -1,0 +1,28 @@
+{
+  "artifact": "seal",
+  "candidate_id": "BTC_COINMETRICS_MVRV_MOMENTUM_365D_LONG_CASH_D2_V1",
+  "canonical_digest": "64925b022912fdff9d5318106aad74a030fd70be9f91db51dfeb8790e49aaae3",
+  "checkpoint_canonical_digest": "497e5e47ef4e91f41e5d62b1814d784e59f5de358de516b36c06d8aa6940089a",
+  "checkpoint_semantic_digest": "055f2c5ea678550094ac6e99f885c4a33f0c1efdbee55ef216a5c1f0dc7528ad",
+  "checkpoint_sha256": "797f7f33c13466781a985e4095e3987184da66799fe1192585ce1d42e400c4a7",
+  "environment": {
+    "decimal_precision": "80",
+    "decimal_rounding": "ROUND_HALF_EVEN",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python_executable_path": ".venv\\Scripts\\python.exe",
+    "python_executable_sha256": "b70275ad94210fce7548761143be5e177769721045e287bb6c80aac3f928c65b",
+    "python_implementation": "CPython",
+    "python_version": "3.13.14"
+  },
+  "ignored_transient_entries": [
+    ".ruff_cache",
+    "__pycache__"
+  ],
+  "sealed_at_utc": "2026-07-24T00:08:05Z",
+  "semantic_file_sha256": {
+    "README.md": "aafc7594916412a9522bb44dc92aa7cc10442147e9bd5cee30fa11be74caade1",
+    "preregistration.md": "da4c6404fedd465a5fd026d1b09b29c2269b8374e7a53fd854526c1c0b52172c",
+    "sources.md": "211de43470f08559be8059fa019b3dd0c02f2f6a62d4696df6f9f054256db213",
+    "study.py": "c08912b44d65b3a4ffaef1085c3d63e47d72cfcf5d4bce215daa7ef16788da4d"
+  }
+}

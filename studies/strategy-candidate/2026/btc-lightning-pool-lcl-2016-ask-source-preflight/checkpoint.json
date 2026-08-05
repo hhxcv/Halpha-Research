@@ -1,0 +1,72 @@
+{
+  "checkpoint_version": 1,
+  "fixed_at_local_date": "2026-07-23",
+  "timezone": "Asia/Shanghai",
+  "research_kind": "STRATEGY_CANDIDATE",
+  "question": "Can a fixed native-BTC Lightning Pool 2016-block script-enforced maker ask produce a realistically verifiable positive net-BTC increment versus same-initial-BTC self-custody B&H, with complete point-in-time sources and implementation maturity suitable for later validation?",
+  "candidate_id": "BTC_LIGHTNING_POOL_LCL_2016_BLOCK_ASK_V1",
+  "project_baseline_commit": "60ca3a1a593ae5dd7e3ce4a5b4f18011435e0c92",
+  "implementation_identity": {
+    "repository": "https://github.com/lightninglabs/pool",
+    "tag": "v0.7.0-beta",
+    "commit": "2b7f263efc135fd2b7daa50370613ede1f8d1209"
+  },
+  "fixed_rule": {
+    "lease_duration_blocks": 2016,
+    "channel_type": "script-enforced",
+    "reference_notional_sats": 10000000,
+    "reference_min_channel_sats": 10000000,
+    "reference_lease_premium_percent": 0.3,
+    "active_orders_max": 1,
+    "routing_fee_credit_sats": 0,
+    "borrow": false,
+    "leverage": false,
+    "wrapped_asset": false,
+    "benchmark": "same_initial_native_BTC_in_self_custody"
+  },
+  "search_scope": {
+    "strategy_parameter_trials": 1,
+    "allowed_endpoints_before_second_checkpoint": [
+      "https://pool.lightning.finance/v1/pool/auction/terms",
+      "https://pool.lightning.finance/v1/pool/market/info",
+      "https://pool.lightning.finance/v1/pool/batch/snapshots?num_batches_back=1"
+    ],
+    "full_batch_history": "PROHIBITED_UNLESS_SOURCE_GATES_1_TO_4_PASS",
+    "local_strategy_results": "PROHIBITED"
+  },
+  "method_identity": {
+    "script": "source_probe.py",
+    "sha256": "ce9cbe67806abe2c29da0f32c6f088c423c777e6b6b7aed2a311b4f1792edb67",
+    "python": "3.13.14",
+    "dependencies": "stdlib_only"
+  },
+  "previously_exposed": [
+    "Official teaching reference: 10,000,000 sats, 0.30%, 2016 blocks",
+    "Official documentation example clearing_price_rate 1636",
+    "Search-engine dynamic snippet showing clearing_price_rate 152",
+    "Unreliable Terminal static fallback showing zero activity while batch metrics failed"
+  ],
+  "source_gates": [
+    "Official endpoints return parseable raw JSON with hashes",
+    "Snapshot carries batch time, transaction, matched market, rate, amount, and channel type",
+    "Historical execution, account, chain, and close costs are point-in-time recoverable",
+    "Unmatched orders, eligibility, priority, online state, and failed batches are recoverable",
+    "Implementation security and recovery maturity are adequate",
+    "Conservative direct net premium and tail-risk payback are meaningful"
+  ],
+  "allowed_fixes": [
+    "HTTP timeout, TLS, compression, or JSON serialization only",
+    "Pure field-name mapping after official schema change",
+    "Raw-response and manifest atomicity",
+    "User-Agent change without endpoint expansion"
+  ],
+  "forbidden_rescues": [
+    "Change rate, duration, amount, channel type, or tier after outcomes",
+    "Add routing fees, borrowing, leverage, wrapped assets, or another venue",
+    "Backfill historical fees with current terms",
+    "Treat matched orders as the complete order book",
+    "Download full history after a source gate fails",
+    "Run a node, wallet, account, payment, or order action"
+  ],
+  "opening_rule": "Run source_probe.py once; use the three responses only for reachability, schema, latest timestamp, and non-empty aggregate activity. Never choose ask parameters from the returned clearing rate."
+}

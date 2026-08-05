@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-07-30T00:00:00Z",
+  "baseline_commit": "4cd5141f583c0d4e96125a63d813568f7cd64502",
+  "research_kind": "PREDICTIVE",
+  "predictor_id": "RESEARCH_WATCHLIST_ENTITY_ADJUSTED_WALLET_COORDINATION_2026",
+  "question": "For owner-watchlisted BNB Chain tokens, can point-in-time entity-adjusted concentration and coordinated-wallet activity improve early warning of a later sharp price rise over raw-address holder concentration?",
+  "baseline": "raw-address top-k concentration after excluding only known LP, burn and exchange addresses",
+  "candidate_incremental_features": [
+    "entity_adjusted_free_float_concentration",
+    "common_funder_time_and_amount",
+    "shared_execution_contract_and_method",
+    "synchronised_buy_sell_cadence",
+    "fragmentation_and_consolidation_flow",
+    "common_cex_deposit_destination",
+    "persistent_cross_token_wallet_cohorts"
+  ],
+  "primary_outcomes_for_future_forward_test": [
+    "precision_recall_auc",
+    "precision_at_alert_budget",
+    "median_lead_time_to_fixed_price_activation",
+    "false_alerts_per_token_week",
+    "incremental_value_over_raw_holder_concentration",
+    "data_completeness_at_alert_time"
+  ],
+  "known_exposure": "MYX and COAI were selected because their large price moves and public wallet investigations were already known. All case outcomes, analyst claims and the MYX wallet list are exposed.",
+  "pre_checkpoint_target_result_exposure": "FULL_CASE_OUTCOMES_EXPOSED",
+  "allowed_claim_strength": "source feasibility and retrospective forensic reconstruction only; no stable predictive, causal, criminal-attribution or tradable claim",
+  "falsifier": "In a later frozen multi-token walk-forward evaluation, entity-adjusted coordination fails to improve precision, lead time or alert burden over raw holder concentration, or the necessary point-in-time data are incomplete or operationally unaffordable.",
+  "product_effects": "NONE",
+  "bounded_research_conclusion": "INSUFFICIENT_EVIDENCE"
+}
+

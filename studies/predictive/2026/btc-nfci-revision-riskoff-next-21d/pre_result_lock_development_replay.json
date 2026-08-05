@@ -1,0 +1,18 @@
+{
+  "allowed_fixes": "source-access or implementation defects only; no question, model, phase, horizon, control, exclusion, or gate changes",
+  "checkpoint_content_digest": "d6a3277719b70a16038ca937672c2f584c14fe8754ef52288e7594b46366c856",
+  "checkpoint_sha256": "85601746fc29d0bc0ab03db6df4ea9a05dedcdbdda09b23350d5910f69fa733d",
+  "content_digest": "5016f2c8c356b934bcb166a0ba50b8261eab419da4aa899c00c2ccb90ca6d8d9",
+  "generated_at_utc": "2026-07-23T03:26:33Z",
+  "manifest_content_digest": "17df06c6e02e3969410197796c1e48112eb0cd7be5639e0ce7f81529edd922e1",
+  "manifest_sha256": "58f38db485849457d622b863e6dd7aded164dd089caf84f5deb8c19cb138985b",
+  "phase": "development_replay",
+  "preflight_content_digest": "dbe01c1c75767e065844049b87dfe6f5a7a7c50de721aae8a0e0bce39d9ab59b",
+  "preflight_sha256": "3830536da7f036997a9b55e2e62de4b33b20d566304350e5cb51f06d8db1e295",
+  "prior_phase_bundle": null,
+  "product_effects": "NONE",
+  "rule_state": "FROZEN_BEFORE_TARGET_RETURN_COMPUTATION",
+  "schema_version": 1,
+  "source_identity_digest": "fb43c1eddf081491112ec1e7dad7d81401e6eb6945ec583fcc46c46936c86dd0",
+  "study_sha256": "6854afc90e652a6557b94cd0757ed1e67e456c76bf8388299213a68bd940c23a"
+}

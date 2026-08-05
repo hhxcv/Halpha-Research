@@ -1,0 +1,14 @@
+{
+  "checkpoint_content_digest": "8bf89c090dc5a2c4c00ceb77f2f9568f0138e55dd7849019fd00d2e33a6721e8",
+  "checkpoint_sha256": "c924230910bf36761b458bcb645716d5e6893a08e540b1027848f3de3b2b0391",
+  "content_digest": "8ce82b80f1350fc710ac13169160ec5c18a9e10fb7b647e50c5647b63039bb76",
+  "created_at": "2026-07-23T04:12:13Z",
+  "manifest_content_digest": "ac71684cf9bfa35ba8adf24db00bbdea9911e289acaaecb0e202248970f818df",
+  "manifest_sha256": "0f806e00586c90cf0c7e5f1ec472095b816912ba4762c33b0203cd82c447ee63",
+  "preflight_content_digest": "cedd3fdc95b26744274bb28181a7d60740df91aba2c0a3371f1c0a101d30b9a2",
+  "preflight_sha256": "e3dc1638e153fde78f2dcdd7f928b2e6b254b7806777fb5ffa8bc126272fb7bd",
+  "product_effects": "NONE",
+  "rule_state": "FROZEN_BEFORE_STRATEGY_OUTCOME",
+  "schema_version": 1,
+  "study_sha256": "dc97aaf8d683b64d8d7edf587c4771e7e75e4cf25965bcc4062ec5c670894da1"
+}

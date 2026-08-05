@@ -1,0 +1,93 @@
+{
+  "as_of": "2026-07-22",
+  "baseline_commit": "0bdfeffa616260cebd2d2188ddc8deb9e85c77f4",
+  "research_kind": "COMPARATIVE_OR_MECHANISM",
+  "question": "Which fixed positive-but-insufficient candidates merit genuinely forward incubation?",
+  "conclusion": "INSUFFICIENT_EVIDENCE",
+  "core_qualification_ready": 0,
+  "active_forward_incubations": 1,
+  "candidates": [
+    {
+      "id": "RESEARCH_PPC14_TOP_TERCILE_MOM14_TOP_TERCILE_WEEKLY_LONG_0P25X_V1",
+      "status": "FORWARD_INCUBATE",
+      "historical_conclusion": "INSUFFICIENT_EVIDENCE",
+      "rule_change_allowed": false,
+      "first_eligible_entry_utc": "2026-07-27T00:00:00Z",
+      "minimum_eligible_weeks": 26,
+      "twenty_sixth_entry_utc": "2027-01-18T00:00:00Z",
+      "first_checkpoint_complete_utc": "2027-01-25T00:00:00Z",
+      "earliest_complete_decision_utc": null,
+      "positive_gate_decision_possible_at_first_checkpoint": true,
+      "power_calibration_conclusion": "DOES_NOT_SUPPORT",
+      "power_if_true_net_edge_is_50bp_per_eligible_week": 0.0592,
+      "null_joint_false_positive": 0.0178,
+      "maturity_caveat": "No-action or ineligible weeks delay the first checkpoint; at least two market states are also required. Exact power calibration shows a non-pass at 26 weeks is usually inconclusive rather than evidence of no edge.",
+      "reason": "simple weekly mapping and positive-but-uncertain economics justify retaining unchanged observations, but 26-week exact joint power is only 5.92% for a true 50 bp weekly net edge; this is a first checkpoint, not a promised complete decision"
+    },
+    {
+      "id": "RESEARCH_CTREND_TOP_QUINTILE_WEEKLY_LONG",
+      "status": "RETAIN_NOT_ACTIVE",
+      "historical_conclusion": "INSUFFICIENT_EVIDENCE",
+      "reason": "19.2% model-failure rate and concentration make complexity, not elapsed time, the primary defect"
+    },
+    {
+      "id": "RESEARCH_PERP_VOL90_TOP3_MONTHLY_ONE_SHOT_SHORT_0P25X_V1",
+      "status": "RETAIN_NOT_ACTIVE",
+      "historical_conclusion": "INSUFFICIENT_EVIDENCE",
+      "reason": "all three frozen neighbors negative; monthly sample is slow and exact-slice short risk is high"
+    }
+  ],
+  "observation_policy": {
+    "store_rows_before_maturity": true,
+    "peek_or_change_rule": false,
+    "raw_data": "official public Binance responses outside Git with manifest identities",
+    "derived_data": "all eligible/no-action decisions and costs retained in Git at replay time",
+    "scheduler_or_platform": false,
+    "product_data_or_runtime": false
+  },
+  "next_decision": "Collect the frozen PPC observations without peeking. Do not interpret them before the 26th eligible-week exit. At the first checkpoint a full positive gate may provide useful evidence, but a non-pass normally remains insufficient because exact 50 bp joint power is only 5.92%; no later decision date is currently justified by an exact power calculation. Continue historical work only for an independent mechanism.",
+  "product_effects": "NONE",
+  "evidence_identities": [
+    {
+      "name": "ppc_checkpoint",
+      "path": "studies/strategy-candidate/2026/price-path-continuity-weekly-winner-long/checkpoint.json"
+    },
+    {
+      "name": "ppc_results",
+      "path": "studies/strategy-candidate/2026/price-path-continuity-weekly-winner-long/results.json"
+    },
+    {
+      "name": "ppc_gate",
+      "path": "studies/strategy-candidate/2026/price-path-continuity-weekly-winner-long/development_gate.json"
+    },
+    {
+      "name": "ctrend_checkpoint",
+      "path": "studies/strategy-candidate/2026/ctrend-weekly-top-quintile-one-shot-long/checkpoint.json"
+    },
+    {
+      "name": "ctrend_results",
+      "path": "studies/strategy-candidate/2026/ctrend-weekly-top-quintile-one-shot-long/results.json"
+    },
+    {
+      "name": "highvol_checkpoint",
+      "path": "studies/strategy-candidate/2026/high-volatility-monthly-one-shot-short/checkpoint.json"
+    },
+    {
+      "name": "highvol_results",
+      "path": "studies/strategy-candidate/2026/high-volatility-monthly-one-shot-short/results.json"
+    },
+    {
+      "name": "ppc_power_checkpoint",
+      "path": "studies/comparative-or-mechanism/2026/ppc-forward-gate-power/checkpoint.json"
+    },
+    {
+      "name": "ppc_power_results",
+      "path": "studies/comparative-or-mechanism/2026/ppc-forward-gate-power/results.json"
+    },
+    {
+      "name": "ppc_power_validation",
+      "path": "studies/comparative-or-mechanism/2026/ppc-forward-gate-power/validation.json"
+    }
+  ],
+  "content_digest": "bcc22d5ad1f89ebf048e02dee5e1e7b14ecf82b51e1e350c01e000385104ae6b"
+}
